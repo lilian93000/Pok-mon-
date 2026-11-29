@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-22T13:47:36.425Z",
+ "generatedAt": "2026-11-29T14:46:11.456Z",
  "scope": "Signaux de prix uniquement (technique + momentum + force relative + trend + retour à la moyenne). Fondamentaux/news non backtestables (pas d'historique).",
  "universeSize": 131,
  "years": 4.9,
@@ -7,459 +7,459 @@
  "rebalance": "≈ mensuel",
  "horizon": "≈ 1 mois",
  "costPerRebalancePct": 0.1,
- "annReturnMarket": 10.7,
- "marketMaxDrawdownPct": 20.3,
- "finalMarket": 165,
- "annReturnStrategy": 11.6,
+ "annReturnMarket": 9.3,
+ "marketMaxDrawdownPct": 24.1,
+ "finalMarket": 155,
+ "annReturnStrategy": 8.1,
  "hitRatePct": 51,
- "maxDrawdownPct": 19.4,
- "sharpe": 0.77,
- "finalStrategy": 172,
+ "maxDrawdownPct": 23.1,
+ "sharpe": 0.54,
+ "finalStrategy": 147,
  "quintileMonthlyReturnsPct": [
-  1.13,
-  0.84,
-  1.13,
-  1.04,
-  1.49
+  0.87,
+  1.2,
+  0.99,
+  0.93,
+  1.4
  ],
- "topMinusBottomMonthlyPct": -0.36,
+ "topMinusBottomMonthlyPct": -0.53,
  "monotonic": false,
  "strategies": [
   {
    "key": "composite",
    "label": "Modèle complet (tech+mom+RS)",
-   "annReturn": 11.6,
-   "vsMarket": 0.9,
+   "annReturn": 8.1,
+   "vsMarket": -1.2,
    "hitRatePct": 51,
-   "spreadMonthlyPct": -0.46,
-   "maxDrawdownPct": 19.4,
-   "sharpe": 0.77,
-   "final": 172
+   "spreadMonthlyPct": -0.63,
+   "maxDrawdownPct": 23.1,
+   "sharpe": 0.54,
+   "final": 147
   },
   {
    "key": "momentum",
    "label": "Momentum seul",
-   "annReturn": 8.7,
-   "vsMarket": -2,
-   "hitRatePct": 51,
-   "spreadMonthlyPct": -0.92,
-   "maxDrawdownPct": 20.8,
-   "sharpe": 0.63,
-   "final": 151
+   "annReturn": 8.1,
+   "vsMarket": -1.3,
+   "hitRatePct": 54,
+   "spreadMonthlyPct": -0.58,
+   "maxDrawdownPct": 21.8,
+   "sharpe": 0.61,
+   "final": 147
   },
   {
    "key": "technique",
    "label": "Technique seule",
-   "annReturn": 6.8,
-   "vsMarket": -3.9,
-   "hitRatePct": 54,
-   "spreadMonthlyPct": -0.65,
-   "maxDrawdownPct": 21.4,
-   "sharpe": 0.52,
-   "final": 138
+   "annReturn": 4.2,
+   "vsMarket": -5.1,
+   "hitRatePct": 46,
+   "spreadMonthlyPct": -0.72,
+   "maxDrawdownPct": 21.2,
+   "sharpe": 0.34,
+   "final": 123
   },
   {
    "key": "forceRel",
    "label": "Force relative seule",
-   "annReturn": 11.8,
-   "vsMarket": 1,
-   "hitRatePct": 53,
-   "spreadMonthlyPct": -0.59,
-   "maxDrawdownPct": 19.4,
+   "annReturn": 12.6,
+   "vsMarket": 3.3,
+   "hitRatePct": 58,
+   "spreadMonthlyPct": -0.26,
+   "maxDrawdownPct": 23.1,
    "sharpe": 0.73,
-   "final": 173
+   "final": 180
   },
   {
    "key": "trend",
    "label": "Trend template seul",
-   "annReturn": 16.3,
-   "vsMarket": 5.6,
-   "hitRatePct": 63,
-   "spreadMonthlyPct": 0.05,
-   "maxDrawdownPct": 15.7,
-   "sharpe": 0.99,
-   "final": 211
+   "annReturn": 12.7,
+   "vsMarket": 3.4,
+   "hitRatePct": 56,
+   "spreadMonthlyPct": 0.18,
+   "maxDrawdownPct": 16.9,
+   "sharpe": 0.77,
+   "final": 181
   },
   {
    "key": "retourMoyenne",
    "label": "Retour à la moyenne (survendu)",
-   "annReturn": 16.6,
-   "vsMarket": 5.9,
-   "hitRatePct": 59,
-   "spreadMonthlyPct": 0.33,
-   "maxDrawdownPct": 17.5,
-   "sharpe": 0.96,
-   "final": 214
+   "annReturn": 15.7,
+   "vsMarket": 6.3,
+   "hitRatePct": 63,
+   "spreadMonthlyPct": 0.31,
+   "maxDrawdownPct": 22.3,
+   "sharpe": 0.83,
+   "final": 205
   },
   {
    "key": "prudent",
    "label": "Modèle complet + filtre marché (prudent)",
-   "annReturn": 14.3,
-   "vsMarket": 3.5,
+   "annReturn": 9.1,
+   "vsMarket": -0.2,
    "hitRatePct": null,
    "spreadMonthlyPct": null,
-   "maxDrawdownPct": 11.8,
+   "maxDrawdownPct": 12.7,
    "sharpe": null,
-   "final": 193,
-   "note": "Investi 76 % du temps (marché haussier), cash le reste."
+   "final": 154,
+   "note": "Investi 75 % du temps (marché haussier), cash le reste."
   }
  ],
- "bestKey": "trend",
+ "bestKey": "retourMoyenne",
  "verdict": "edge",
  "curve": [
   {
-   "date": "2021-12-06",
-   "strat": 103.4,
-   "market": 102.4,
-   "prudent": 103.4
+   "date": "2021-12-10",
+   "strat": 96.4,
+   "market": 100,
+   "prudent": 96.4
   },
   {
-   "date": "2022-01-05",
-   "strat": 99.7,
-   "market": 98,
-   "prudent": 99.7
+   "date": "2022-01-11",
+   "strat": 97,
+   "market": 95.6,
+   "prudent": 97
   },
   {
-   "date": "2022-02-04",
-   "strat": 99.8,
-   "market": 90.8,
-   "prudent": 99.8
+   "date": "2022-02-10",
+   "strat": 96.9,
+   "market": 88.6,
+   "prudent": 96.9
   },
   {
-   "date": "2022-03-08",
-   "strat": 104.3,
-   "market": 97.6,
-   "prudent": 99.8
+   "date": "2022-03-14",
+   "strat": 103.7,
+   "market": 93.3,
+   "prudent": 96.9
   },
   {
-   "date": "2022-04-06",
-   "strat": 100.5,
-   "market": 89.8,
-   "prudent": 99.8
+   "date": "2022-04-12",
+   "strat": 96.5,
+   "market": 83.4,
+   "prudent": 96.9
   },
   {
-   "date": "2022-05-06",
-   "strat": 104.6,
-   "market": 90.6,
-   "prudent": 99.8
-  },
-  {
-   "date": "2022-06-07",
-   "strat": 92.8,
-   "market": 84.9,
-   "prudent": 99.8
-  },
-  {
-   "date": "2022-07-08",
-   "strat": 91.6,
-   "market": 90.2,
-   "prudent": 99.8
-  },
-  {
-   "date": "2022-08-08",
-   "strat": 88.6,
-   "market": 86.7,
-   "prudent": 99.8
-  },
-  {
-   "date": "2022-09-07",
-   "strat": 84.3,
-   "market": 81.6,
-   "prudent": 99.8
-  },
-  {
-   "date": "2022-10-06",
-   "strat": 87.8,
-   "market": 82.1,
-   "prudent": 99.8
-  },
-  {
-   "date": "2022-11-04",
-   "strat": 88.2,
-   "market": 85.8,
-   "prudent": 99.8
-  },
-  {
-   "date": "2022-12-06",
-   "strat": 88.7,
-   "market": 84.8,
-   "prudent": 99.8
-  },
-  {
-   "date": "2023-01-06",
-   "strat": 89.6,
-   "market": 90.7,
-   "prudent": 99.8
-  },
-  {
-   "date": "2023-02-07",
-   "strat": 85.4,
-   "market": 85.3,
-   "prudent": 95.1
-  },
-  {
-   "date": "2023-03-09",
-   "strat": 87.7,
-   "market": 89.5,
-   "prudent": 95.1
-  },
-  {
-   "date": "2023-04-10",
-   "strat": 88,
-   "market": 89.7,
-   "prudent": 95.4
-  },
-  {
-   "date": "2023-05-09",
-   "strat": 90.6,
-   "market": 93.5,
-   "prudent": 98.2
-  },
-  {
-   "date": "2023-06-08",
+   "date": "2022-05-12",
    "strat": 95,
-   "market": 96.7,
-   "prudent": 102.9
+   "market": 79.6,
+   "prudent": 96.9
   },
   {
-   "date": "2023-07-11",
-   "strat": 93.3,
-   "market": 97.3,
-   "prudent": 101.2
+   "date": "2022-06-13",
+   "strat": 89.6,
+   "market": 80.4,
+   "prudent": 96.9
   },
   {
-   "date": "2023-08-09",
-   "strat": 94.3,
-   "market": 97.1,
-   "prudent": 102.3
+   "date": "2022-07-14",
+   "strat": 92.9,
+   "market": 90.8,
+   "prudent": 96.9
   },
   {
-   "date": "2023-09-08",
-   "strat": 89.8,
-   "market": 94.4,
-   "prudent": 97.4
+   "date": "2022-08-12",
+   "strat": 86.8,
+   "market": 83.5,
+   "prudent": 96.9
   },
   {
-   "date": "2023-10-09",
-   "strat": 91.1,
-   "market": 95.4,
-   "prudent": 98.8
+   "date": "2022-09-13",
+   "strat": 79.8,
+   "market": 75.9,
+   "prudent": 96.9
   },
   {
-   "date": "2023-11-07",
-   "strat": 95.1,
+   "date": "2022-10-12",
+   "strat": 88.7,
+   "market": 84,
+   "prudent": 96.9
+  },
+  {
+   "date": "2022-11-10",
+   "strat": 89.2,
+   "market": 84.7,
+   "prudent": 96.9
+  },
+  {
+   "date": "2022-12-12",
+   "strat": 88.6,
+   "market": 84.5,
+   "prudent": 96.9
+  },
+  {
+   "date": "2023-01-12",
+   "strat": 88.7,
+   "market": 87.8,
+   "prudent": 96.9
+  },
+  {
+   "date": "2023-02-13",
+   "strat": 83.2,
+   "market": 82.6,
+   "prudent": 90.9
+  },
+  {
+   "date": "2023-03-15",
+   "strat": 87.9,
+   "market": 87.8,
+   "prudent": 90.9
+  },
+  {
+   "date": "2023-04-14",
+   "strat": 89.7,
+   "market": 87.8,
+   "prudent": 92.8
+  },
+  {
+   "date": "2023-05-15",
+   "strat": 99.3,
+   "market": 92.8,
+   "prudent": 102.7
+  },
+  {
+   "date": "2023-06-14",
+   "strat": 103.5,
+   "market": 96,
+   "prudent": 107.1
+  },
+  {
+   "date": "2023-07-17",
+   "strat": 98.1,
+   "market": 94.2,
+   "prudent": 101.5
+  },
+  {
+   "date": "2023-08-15",
+   "strat": 100.2,
+   "market": 95.6,
+   "prudent": 103.7
+  },
+  {
+   "date": "2023-09-14",
+   "strat": 95.7,
+   "market": 91.8,
+   "prudent": 98.9
+  },
+  {
+   "date": "2023-10-13",
+   "strat": 96.8,
+   "market": 93.6,
+   "prudent": 100.1
+  },
+  {
+   "date": "2023-11-13",
+   "strat": 104.3,
    "market": 99.9,
-   "prudent": 103.1
-  },
-  {
-   "date": "2023-12-07",
-   "strat": 99.5,
-   "market": 103.6,
    "prudent": 107.9
   },
   {
-   "date": "2024-01-09",
-   "strat": 107.4,
-   "market": 108.8,
-   "prudent": 116.4
+   "date": "2023-12-13",
+   "strat": 105.7,
+   "market": 101.1,
+   "prudent": 109.3
   },
   {
-   "date": "2024-02-08",
-   "strat": 107.7,
-   "market": 111.5,
-   "prudent": 116.8
+   "date": "2024-01-16",
+   "strat": 114.2,
+   "market": 106.1,
+   "prudent": 118.1
   },
   {
-   "date": "2024-03-11",
-   "strat": 109.9,
-   "market": 112.4,
-   "prudent": 119.2
+   "date": "2024-02-14",
+   "strat": 114.8,
+   "market": 108.6,
+   "prudent": 118.7
   },
   {
-   "date": "2024-04-10",
-   "strat": 108.4,
-   "market": 113.6,
-   "prudent": 117.5
+   "date": "2024-03-15",
+   "strat": 115.6,
+   "market": 107.2,
+   "prudent": 119.5
   },
   {
-   "date": "2024-05-09",
-   "strat": 111.1,
-   "market": 116.8,
-   "prudent": 120.4
-  },
-  {
-   "date": "2024-06-10",
-   "strat": 114,
-   "market": 121.6,
-   "prudent": 123.6
-  },
-  {
-   "date": "2024-07-11",
-   "strat": 107.4,
-   "market": 116.4,
-   "prudent": 116.4
-  },
-  {
-   "date": "2024-08-09",
-   "strat": 113,
-   "market": 119.7,
+   "date": "2024-04-16",
+   "strat": 118.5,
+   "market": 112.7,
    "prudent": 122.5
   },
   {
-   "date": "2024-09-10",
-   "strat": 115.4,
-   "market": 126.1,
-   "prudent": 125.1
+   "date": "2024-05-15",
+   "strat": 119.6,
+   "market": 115.3,
+   "prudent": 123.7
   },
   {
-   "date": "2024-10-09",
-   "strat": 120.2,
+   "date": "2024-06-14",
+   "strat": 116.8,
+   "market": 118.6,
+   "prudent": 120.8
+  },
+  {
+   "date": "2024-07-17",
+   "strat": 116.9,
+   "market": 117.6,
+   "prudent": 120.9
+  },
+  {
+   "date": "2024-08-15",
+   "strat": 121.2,
+   "market": 119.5,
+   "prudent": 125.3
+  },
+  {
+   "date": "2024-09-16",
+   "strat": 123.4,
+   "market": 123.4,
+   "prudent": 127.6
+  },
+  {
+   "date": "2024-10-15",
+   "strat": 128.4,
+   "market": 127,
+   "prudent": 132.7
+  },
+  {
+   "date": "2024-11-13",
+   "strat": 131.8,
+   "market": 128.4,
+   "prudent": 136.3
+  },
+  {
+   "date": "2024-12-13",
+   "strat": 127.4,
+   "market": 126,
+   "prudent": 131.8
+  },
+  {
+   "date": "2025-01-16",
+   "strat": 134.7,
    "market": 130.1,
+   "prudent": 139.3
+  },
+  {
+   "date": "2025-02-18",
+   "strat": 119.9,
+   "market": 120.4,
+   "prudent": 124
+  },
+  {
+   "date": "2025-03-19",
+   "strat": 114.8,
+   "market": 112.1,
+   "prudent": 124
+  },
+  {
+   "date": "2025-04-17",
+   "strat": 116.8,
+   "market": 126.6,
+   "prudent": 124
+  },
+  {
+   "date": "2025-05-19",
+   "strat": 117.2,
+   "market": 126.9,
+   "prudent": 124.4
+  },
+  {
+   "date": "2025-06-18",
+   "strat": 123.5,
+   "market": 133.8,
+   "prudent": 131.1
+  },
+  {
+   "date": "2025-07-21",
+   "strat": 122.8,
+   "market": 136.1,
    "prudent": 130.3
   },
   {
-   "date": "2024-11-07",
-   "strat": 127.5,
-   "market": 131.8,
-   "prudent": 138.2
+   "date": "2025-08-19",
+   "strat": 126.1,
+   "market": 140.7,
+   "prudent": 133.9
   },
   {
-   "date": "2024-12-09",
-   "strat": 118.7,
-   "market": 126.9,
-   "prudent": 128.7
+   "date": "2025-09-18",
+   "strat": 127.8,
+   "market": 141.4,
+   "prudent": 135.7
   },
   {
-   "date": "2025-01-10",
-   "strat": 130.5,
-   "market": 132.2,
-   "prudent": 141.5
+   "date": "2025-10-17",
+   "strat": 128.9,
+   "market": 141.6,
+   "prudent": 136.9
   },
   {
-   "date": "2025-02-11",
-   "strat": 115.1,
-   "market": 120.3,
-   "prudent": 124.7
+   "date": "2025-11-17",
+   "strat": 127.6,
+   "market": 142.6,
+   "prudent": 135.5
   },
   {
-   "date": "2025-03-13",
-   "strat": 111.7,
-   "market": 116.8,
-   "prudent": 124.7
+   "date": "2025-12-17",
+   "strat": 133.4,
+   "market": 144.2,
+   "prudent": 141.6
   },
   {
-   "date": "2025-04-11",
-   "strat": 111.1,
-   "market": 128.2,
-   "prudent": 124.7
+   "date": "2026-01-20",
+   "strat": 140.8,
+   "market": 145.6,
+   "prudent": 149.5
   },
   {
-   "date": "2025-05-13",
-   "strat": 115,
-   "market": 131.7,
-   "prudent": 129
+   "date": "2026-02-19",
+   "strat": 135,
+   "market": 138.1,
+   "prudent": 143.3
   },
   {
-   "date": "2025-06-12",
-   "strat": 118.4,
-   "market": 136,
-   "prudent": 132.9
+   "date": "2026-03-20",
+   "strat": 136.7,
+   "market": 149.9,
+   "prudent": 143.3
   },
   {
-   "date": "2025-07-15",
-   "strat": 121.6,
-   "market": 140.8,
-   "prudent": 136.5
+   "date": "2026-04-21",
+   "strat": 153.1,
+   "market": 157.7,
+   "prudent": 160.5
   },
   {
-   "date": "2025-08-13",
-   "strat": 124.6,
-   "market": 143.4,
-   "prudent": 139.9
+   "date": "2026-05-20",
+   "strat": 168.3,
+   "market": 158.6,
+   "prudent": 176.5
   },
   {
-   "date": "2025-09-12",
-   "strat": 128.6,
-   "market": 144.9,
-   "prudent": 144.3
+   "date": "2026-06-22",
+   "strat": 158.2,
+   "market": 159.1,
+   "prudent": 165.8
   },
   {
-   "date": "2025-10-13",
-   "strat": 134.7,
-   "market": 149.1,
-   "prudent": 151.2
+   "date": "2026-07-22",
+   "strat": 161.1,
+   "market": 162.2,
+   "prudent": 168.9
   },
   {
-   "date": "2025-11-11",
-   "strat": 135.6,
-   "market": 150.3,
-   "prudent": 152.2
+   "date": "2026-08-20",
+   "strat": 157.9,
+   "market": 164.8,
+   "prudent": 165.5
   },
   {
-   "date": "2025-12-11",
-   "strat": 142.7,
-   "market": 151.7,
-   "prudent": 160.1
+   "date": "2026-09-21",
+   "strat": 155.8,
+   "market": 163.7,
+   "prudent": 163.3
   },
   {
-   "date": "2026-01-13",
-   "strat": 148.5,
-   "market": 148.8,
-   "prudent": 166.7
-  },
-  {
-   "date": "2026-02-12",
-   "strat": 145.3,
-   "market": 145.9,
-   "prudent": 163.1
-  },
-  {
-   "date": "2026-03-16",
-   "strat": 145.2,
-   "market": 152.9,
-   "prudent": 162.9
-  },
-  {
-   "date": "2026-04-15",
-   "strat": 167.5,
-   "market": 163.4,
-   "prudent": 188
-  },
-  {
-   "date": "2026-05-14",
-   "strat": 180.3,
-   "market": 164.5,
-   "prudent": 202.4
-  },
-  {
-   "date": "2026-06-15",
-   "strat": 174.7,
-   "market": 164.1,
-   "prudent": 196.1
-  },
-  {
-   "date": "2026-07-16",
-   "strat": 177.6,
-   "market": 169.6,
-   "prudent": 199.4
-  },
-  {
-   "date": "2026-08-14",
-   "strat": 171.8,
-   "market": 165.2,
-   "prudent": 192.8
-  },
-  {
-   "date": "2026-09-15",
-   "strat": 173.7,
-   "market": 168.1,
-   "prudent": 195
-  },
-  {
-   "date": "2026-10-14",
-   "strat": 171.9,
-   "market": 165.4,
-   "prudent": 193
+   "date": "2026-10-20",
+   "strat": 146.9,
+   "market": 155.4,
+   "prudent": 154
   }
  ],
  "caveats": [
