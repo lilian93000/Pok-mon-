@@ -21,6 +21,20 @@ Tout le studio est dans `remotion/`. Lis d'abord `remotion/CLAUDE.md` (règles),
 - **Montrer avant de tout rendre** : un extrait de 2 min d'abord ; la vidéo complète seulement après « ok ».
 - Commandes longues (transcription, rendus) en arrière-plan, l'utilisateur interrompt souvent.
 
+## Outils disponibles (installés au démarrage par le script de l'environnement)
+
+- **ffmpeg 6.1** : `vidstabdetect/vidstabtransform` (stabiliser), `lut3d`/`curves`/`eq`/`colortemperature`
+  (étalonnage), `arnndn` (débruitage voix, modèle via `tools/get_models.sh`), `loudnorm` (−14 LUFS),
+  `deesser`, `sidechaincompress` (baisser la musique sous la voix), `xfade` (transitions), `rubberband`.
+- **faster-whisper** (transcription), **PySceneDetect** (`scenedetect`, coupes de plans),
+  **OpenCV 4** (`haarcascade_frontalface_default`, visage → zooms centrés), **librosa** (tempo/beats
+  d'une musique pour caler les coupes).
+- **Remotion 4.0.539** + `transitions`, `layout-utils` (fitText), `paths` (tracés de trajets animés),
+  `media-utils`, `noise`, `google-fonts`, `fonts`.
+- Pas de GPU (4 cœurs) : pas d'upscaling IA ; rendre en arrière-plan.
+- **Musique** : aucune source libre de droits accessible d'ici → demander à l'utilisateur ses musiques
+  (fichiers déposés avec les rushs) ; ne jamais en télécharger sans licence claire.
+
 ## Étapes
 
 Variables : `S=<scratchpad>/<nom>` (travail), `R=/home/user/Pok-mon-/remotion`.
@@ -41,6 +55,9 @@ Variables : `S=<scratchpad>/<nom>` (travail), `R=/home/user/Pok-mon-/remotion`.
    `END_TEXT`, `FIX` (corrections de transcription), `NO_CAPTION`.
 6. **Construire** : `python3 $R/tools/build_edit.py $S/transcript.json $R/src/data/current.json $S/segments.json <nom>`
    → durée, chapitres, sous-titres `.ass`.
+6b. **Son** : `bash $R/tools/get_models.sh`, puis voix débruitée et normalisée
+   (`arnndn=m=$R/models/sh.rnnn:mix=0.85,loudnorm=I=-14:TP=-1.5:LRA=11`) ; musique éventuelle sous la voix
+   avec `sidechaincompress`.
 7. **Base vidéo** (arrière-plan) : `python3 $R/tools/render_base.py $S/source.mp4 $S/segments.json $S/base.mp4 $S/parts`.
 8. **Extrait 2 min** :
    `python3 $R/tools/gfx_ranges.py $R/src/data/current.json $S/gfx.json 120`,

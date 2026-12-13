@@ -6,8 +6,12 @@
   "scripts": {},
   "dependencies": {
     "@remotion/cli": "4.0.539",
-    "@remotion/fonts": "^4.0.539",
+    "@remotion/fonts": "4.0.539",
     "@remotion/google-fonts": "4.0.539",
+    "@remotion/layout-utils": "4.0.539",
+    "@remotion/media-utils": "4.0.539",
+    "@remotion/noise": "4.0.539",
+    "@remotion/paths": "4.0.539",
     "@remotion/transitions": "4.0.539",
     "react": "19.2.0",
     "react-dom": "19.2.0",
