@@ -6,3 +6,4 @@ public/*
 src/data/*
 !src/data/.gitkeep
 __pycache__
+models/
