@@ -712,23 +712,27 @@ function balanceInfo(M){
   const anchor = useMan ? {v:man.v,date:man.date,ts:man.ts||0} : {v:fromStmt,date:b.date,ts:0};
   const moved = M.all.filter(t=>!t.quick && t.d>anchor.date && !['interne','epargne'].includes(t.c)).reduce((a,t)=>a+t.sign*t.v,0);
   const quick = M.all.filter(t=>t.quick && t.ts>anchor.ts).reduce((a,t)=>a+t.v,0);
-  const total = anchor.v + moved - quick;
+  const other = store.get('otherBank',null);
+  const otherEur = other ? other.v*(other.cur==='CHF'?S.rate:1) : 0;
+  const total = anchor.v + moved - quick + otherEur;
   // charges fixes encore à payer avant la fin du mois de paie
   const due = S.fixed.filter(f=>f.day).map(f=>({n:f.n,v:+(f.amt||f.v),d:nextDate(f.day,f.every||1,f.last,M.today)})).filter(x=>x.d<=M.C.end);
   const dueSum = due.reduce((a,x)=>a+x.v,0);
-  return {b,man,useMan,total,moved,quick,dueSum,due,perDay:(total-dueSum)/Math.max(M.daysLeft,1)};
+  return {b,man,useMan,total,moved,quick,other,otherEur,dueSum,due,perDay:(total-dueSum)/Math.max(M.daysLeft,1)};
 }
 function balanceCard(M){
   const I=balanceInfo(M);
   if(!I) return `<div class="card anim" style="--i:1"><div class="h"><span>💰 Argent restant total</span></div><button class="ghost" id="balEdit" style="margin:0">✏️ Indiquer combien il me reste</button><div id="balForm"></div></div>`;
-  const src = I.useMan ? `Montant saisi le ${dFr(I.man.date)}` : `Tes 3 comptes · relevé du ${dFr(I.b.date)}`;
+  const src = (I.useMan ? `Montant saisi le ${dFr(I.man.date)}` : `Revolut · relevé du ${dFr(I.b.date)}`) + (I.other?' + autre banque':'');
   return `<div class="card anim" style="--i:1"><div class="h"><span>💰 Argent restant total</span><span class="r">${src}</span></div>
     <div style="font-size:42px;font-weight:900;letter-spacing:-.03em;line-height:1.05" class="num" id="balTotal">0 €</div>
     ${!I.useMan&&I.b?`<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
       <span class="pill rev" style="margin:0;font-size:12px;padding:4px 10px">Perso € ${fmt(I.b.P,2)}</span>
       <span class="pill rev" style="margin:0;font-size:12px;padding:4px 10px">Perso CHF ${(I.b.C||0).toLocaleString('fr-FR',{minimumFractionDigits:2})} CHF ≈ ${fmt((I.b.C||0)*S.rate)}</span>
       <span class="pill rev" style="margin:0;font-size:12px;padding:4px 10px">Joint ${fmt(I.b.J,2)}</span></div>`:''}
-    <p style="margin:12px 0 0;font-size:14px">Jusqu'à la paie (${M.daysLeft} j) : <b>≈ ${fmt(Math.max(I.perDay,0))} / jour</b>${I.dueSum?` <span class="muted">après ${fmt(I.dueSum)} de prélèvements à venir</span>`:''}</p>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px"><button class="pill" id="otherEdit" style="margin:0;font-size:12px;padding:4px 10px;border:1px dashed var(--line);background:var(--soft);color:var(--ink);cursor:pointer">🏦 Autre banque : ${I.other?`${I.other.v.toLocaleString('fr-FR')} ${I.other.cur==='CHF'?'CHF ≈ '+fmt(I.otherEur):'€'}`:'+ ajouter'}</button></div>
+    ${(()=>{ const sv=saved[M.C.start]?0:S.savingsGoal, pd=(I.total-I.dueSum-sv)/Math.max(M.daysLeft,1);
+      return `<p style="margin:12px 0 0;font-size:14px">Jusqu'à la paie (${M.daysLeft} j) : <b style="color:${pd<20?'var(--danger)':pd<40?'var(--life)':'var(--save)'}">≈ ${fmt(Math.max(pd,0))} / jour</b><br><span class="muted" style="font-size:12px">${I.dueSum?`après ${fmt(I.dueSum)} de prélèvements à venir`:'aucun prélèvement à venir'}${sv?` et ${fmt(sv)} d'épargne à mettre de côté`:''}</span></p>`; })()}
     ${I.quick||I.moved?`<p class="muted" style="margin:6px 0 0;font-size:12px">Depuis : ${I.moved?`relevé ${I.moved>0?'+':'−'}${fmt(Math.abs(I.moved),2)}`:''}${I.moved&&I.quick?' · ':''}${I.quick?`dépenses saisies −${fmt(I.quick,2)}`:''}</p>`:''}
     <button class="bigbtn" id="qAdd" style="background:linear-gradient(120deg,#ef4444,#db2777);margin-top:12px">➖ J'ai dépensé</button>
     <div id="qForm"></div>
@@ -762,6 +766,16 @@ function bindBalance(M){
       store.set('balanceManual',{v,date:M.today,ts:Date.now()}); toast('Montant enregistré ✅'); render(); };
   };
   if($('balReset')) $('balReset').onclick=()=>{ store.set('balanceManual',null); render(); };
+  if($('otherEdit')) $('otherEdit').onclick=()=>{ const o=store.get('otherBank',null);
+    $('balForm').innerHTML=`<p style="font-size:13px;margin:12px 0 6px"><b>🏦 Mon autre banque</b> <span class="muted">(là où arrive ton salaire)</span></p>
+      <div class="amount"><input id="obIn" type="number" inputmode="decimal" value="${o?o.v:''}" placeholder="300" aria-label="Solde de l'autre banque"><span>${o&&o.cur==='EUR'?'€':'CHF'}</span></div>
+      <div class="catgrid" style="grid-template-columns:1fr 1fr"><button data-oc="CHF" class="${!o||o.cur==='CHF'?'on':''}"><span class="e">🇨🇭</span>Francs</button><button data-oc="EUR" class="${o&&o.cur==='EUR'?'on':''}"><span class="e">🇪🇺</span>Euros</button></div>
+      <button class="bigbtn" id="obSave">Enregistrer</button>${o?'<button class="ghost" id="obDel">Retirer l\'autre banque</button>':''}`;
+    let cur=o?o.cur:'CHF';
+    document.querySelectorAll('[data-oc]').forEach(b=>b.onclick=()=>{ cur=b.dataset.oc; document.querySelectorAll('[data-oc]').forEach(x=>x.classList.toggle('on',x===b)); });
+    $('obSave').onclick=()=>{ const v=parseFloat($('obIn').value); if(!(v>=0)){ toast('Indique un montant'); return; } store.set('otherBank',{v,cur,date:M.today}); toast('Autre banque enregistrée ✅'); render(); };
+    if($('obDel')) $('obDel').onclick=()=>{ store.set('otherBank',null); render(); };
+  };
 }
 
 function companionCard(M){
