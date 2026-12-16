@@ -1516,13 +1516,13 @@
           <tr><td>Gain maximal assuré par mois</td><td><b>12 350 fr.</b></td></tr>
           <tr><td>Taux de cotisation</td><td><b>2,2 %</b> — 1,1 % travailleur, 1,1 % employeur</td></tr>
         </table></div>
-        <div class="keybox"><h4>Attention : cette leçon est restée en 2024</h4>
-          <p>Contrairement aux pages sur l'AVS, qui portent les montants 2027, celle-ci
-          affiche encore l'année <b>2024</b>. Ce qui est structurel et sûr : le plafond de
-          l'AC <b>suit</b> celui de la LAA, et le montant mensuel est le douzième de
-          l'annuel (148 200 ÷ 12 = 12 350). Le taux de <b>2,2 %</b> partagé par moitié est
-          stable. En revanche, <b>vérifiez le plafond LAA de l'année de votre examen</b>
-          avant de citer un chiffre en francs.</p>
+        <div class="keybox"><h4>Le tableau porte 2024, mais les chiffres valent pour 2027</h4>
+          <p>Contrairement aux pages sur l'AVS, celle-ci affiche encore l'année
+          <b>2024</b>. <b>Mais la leçon sur la LAA confirme que le salaire maximal assuré
+          reste de 148 200 fr. en 2027.</b> Le plafond de l'AC <b>suivant</b> celui de la
+          LAA, <b>les trois chiffres de ce tableau sont donc toujours valables</b> :
+          148 200 fr. par an, 148 200 ÷ 12 = 12 350 fr. par mois, et un taux de
+          <b>2,2 %</b> partagé par moitié.</p>
         </div>
         <p>Le Conseil fédéral peut soumettre à cotisations la <b>partie excédentaire</b> du
         salaire — celle qui dépasse le salaire maximal assuré — <b>en temps de crise</b>,
@@ -2881,6 +2881,716 @@
         </ul>
         <p>Et l'assurance surobligatoire a le choix entre deux organisations :
         l'<b>assurance enveloppante</b> et le <b>splitting</b>.</p>`
+    }
+  ]);
+
+  /* ═══════════════════════════════════════════════════════════
+     c5 — Assurance-accidents LAA
+     ═══════════════════════════════════════════════════════════ */
+  put('c5', [
+    {
+      h: "Le cercle des personnes assurées à la LAA",
+      html: `
+        <p><b>Sont soumises à l'assurance obligatoire</b> deux catégories de personnes :</p>
+        <ul>
+          <li>les <b>travailleurs dépendants (salariés) travaillant en Suisse</b> — y compris
+          les travailleurs à domicile, les apprentis, les stagiaires, les volontaires ;</li>
+          <li>les <b>demandeurs d'emploi</b> (chômeurs), aussi longtemps qu'ils reçoivent
+          des indemnités journalières de l'assurance chômage.</li>
+        </ul>
+        <p>À partir du <b>1<sup>er</sup> janvier 2022</b>, l'assurance accidents
+        obligatoire selon la LAA doit en outre être étendue aux personnes qui participent à
+        des <b>mesures d'assurance AI</b> dans une institution ou un atelier selon
+        l'<b>art. 27 al. 1 LAI</b>, ou dans une entreprise, pour autant qu'elles soient dans
+        une <b>relation similaire à un contrat de travail</b>. <b>La prime est payée par
+        l'AI.</b></p>
+        <div class="keybox"><h4>Attention : contrairement à la PP…</h4>
+          <p><b>La LAA ne fixe pas de seuil d'entrée, ni pour le salaire ni pour
+          l'âge.</b> Pas de 23 040 fr., pas de 17 ans, pas de 24 ans. Quiconque est salarié
+          est assuré, quel que soit son salaire et quel que soit son âge. C'est la
+          différence la plus simple à retenir entre les deux régimes du 2<sup>e</sup>
+          pilier.</p>
+        </div>
+        <p><b>Ne sont pas soumis</b> à l'assurance obligatoire les <b>travailleurs
+        indépendants</b> et les <b>personnes sans activité lucrative</b> — étudiants,
+        retraités, femmes ou hommes au foyer. Ces catégories doivent <b>inclure le risque
+        accidents dans la couverture de leur assurance maladie obligatoire selon la
+        LAMal</b> : ainsi, les frais de soins et de guérison en cas d'accident leur seront
+        au moins remboursés.</p>
+        <p>Les <b>indépendants</b> ont la possibilité de s'assurer <b>volontairement</b> à
+        l'assurance accidents obligatoire selon la LAA s'ils <b>résident et travaillent en
+        Suisse</b>.</p>`
+    },
+    {
+      h: "AP, MP, ANP : trois notions et des couvertures inégales",
+      html: `
+        <p>L'assurance accidents couvre les conséquences économiques des <b>accidents
+        professionnels (AP)</b> et des <b>accidents non professionnels (ANP)</b>. Les
+        <b>maladies professionnelles (MP)</b> sont également assurées.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Notion</th><th>Définition légale</th></tr>
+          <tr><td><b>Accident professionnel (AP)</b></td><td>Il survient pendant que l'assuré <b>exécute des travaux sur ordre et pour le compte de son employeur</b>. Il peut tout aussi bien se produire <b>dans l'entreprise qu'à l'extérieur</b> — sur un chantier, lors d'une visite chez un client.</td></tr>
+          <tr><td><b>Maladie professionnelle (MP)</b></td><td>Elle est <b>liée à l'exercice de l'activité professionnelle</b>. Les maladies de ce type sont dues <b>exclusivement ou de manière prépondérante</b> à la nature du travail — par exemple le contact avec des substances nocives.</td></tr>
+          <tr><td><b>Accident non professionnel (ANP)</b></td><td>Il se produit <b>en dehors de l'activité professionnelle</b>, autrement dit dans la <b>sphère privée</b> de l'assuré : loisirs, sport, excursions en voiture.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les trois exemples du support</h4>
+          <ul>
+            <li><b>AP</b> — M. Prince travaille au dépôt des pièces de rechange d'un
+            constructeur d'automobiles. En préparant une commande, il laisse tomber une
+            lourde pièce de moteur sur son pied droit.</li>
+            <li><b>MP</b> — M. Cardis est meunier. Ses douleurs aux poumons sont dues à la
+            poussière de farine accumulée dans ses bronches depuis des années.</li>
+            <li><b>ANP</b> — Mme Riond fait un accident de moto pendant ses vacances.</li>
+          </ul>
+        </div>
+        <p><b>Tous les assurés ne sont pas couverts de la même manière</b>, et c'est
+        l'horaire hebdomadaire qui décide :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Qui</th><th>AP</th><th>MP</th><th>ANP</th></tr>
+          <tr><td>Horaire hebdomadaire de <b>8 heures et plus</b> auprès du même employeur</td><td><b>oui</b></td><td><b>oui</b></td><td><b>oui</b></td></tr>
+          <tr><td>Horaire hebdomadaire de <b>moins de 8 heures</b> auprès du même employeur</td><td><b>oui</b></td><td><b>oui</b></td><td><b>non</b></td></tr>
+          <tr><td>Demandeurs d'emploi touchant des indemnités journalières de l'AC</td><td>—</td><td>—</td><td><b>oui</b></td></tr>
+        </table></div>`
+    },
+    {
+      h: "Le chemin du travail : AP ou ANP selon l'horaire",
+      html: `
+        <p>C'est l'une des subtilités les plus régulièrement testées, parce que la même
+        situation reçoit <b>deux qualifications opposées</b> selon le nombre d'heures.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Assuré</th><th>Accident sur le chemin du travail</th></tr>
+          <tr>
+            <td>Couvert <b>uniquement contre les AP et les MP</b><br><i>(moins de 8 heures par semaine)</i></td>
+            <td>Les accidents qui surviennent sur le chemin qu'emprunte <b>normalement</b>
+            le travailleur pour se rendre à son travail sont <b>assimilés à des accidents
+            professionnels (AP)</b>.</td>
+          </tr>
+          <tr>
+            <td>Couvert contre les <b>AP, les MP et les ANP</b><br><i>(8 heures et plus)</i></td>
+            <td>Sont réputés <b>accidents professionnels</b> ceux qui se produisent <b>sur
+            le lieu du travail</b>. Sont considérés comme <b>accidents non
+            professionnels</b> ceux qui se produisent <b>sur le chemin</b> que doit
+            emprunter l'assuré pour se rendre à son travail, ou dans sa <b>sphère
+            privée</b>.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>La logique derrière le paradoxe</h4>
+          <p>Le travailleur à temps très partiel n'a <b>pas</b> de couverture ANP : si le
+          trajet n'était pas assimilé à un AP, il ne serait couvert nulle part. Le
+          travailleur à 8 heures et plus, lui, est couvert dans les deux cas — la
+          qualification ne change donc que la <b>branche</b> qui paie, et surtout
+          <b>qui paie la prime</b> : l'employeur seul pour les AP, le travailleur pouvant
+          être mis à contribution pour les ANP.</p>
+        </div>`
+    },
+    {
+      h: "Début et fin de l'assurance LAA",
+      html: `
+        <p>Comme dans la PP, le régime obligatoire est <b>lié aux rapports de travail</b>.</p>
+        <p><b>Début.</b> L'assurance débute <b>le jour où débute le rapport de travail</b>
+        — même si le premier jour du mois est un dimanche — ou dès que naît le <b>droit au
+        salaire</b>, mais <b>en tout cas dès le moment où le travailleur prend le chemin
+        pour se rendre au travail</b>.</p>
+        <div class="keybox"><h4>Deux exemples qui montrent la nuance</h4>
+          <ul>
+            <li><b>Mme Valois</b> travaillera 3 jours par semaine, assurée contre les
+            risques professionnels <b>et</b> non professionnels, et doit commencer le
+            1<sup>er</sup> septembre. L'assurance débute le <b>1<sup>er</sup>
+            septembre</b>, même si elle commence à travailler plus tard parce que c'est un
+            jour de fête ou qu'elle est malade. <i>Si elle commence le 9 août à la demande
+            de son employeur, l'assurance débute le 9 août, parce que le début du rapport
+            de travail a changé.</i></li>
+            <li><b>M. Janton</b> travaille deux après-midis par semaine de 3 heures, soit
+            <b>6 heures par semaine</b> : il n'est couvert que contre les AP et les MP.
+            L'assurance débute le 1<sup>er</sup> juin <b>dès qu'il se met en route</b> pour
+            se rendre à son travail. S'il commence plus tard à cause d'une maladie, il
+            <b>n'est pas assuré</b> — et un accident à la maison serait qualifié d'accident
+            <b>non professionnel</b>, donc non couvert pour lui.</li>
+          </ul>
+        </div>
+        <p><b>Fin.</b> Elle est réglée <b>différemment</b> selon le risque.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Maladies et accidents <b>professionnels</b></th>
+            <td>La protection s'éteint normalement avec la <b>cessation des rapports de
+            travail</b> — échéance du délai de licenciement ou date de dissolution prévue
+            par le contrat.<br>Elle est <b>maintenue</b> malgré la cessation lorsque
+            l'assuré <b>continue à avoir droit à des indemnités journalières</b> (AA, AI,
+            APG…), aussi longtemps qu'il y aura droit, <b>si elles correspondent au moins à
+            la moitié de son salaire</b>.</td>
+          </tr>
+          <tr>
+            <th>Accidents <b>non professionnels</b></th>
+            <td>L'assurance s'éteint <b>31 jours après</b> la fin des rapports de travail
+            ou du droit aux indemnités journalières. On parle de <b>couverture d'assurance
+            temporaire</b>. Si l'assuré recommence à travailler avant l'expiration de ces
+            31 jours, il est <b>immédiatement couvert</b> par l'assurance de son nouvel
+            employeur.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Exemple : M. Brun</h4>
+          <p>Il travaille à plein temps et donne son congé le 20 avril. Son contrat prévoit
+          un délai de résiliation de trois mois : son engagement prend fin le
+          <b>31 juillet</b>.</p>
+          <ul>
+            <li>L'assurance <b>maladies et accidents professionnels</b> s'éteindra le
+            <b>31 juillet</b>, lorsqu'il sera de retour à son domicile après le travail.</li>
+            <li>L'assurance <b>accidents non professionnels</b> s'éteindra le <b>31 août à
+            minuit</b>.</li>
+          </ul>
+        </div>`
+    },
+    {
+      h: "L'assurance par convention",
+      html: `
+        <p>Les travailleurs recommencent souvent à travailler <b>après</b> l'expiration des
+        31 jours qui suivent la dissolution de leur dernier rapport de travail.
+        L'<b>assurance par convention</b> leur permet de prolonger la couverture des
+        <b>accidents non professionnels</b> pendant <b>6 mois au maximum</b>, en plus des
+        31 jours usuels.</p>
+        <p>Deux conditions de forme : l'assuré doit avoir <b>conclu cette assurance avant
+        l'échéance des 31 jours</b> et avoir <b>payé l'intégralité de la prime</b>.</p>
+        <p>Elle convient tout particulièrement aux assurés qui veulent s'octroyer un peu de
+        répit entre deux engagements, ou prendre des vacances non payées.</p>
+        <div class="keybox"><h4>À retenir : qui peut la conclure</h4>
+          <p><b>Seules les personnes qui étaient assurées contre les accidents
+          professionnels ET non professionnels dans leur précédent emploi</b> — donc celles
+          dont l'horaire de travail était de <b>8 heures hebdomadaires et plus</b>. On ne
+          peut pas prolonger une couverture ANP qu'on n'avait pas.</p>
+        </div>
+        <div class="keybox"><h4>Exemple : Remo Bless</h4>
+          <p>Il a donné son congé pour le 30 juin. Son nouveau travail commence le
+          1<sup>er</sup> novembre. De juillet à octobre, il est en Angleterre pour un séjour
+          linguistique privé.</p>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th>Période</th><th>Protection d'assurance accidents</th></tr>
+            <tr><td>Jusqu'au 30 juin</td><td>Assuré contre les MP, les AP et les ANP</td></tr>
+            <tr><td>1<sup>er</sup> juillet au 31 juillet</td><td>Assuré contre les <b>ANP seulement</b> <i>(les 31 jours)</i></td></tr>
+            <tr><td>1<sup>er</sup> août au 31 octobre</td><td>Il <b>peut conclure une assurance par convention</b> pour les ANP</td></tr>
+            <tr><td>Dès le 1<sup>er</sup> novembre</td><td>Assuré contre les MP, les AP et les ANP auprès du nouvel employeur</td></tr>
+          </table></div>
+          <p>Les trois mois d'août à octobre font exactement <b>moins de 6 mois</b> : la
+          convention couvre son séjour.</p>
+        </div>`
+    },
+    {
+      h: "La définition légale de l'accident",
+      html: `
+        <p>Le droit des assurances sociales définit très précisément la notion
+        d'accident :</p>
+        <p style="text-align:center"><i>« Est réputé accident toute <b>atteinte
+        dommageable, soudaine et involontaire</b>, portée au corps humain par une <b>cause
+        extérieure extraordinaire</b> qui compromet la santé <b>physique, mentale ou
+        psychique</b> ou qui <b>entraîne la mort</b>. »</i></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Cause</th><td>Une <b>cause extérieure extraordinaire</b> produisant un effet dommageable <b>soudain et involontaire</b></td></tr>
+          <tr><th>↓</th><td>sur le <b>corps humain</b> et provoquant une</td></tr>
+          <tr><th>Effet</th><td><b>atteinte à la santé physique, mentale ou psychique</b>, ou entraînant le <b>décès</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les trois exemples, et ce qu'ils isolent</h4>
+          <ul>
+            <li><b>Le skieur</b> chute après avoir dérapé sur un bout de piste verglacée :
+            la <b>piste verglacée</b> est la cause extérieure extraordinaire ; l'effet est
+            soudain et involontaire.</li>
+            <li><b>Le gymnaste</b> glisse sur le sol rendu glissant par des gouttes de
+            sueur en exécutant un saut de carpe : le <b>sol glissant</b> est la cause
+            extérieure inhabituelle.</li>
+            <li><b>Les barres métalliques</b> entassées dans un dépôt tombent brusquement
+            sans qu'on sache pourquoi : la <b>chute</b> est la cause extérieure
+            extraordinaire.</li>
+          </ul>
+          <p>Dans la pratique, ce sont les <b>facteurs extérieurs extraordinaires</b> qui
+          donnent lieu aux discussions : il s'agit de déterminer s'ils sont réellement à
+          l'origine des blessures.</p>
+        </div>`
+    },
+    {
+      h: "Les huit lésions corporelles assimilées",
+      html: `
+        <p>La LAA admet des <b>exceptions</b> à sa propre définition. Elle a établi une
+        <b>liste exhaustive</b> de lésions qu'elle considère comme des accidents <b>sans
+        égard à la cause</b> : ces lésions sont couvertes <b>même si elles ne sont pas
+        causées par un facteur extérieur extraordinaire</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><td>1. <b>Fractures</b></td><td>5. <b>Élongations de muscles</b></td></tr>
+          <tr><td>2. <b>Déboîtements d'articulations</b></td><td>6. <b>Déchirures de tendons</b></td></tr>
+          <tr><td>3. <b>Déchirures du ménisque</b></td><td>7. <b>Lésions de ligaments</b> (élongation et déchirure)</td></tr>
+          <tr><td>4. <b>Déchirures de muscles</b></td><td>8. <b>Lésions du tympan</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>La seule porte de sortie de l'assureur</h4>
+          <p>L'obligation de verser les prestations <b>n'est levée que si le dommage est
+          principalement dû à l'usure ou à la maladie</b>. La récapitulation le formule
+          autrement : la prestation ne peut être réduite ou refusée que lorsque les lésions
+          sont <b>manifestement</b> dues à une maladie antérieure ou à des phénomènes
+          dégénératifs. C'est donc à l'assureur de prouver l'usure, et non à l'assuré de
+          prouver l'accident.</p>
+        </div>
+        <div class="keybox"><h4>Exemple : M. Ramuz</h4>
+          <p>Il joue au football avec son fils de 7 ans. En pivotant sur ses talons, il
+          ressent brusquement une vive douleur : il s'est <b>déchiré les ligaments</b> à la
+          cheville.</p>
+          <ul>
+            <li>Ce <b>n'est pas un accident</b> au sens de la LAA : il n'y a <b>pas de
+            cause extérieure extraordinaire</b>.</li>
+            <li><b>Mais</b> les déchirures de ligaments figurent sur la liste exhaustive des
+            lésions corporelles assimilées : <b>l'accident est quand même couvert</b>.</li>
+          </ul>
+        </div>`
+    },
+    {
+      h: "Les maladies professionnelles et la liste des maladies",
+      html: `
+        <p>Les maladies professionnelles sont les maladies dues <b>exclusivement ou de
+        manière prépondérante</b>, dans l'exercice de l'activité professionnelle, à des
+        <b>substances nocives</b> ou à <b>certains travaux</b>. La <b>relation de cause à
+        effet</b> entre la maladie et le travail doit être <b>manifeste</b>.</p>
+        <p>Cette preuve est en général difficile à apporter. C'est pourquoi la loi a établi
+        une <b>liste des maladies professionnelles reconnues</b> — la « liste des
+        maladies » — consultable à l'<b>Annexe 1 de l'Ordonnance sur l'assurance-accidents
+        (OLAA)</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Situation</th><th>Conséquence sur la preuve</th></tr>
+          <tr><td>L'affection <b>figure sur la liste</b></td><td>Elle est <b>automatiquement reconnue</b> comme professionnelle — pour autant qu'elle ne soit pas due de manière prépondérante à une <b>autre cause</b> que l'activité professionnelle.</td></tr>
+          <tr><td>L'affection <b>ne figure pas</b> sur la liste</td><td>L'assuré <b>devra prouver</b> qu'elle est due exclusivement ou de manière prépondérante à son activité professionnelle.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les deux cas de Mme Solioz</h4>
+          <ul>
+            <li><b>Reconnue</b> : secrétaire dans une étude d'avocat, elle tape les mémoires
+            dictés par son chef. Le travail à l'écran fatigue ses poignets et provoque des
+            <b>tendinites</b> chroniques. Cette affection causée par une pression constante
+            sur les nerfs <b>figure sur la liste</b> : l'assurance est tenue de fournir les
+            prestations.</li>
+            <li><b>Non reconnue</b> : elle souffre d'atroces migraines avec troubles de la
+            vision ; son médecin diagnostique une <b>tumeur au cerveau</b> qu'elle attribue
+            aux longues heures d'écran (électrosmog). Quelques spécialistes la suivent, mais
+            <b>rien n'est prouvé</b> et ces atteintes ne figurent pas sur la liste. Il lui
+            faudra prouver que le travail à l'écran est à l'origine de son mal — <b>ce qui
+            sera bien difficile</b>.</li>
+          </ul>
+        </div>
+        <div class="keybox"><h4>Qui paie quand l'assurance accidents n'est pas compétente</h4>
+          <p>L'assurance accidents n'est tenue à <b>aucune prestation</b> si les atteintes à
+          la santé, les dommages corporels, les lésions corporelles assimilées ou les
+          maladies <b>ne sont pas imputables à l'activité professionnelle</b>. La compétence
+          revient alors à l'<b>assurance maladie</b>.</p>
+        </div>`
+    },
+    {
+      h: "Les primes de l'assurance accidents",
+      html: `
+        <p><b>L'employeur est responsable du versement de l'ensemble des cotisations</b>,
+        pour les accidents et maladies professionnels comme pour les accidents non
+        professionnels. L'assurance accidents le considère comme son <b>seul débiteur</b>.
+        Il a toutefois le droit de <b>répercuter une partie des primes sur les
+        travailleurs</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Risque</th><th>Qui supporte la prime</th></tr>
+          <tr><td><b>Accidents professionnels</b> et <b>maladies professionnelles</b></td><td><b>Entièrement à la charge de l'employeur</b></td></tr>
+          <tr><td><b>Accidents non professionnels</b></td><td>Peuvent être <b>répercutés sur les travailleurs</b>. Si l'employeur en assume la totalité, il le fait <b>volontairement</b> et en faveur de ses employés.</td></tr>
+        </table></div>
+        <p><b>Le montant.</b> Les primes sont fixées en <b>pour mille (‰) du salaire
+        brut</b> — et non en pour cent comme l'AVS ou l'AC. Le salaire assuré est toutefois
+        <b>limité à un montant maximal</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Année 2027</th><th></th></tr>
+          <tr><td><b>Salaire maximal assuré LAA</b></td><td><b>148 200 fr.</b></td></tr>
+        </table></div>
+        <p>Le montant des primes dépend enfin de la <b>nature de l'activité de
+        l'entreprise</b> : on tient compte du <b>danger accru d'accidents</b> dans certaines
+        branches, et les activités sont réparties en <b>classes de risques</b>.</p>
+        <div class="keybox"><h4>Ce chiffre vaut aussi pour le chômage</h4>
+          <p>Le plafond LAA de <b>148 200 fr.</b> est le même que celui de l'<b>assurance
+          chômage</b> — c'est la LAA qui le fixe pour les deux. Il était déjà de 148 200 fr.
+          en 2024 et <b>reste à 148 200 fr. en 2027</b>. Le gain mensuel maximal de l'AC
+          (12 350 fr.) en découle directement : 148 200 ÷ 12.</p>
+        </div>`
+    },
+    {
+      h: "Les prestations pour soins et le remboursement des frais",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="3">Prestations LAA</th></tr>
+          <tr><th>Prestations pour soins et remboursement des frais</th><th>Prestations en espèces aux assurés</th><th>Prestations en espèces aux survivants</th></tr>
+          <tr>
+            <td><ul><li>Traitement médical</li><li>Moyens auxiliaires</li><li>Certains dommages matériels causés par l'accident</li><li>Frais de voyage, de transport et de sauvetage</li><li>Frais de transport du corps et frais funéraires</li></ul></td>
+            <td><ul><li>Indemnité journalière</li><li>Rente d'invalidité</li><li>Indemnité pour atteinte à l'intégrité</li><li>Allocation pour impotent</li></ul></td>
+            <td><ul><li>Rente de survivant au conjoint et, éventuellement, au conjoint divorcé</li><li>Rente d'orphelin</li></ul></td>
+          </tr>
+        </table></div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Frais des traitements médicaux</th><td>L'assurance prend en charge les frais de traitement médical et de soins consécutifs à un accident. <b>Il n'y a pas de franchise et pas de quote-part.</b> Sont comprises : les soins dispensés par les médecins et dentistes, les <b>séjours hospitaliers en commun</b>, les cures de réhabilitation, les soins des physiothérapeutes et chiropraticiens, les médicaments.</td></tr>
+          <tr><th>Frais des moyens auxiliaires</th><td>L'assurance paie les frais d'acquisition ou de location des moyens auxiliaires <b>simples et appropriés</b> — prothèses, fauteuil roulant, appareil acoustique.</td></tr>
+          <tr><th>Dommages matériels</th><td>L'assuré qui utilisait déjà un moyen auxiliaire avant son accident a droit à la couverture du dommage causé à la chose qui <b>remplace morphologiquement ou fonctionnellement une partie du corps</b>. Les frais de remplacement des <b>appareils auditifs</b> et des <b>prothèses dentaires</b> ne sont remboursés <b>que si le dommage est en rapport avec une lésion corporelle nécessitant un traitement</b>.</td></tr>
+          <tr><th>Frais de voyage, de transport et de sauvetage</th><td>Frais de <b>sauvetage, de dégagement et de transport</b> jusqu'à l'hôpital ou au médecin le plus proche. Par la suite, les frais de transport nécessaires à la guérison (transport dans un hôpital spécialisé). Le remboursement est <b>limité pour les accidents à l'étranger</b>.</td></tr>
+          <tr><th>Frais de transport du corps et frais funéraires</th><td>Transport du corps jusqu'au lieu où la personne sera ensevelie. Les frais funéraires sont remboursés <b>à hauteur d'un montant limite maximal</b>.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>La différence qui compte face à la LAMal</h4>
+          <p><b>Pas de franchise, pas de quote-part.</b> Un même traitement coûte à l'assuré
+          plusieurs centaines de francs s'il relève de la maladie, et <b>rien</b> s'il relève
+          de l'accident. C'est pourquoi la qualification accident / maladie est si disputée
+          en pratique.</p>
+        </div>`
+    },
+    {
+      h: "Les indemnités journalières LAA",
+      html: `
+        <p>Quatre sortes de prestations en espèces, pour <b>trois objectifs</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Couvrir la perte de gain</th><th>Couvrir les dépenses supplémentaires dues à l'impotence</th><th>Allouer une indemnité en capital — le prix de la douleur — en cas de séquelles durables</th></tr>
+          <tr><td>Indemnités journalières<br>Rente d'invalidité</td><td>Allocation pour impotent</td><td>Indemnité pour atteinte à l'intégrité</td></tr>
+        </table></div>
+        <p>L'indemnité journalière compense la perte de gain de l'assuré <b>incapable de
+        travailler</b> à la suite de l'accident.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Début</th><td>Dès le <b>troisième jour après l'accident</b> — soit un <b>délai d'attente de 2 jours</b></td></tr>
+          <tr><th>Fin</th><td>Jusqu'à ce que l'assuré <b>recouvre sa capacité de travail</b>, à son <b>décès</b>, ou à l'<b>ouverture du droit à la rente d'invalidité</b></td></tr>
+          <tr><th>Montant</th><td><b>80 % du gain assuré</b> en cas d'incapacité totale, réduites en conséquence si l'incapacité est partielle</td></tr>
+        </table></div>
+        <p>Le calcul part du <b>dernier salaire</b> de l'assuré, converti en <b>gain annuel
+        puis divisé par 365</b>. L'indemnité s'élève à 80 % du montant obtenu, et elle est
+        due <b>pour chaque jour, y compris les dimanches et les jours fériés</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Année 2027</th><th></th></tr>
+          <tr><td>Salaire maximal LAA</td><td><b>148 200 fr.</b></td></tr>
+          <tr><td>Gain journalier maximal assuré <i>(148 200 ÷ 365)</i></td><td><b>406 fr.</b></td></tr>
+          <tr><td>Indemnité journalière maximale assurée <i>(406 × 80 %)</i></td><td><b>324,80 fr.</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Qui touche l'indemnité, et ce que l'employeur doit de sa poche</h4>
+          <p>L'indemnité journalière AA est <b>en principe versée à l'employeur</b>, à
+          charge pour lui de la reverser à l'employé en lieu et place du salaire qu'il est
+          tenu de continuer à payer. Employeur et travailleur peuvent s'entendre pour
+          qu'elle soit <b>directement versée au travailleur</b>.</p>
+          <p>Deux montants restent à la charge de l'employeur :</p>
+          <ul>
+            <li><b>80 % du salaire pendant le délai d'attente</b> — les deux premiers
+            jours ;</li>
+            <li>pour les revenus <b>supérieurs au salaire maximal LAA</b>, la <b>différence
+            entre le montant des indemnités journalières et 80 % du salaire</b>. Il doit la
+            payer aussi longtemps que dure son obligation en vertu de l'<b>échelle des
+            années de travail</b>.</li>
+          </ul>
+        </div>`
+    },
+    {
+      h: "La rente d'invalidité LAA",
+      html: `
+        <p>Le droit aux indemnités journalières prend fin dès que les conditions de la rente
+        d'invalidité LAA sont remplies.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Début et fin</th><td>La rente naît dès que l'<b>incapacité de gain est reconnue</b> — mêmes principes que pour la rente AI. Elle prend fin dès que l'assuré <b>recouvre sa pleine capacité de gain</b> ou à son <b>décès</b>.<br><b>L'accident doit se produire avant l'âge de référence</b> : les personnes qui exercent une activité lucrative après l'âge de référence <b>ne reçoivent pas de rente d'invalidité</b> en cas d'accident.</td></tr>
+          <tr><th>Seuil</th><td>Une rente est versée à partir d'un degré d'invalidité de <b>10 %</b></td></tr>
+          <tr><th>Montant</th><td><b>80 % du salaire assuré</b> en cas d'invalidité totale, réduit en conséquence lorsque l'invalidité est partielle</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Deux différences majeures avec l'AI et la PP</h4>
+          <ul>
+            <li><b>Le seuil est de 10 %</b>, contre <b>40 %</b> dans l'AI et la PP. Une
+            atteinte légère qui ne donne droit à rien dans l'AI ouvre un droit dans
+            l'AA.</li>
+            <li><b>Pas de paliers.</b> L'assuré reçoit <b>très exactement le montant
+            correspondant au pourcentage de son invalidité</b>. Pour une invalidité de
+            46 %, la rente AA s'élève à <b>46 %</b> de la rente entière.</li>
+          </ul>
+          <p><i>Le support ajoute qu'une invalidité de 46 % donnerait droit « à un quart de
+          rente » dans l'AI et la PP. C'est la formulation d'avant 2022 : sous le système
+          linéaire, 46 % donnent aujourd'hui 25 + (6 × 2,5) = <b>40 %</b> dans l'AI et la
+          PP. L'idée reste juste — l'AA est plus généreuse sur ce point — mais le chiffre
+          cité est périmé.</i></p>
+        </div>
+        <p><b>Réduction pour les accidents survenus après 45 ans.</b> Lorsque l'accident se
+        produit après l'âge de 45 ans, la rente est <b>réduite au moment où l'assuré atteint
+        l'âge de l'AVS</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Degré d'invalidité</th><th>Réduction</th></tr>
+          <tr><td><b>Inférieur à 40 %</b></td><td><b>1 %</b> pour chaque année entière comprise entre le jour des 45 ans et le jour de l'accident</td></tr>
+          <tr><td><b>Supérieur à 40 %</b></td><td><b>2 %</b> pour chaque année entière comprise entre le jour des 45 ans et le jour de l'accident</td></tr>
+        </table></div>
+        <p>Ces réductions sont introduites <b>progressivement de 2025 à 2029</b> et
+        s'appliquent aux personnes qui atteindront l'âge de référence AVS <b>à partir de
+        2025</b>.</p>`
+    },
+    {
+      h: "L'ordre des trois rentes d'invalidité et la rente complémentaire AA",
+      html: `
+        <p>En cas d'incapacité de gain par suite d'accident, le travailleur peut en principe
+        compter sur <b>trois sources de revenu de substitution</b> : la rente AI, la rente
+        d'invalidité PP et la rente d'invalidité AA. Elles se combinent dans un <b>ordre
+        strict</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Rang</th><th>Rente</th><th>Règle</th></tr>
+          <tr><td><b>1</b></td><td><b>Rente AI</b></td><td>Versée en premier. Elle est <b>toujours payée dans sa totalité</b>.</td></tr>
+          <tr><td><b>2</b></td><td><b>Rente d'invalidité AA</b></td><td>Vient ensuite. Elle <b>complète</b> les autres prestations de manière à couvrir <b>90 % du gain annuel assuré</b>. C'est pourquoi on l'appelle la <b>« rente complémentaire »</b>.</td></tr>
+          <tr><td><b>3</b></td><td><b>Rente d'invalidité PP</b></td><td>Vient en dernier. Lorsque la rente AI jointe à la rente AA <b>n'arrive pas à couvrir 90 %</b> du salaire — par exemple parce que le revenu était supérieur au salaire maximal LAA — la PP verse aussi des <b>prestations légales</b> et, si cela a été convenu, des <b>prestations surobligatoires</b>.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>La mécanique en une phrase</h4>
+          <p><b>L'AI paie tout, l'AA complète jusqu'à 90 %, la PP bouche ce qui manque
+          encore.</b> Le plafond global est donc de <b>90 % du gain assuré</b>, et c'est ce
+          plafond qui explique le mot « complémentaire ».</p>
+        </div>
+        <p><b>L'allocation pour impotent AA.</b> Si, en raison de son invalidité, l'assuré a
+        besoin de façon permanente de l'aide d'autrui, il y a droit comme dans l'AI. Elle
+        dépend du degré de dépendance et se calcule sur le <b>gain journalier maximal
+        assuré</b> (406 fr. en 2027) :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Impotence</th><th>Multiple</th><th>Montant mensuel 2027</th></tr>
+          <tr><td>Légère</td><td><b>2 ×</b></td><td>812 fr.</td></tr>
+          <tr><td>Moyenne</td><td><b>4 ×</b></td><td>1 624 fr.</td></tr>
+          <tr><td>Grave</td><td><b>6 ×</b></td><td>2 436 fr.</td></tr>
+        </table></div>
+        <p>Les allocations pour impotent AA sont payées <b>mensuellement</b>.</p>`
+    },
+    {
+      h: "L'indemnité pour atteinte à l'intégrité",
+      html: `
+        <p>Les accidents peuvent laisser des séquelles. Si elles sont importantes et
+        durables, elles donnent droit à une prestation en espèces appelée <b>indemnité en
+        capital</b>. Cette prestation doit être comprise comme le <b>« prix de la douleur »</b>
+        — <i>Schmerzensgeld</i> — pour les atteintes physiques ou mentales subies.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Conditions</th><td>Selon la LAA, l'atteinte à l'intégrité <b>physique ou mentale</b> doit être <b>importante et durable</b>. Sont réputées comme telles la <b>perte d'un membre</b> (doigts, main, bras, pied, jambe), les <b>très graves défigurations</b> ou les <b>graves atteintes aux fonctions cérébrales</b>.</td></tr>
+          <tr><th>Montant</th><td>Un <b>versement unique</b>. Son montant correspond <b>tout au plus au gain maximal assuré</b> tel que fixé à l'époque de l'accident — <b>148 200 fr. en 2027</b>. Les directives pour l'évaluation sont fixées en <b>annexe de l'OAA</b> ; pour les atteintes les plus courantes, l'indemnisation est exprimée <b>en pour cent du salaire annuel maximal assuré</b>.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Le barème de quelques atteintes courantes</h4>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th>Atteinte</th><th>% du plafond LAA</th><th>Montant 2027</th></tr>
+            <tr><td>Perte d'un pouce</td><td>20 %</td><td>29 640 fr.</td></tr>
+            <tr><td>Perte d'un œil</td><td>30 %</td><td>44 460 fr.</td></tr>
+            <tr><td>Perte d'une main</td><td>40 %</td><td>59 280 fr.</td></tr>
+            <tr><td>Grave défiguration du visage</td><td>50 %</td><td>74 100 fr.</td></tr>
+          </table></div>
+          <p>Noter que cette indemnité <b>ne dépend pas du salaire de l'assuré</b> : elle se
+          calcule toujours sur le <b>plafond</b>. Deux assurés aux revenus très différents
+          touchent exactement la même somme pour la même atteinte.</p>
+        </div>`
+    },
+    {
+      h: "Les prestations en espèces aux survivants",
+      html: `
+        <p>Lorsque l'assuré décède des suites d'un accident, de lésions corporelles
+        assimilées ou d'une maladie professionnelle, l'assurance alloue des rentes aux
+        survivants. Les ayants droit sont <b>exclusivement</b> le <b>conjoint survivant</b>
+        (veuf ou veuve) et les <b>enfants</b>. Les <b>conjoints divorcés</b> y ont également
+        droit s'ils remplissent certaines conditions.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Veuve</th>
+            <td>Rente de survivant de <b>40 % du gain assuré</b>, si le <b>mariage a été conclu avant l'accident</b> et si <b>l'une</b> des conditions suivantes est remplie :
+              <ul>
+                <li>avoir des <b>enfants</b> (ayant droit à une rente ou ne pouvant plus y prétendre) ;</li>
+                <li>avoir <b>plus de 45 ans</b> au moment du décès de l'assuré ;</li>
+                <li>être elle-même <b>invalide au 2/3</b>.</li>
+              </ul>
+              <b>Si aucune de ces conditions n'est remplie</b>, elle reçoit une <b>indemnité en capital</b> échelonnée selon les années de mariage :
+              <ul>
+                <li>moins d'une année de mariage : <b>1 ×</b> le montant annuel de la rente de survivant ;</li>
+                <li>entre 1 et 5 ans : <b>3 ×</b> ;</li>
+                <li>plus de 5 ans : <b>5 ×</b>.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Veuf</th>
+            <td>Rente de survivant de <b>40 % du gain assuré</b>, si le mariage a été conclu avant l'accident. Il doit <b>en plus</b> :
+              <ul>
+                <li>avoir des <b>enfants à charge</b> ayant eux-mêmes droit à une rente d'orphelin AA, <b>ou</b></li>
+                <li>être lui-même <b>invalide au 2/3 ou plus</b>.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Conjoint divorcé</th>
+            <td>Assimilé au veuf ou à la veuve lorsque l'assuré décédé <b>était tenu à aliments</b> envers lui ou elle. La rente se monte <b>tout au plus au montant versé pour son entretien</b>, au maximum à <b>20 % du gain assuré</b>.</td>
+          </tr>
+          <tr>
+            <th>Enfant</th>
+            <td>Rente d'orphelin de <b>15 % du gain assuré</b> si orphelin de père <b>ou</b> de mère, et de <b>25 %</b> si orphelin de <b>père et de mère</b>. Versée jusqu'à <b>18 ans révolus</b>, ou jusqu'à la fin de la formation si elle n'est pas terminée, <b>au maximum jusqu'à 25 ans révolus</b>.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Une inégalité à relever</h4>
+          <p>Le <b>veuf</b> n'a <b>ni</b> la condition d'âge de 45 ans <b>ni</b> le droit à
+          l'indemnité en capital de remplacement. Sans enfant à charge et sans invalidité
+          des deux tiers, il n'a <b>rien</b>, là où la veuve dans la même situation touche
+          au moins un capital. C'est l'inverse de la PP, qui met veufs et veuves à égalité.</p>
+        </div>
+        <p><b>Réduction des rentes.</b> Les rentes sont <b>proportionnellement réduites</b>
+        lorsque :</p>
+        <ul>
+          <li>le total des rentes de veuve/veuf et d'orphelin dépasse <b>70 % du gain
+          assuré</b> ; ou</li>
+          <li>le total des rentes de veuve/veuf, d'orphelin <b>et du conjoint divorcé</b>
+          dépasse <b>90 % du gain assuré</b>.</li>
+        </ul>
+        <p><b>Rente complémentaire AA aux survivants.</b> Même mécanique que pour
+        l'invalidité, avec l'AVS à la place de l'AI : la <b>rente pour survivant AVS</b> est
+        versée en premier ; la <b>rente de survivant AA</b> vient ensuite et est réduite si
+        les deux dépassent <b>90 % du gain assuré LAA</b> ; la <b>rente de survivant PP</b>
+        vient en dernier, en complément si l'AVS et l'AA n'atteignent pas 90 %.</p>`
+    },
+    {
+      h: "Le cas chiffré de M. Poulin : les trois étapes du raisonnement",
+      html: `
+        <p>M. Poulin tient une épicerie. Il meurt subitement dans un accident, laissant une
+        femme et <b>4 enfants entre 4 et 15 ans</b>. La méthode se déroule toujours dans cet
+        ordre.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="3">1. Qui a droit à une rente ?</th></tr>
+          <tr><td><b>Enfants</b></td><td>Tous ont moins de 18 ans : chacun a droit à une rente d'orphelin</td><td>4 × 15 % = <b>60 %</b></td></tr>
+          <tr><td><b>Veuve</b></td><td>Elle a des enfants à charge : elle remplit donc les conditions</td><td>1 × 40 % = <b>40 %</b></td></tr>
+          <tr><td colspan="2"><b>Total</b></td><td><b>100 %</b></td></tr>
+        </table></div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>2. Y a-t-il lieu de réduire les prestations ? <i>(limite des 70 % / 90 %)</i></th></tr>
+          <tr><td>La limite des <b>70 %</b> s'applique ici — veuve et enfants, sans conjoint divorcé. Le total de 100 % dépasse cette limite : les rentes <b>devront être réduites</b> en conséquence.</td></tr>
+        </table></div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>3. La rente AA sera-t-elle complémentaire, et y a-t-il un droit à une PP ?</th></tr>
+          <tr><td>
+            <ul>
+              <li>Les rentes AA sont réduites si, <b>jointes aux rentes AVS</b>, elles dépassent <b>90 % du gain assuré</b>.</li>
+              <li>La rente PP n'est allouée <b>que si</b> les rentes AVS et AA <b>ne couvrent pas 90 %</b> du gain de l'assuré.</li>
+            </ul>
+          </td></tr>
+        </table></div>
+        <div class="keybox"><h4>Ne pas confondre les deux limites</h4>
+          <p><b>70 % / 90 %</b> — c'est la réduction <b>interne</b> à l'AA, entre les
+          survivants eux-mêmes : 70 % sans conjoint divorcé, 90 % avec.</p>
+          <p><b>90 %</b> — c'est aussi, mais séparément, le plafond de <b>coordination</b>
+          entre l'AVS, l'AA et la PP. Les deux étapes se suivent, elles ne se confondent
+          pas : on réduit d'abord entre survivants, on coordonne ensuite entre
+          assurances.</p>
+        </div>`
+    },
+    {
+      h: "Réduction et refus des prestations",
+      html: `
+        <p>L'assureur accidents peut dans certaines circonstances <b>réduire</b> les
+        prestations, voire les <b>refuser</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Concours de plusieurs causes de dommage</th>
+            <td>L'accident ou la maladie professionnelle ne sont pas toujours les seules
+            causes du dommage. Le principe est alors :
+              <ul>
+                <li><b>Entièrement à la charge de l'assurance accidents</b> : les prestations de soins, le remboursement des frais, l'allocation pour impotent et les <b>indemnités journalières</b>.</li>
+                <li><b>Réduites de façon appropriée</b> : les prestations d'invalidité, les prestations pour survivants et les indemnités pour atteinte à l'intégrité.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Accident causé par la <b>faute</b> de l'assuré</th>
+            <td>Accidents professionnels <b>et</b> non professionnels : l'assurance
+            <b>refuse toute prestation</b>. <b>La seule exception concerne les frais
+            funéraires en cas de décès.</b> Exemple : automutilation ou suicide.</td>
+          </tr>
+          <tr>
+            <th>Accident causé par une <b>négligence grave</b></th>
+            <td><b>Accidents non professionnels seulement.</b> L'<b>indemnité
+            journalière</b> peut être réduite pendant les <b>deux premières années</b> qui
+            suivent l'accident. La réduction <b>ne peut excéder la moitié</b> de son
+            montant. <b>Les autres prestations sont allouées sans restriction.</b> La
+            <b>négligence légère n'entraîne aucune réduction.</b></td>
+          </tr>
+          <tr>
+            <th>Crimes et délits</th>
+            <td>Lorsque l'assuré se blesse en commettant un acte criminel ou un délit,
+            l'assurance est en droit de <b>réduire sa prestation, voire de la refuser</b>.</td>
+          </tr>
+          <tr>
+            <th>Dangers extraordinaires et entreprises téméraires</th>
+            <td><b>Seulement pour les accidents non professionnels</b> : les prestations sont
+            <b>refusées ou réduites</b>.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Exemple : M. Sautier, et les trois degrés de la faute</h4>
+          <p>M. Sautier roule à <b>130 km/h sur une route limitée à 80</b>. Il perd le
+          contrôle de son véhicule, sort de la route et finit sa course contre un arbre. Le
+          conducteur est grièvement blessé.</p>
+          <p>Il est coupable d'une <b>négligence grave</b> — excès de vitesse — raison pour
+          laquelle l'assurance <b>réduira ses indemnités journalières</b>, de moitié au
+          maximum et pendant deux ans au plus. Ses <b>frais de soins</b>, en revanche,
+          seront <b>intégralement pris en charge</b>.</p>
+          <p>Les trois degrés à distinguer : <b>négligence légère</b> → aucune réduction ;
+          <b>négligence grave</b> → réduction des seules indemnités journalières ;
+          <b>faute</b> (intention) → refus de toute prestation, sauf les frais funéraires.</p>
+        </div>`
+    },
+    {
+      h: "Financement de l'assurance accidents",
+      html: `
+        <p>L'assurance accidents combine <b>deux systèmes</b> de financement — c'est une
+        particularité qu'elle ne partage avec aucune autre assurance sociale.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Système</th><th>Ce qu'il finance</th></tr>
+          <tr><td><b>Couverture des besoins</b><br><i>les recettes courantes</i></td><td>Les <b>indemnités journalières</b>, les <b>prestations de soins</b> (frais de soins, traitement médical) et les autres prestations d'assurance <b>de courte durée</b></td></tr>
+          <tr><td><b>Capitalisation</b><br><i>les réserves mathématiques, le capital de couverture</i></td><td>Les <b>rentes d'invalidité et de survivants en cours</b> — des engagements fixes et de longue durée, pour lesquels il faut constituer une <b>provision à hauteur de la réserve actuarielle requise</b></td></tr>
+        </table></div>
+        <p>Les fonds à disposition des assureurs accidents proviennent de <b>trois
+        sources</b> :</p>
+        <ul>
+          <li>les <b>primes</b> des employeurs et des travailleurs ;</li>
+          <li>le <b>rendement des capitaux</b> — les réserves placées sur le marché des
+          capitaux ;</li>
+          <li>le <b>produit d'actions récursoires</b> contre les éventuels tiers
+          responsables de l'accident.</li>
+        </ul>
+        <div class="keybox"><h4>Le recours, troisième source de financement</h4>
+          <p>Selon les règles en vigueur, les assureurs accidents doivent indemniser
+          <b>tout de suite</b> les cas assurés. Ils peuvent <b>ensuite</b> se retourner
+          contre les auteurs de l'accident ou recourir contre leur assurance de
+          responsabilité civile. Les recours — ou <b>actions récursoires</b> — occupent une
+          place importante dans la liquidation des cas d'accidents, étant donné le rôle que
+          joue le <b>comportement humain</b> dans ce genre de sinistre.</p>
+          <p>L'ordre est donc : <b>payer d'abord, se retourner ensuite</b>. L'assuré n'a
+          jamais à attendre qu'on établisse les responsabilités.</p>
+        </div>`
+    },
+    {
+      h: "Suva, assureurs privés, caisses-maladie et caisse supplétive",
+      html: `
+        <p>L'assurance accidents professionnels est exécutée par divers organismes, dont les
+        principaux sont la <b>Suva</b>, les <b>assureurs privés (autorisés)</b> et les
+        <b>caisses maladie (reconnues)</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Entreprises soumises à la Suva</th>
+            <td>Certaines entreprises ont l'<b>obligation</b> de conclure leur assurance
+            accidents professionnels auprès de la <b>Suva</b> — la Caisse nationale suisse
+            d'assurance en cas d'accident. Les détails de l'affiliation sont réglés par la
+            <b>LAA et l'OAA</b>. Principaux secteurs soumis <i>(liste non exhaustive)</i> :
+            entreprises de l'<b>industrie du bâtiment</b>, entreprises <b>industrielles</b>,
+            entreprises <b>commerciales</b> (arts et métiers), entreprises de
+            <b>communications et de transports</b>, entreprises de <b>travail
+            temporaire</b>, <b>écoles des métiers et ateliers protégés</b>,
+            <b>administration fédérale</b> et entreprises et établissements de la
+            Confédération.</td>
+          </tr>
+          <tr>
+            <th>Autres entreprises</th>
+            <td>Celles qui ne sont pas soumises à la Suva doivent s'assurer contre les
+            accidents professionnels auprès d'un <b>assureur privé autorisé</b> ou d'une
+            <b>caisse-maladie reconnue</b>.</td>
+          </tr>
+          <tr>
+            <th>La caisse supplétive</th>
+            <td>Créée par les <b>assureurs privés</b> pratiquant l'assurance accidents
+            professionnels, elle leur sert de <b>filet de sécurité</b>. Elle intervient :
+              <ul>
+                <li>lorsque l'<b>employeur n'est plus en mesure de faire face à ses engagements</b> ; ou</li>
+                <li>lorsque l'<b>organisme auprès duquel l'employeur a conclu l'assurance obligatoire devient insolvable</b>.</li>
+              </ul>
+            </td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Ne pas confondre les trois « supplétives »</h4>
+          <ul>
+            <li><b>Caisse supplétive LAA</b> — filet de sécurité des assureurs privés
+            accidents, contre l'insolvabilité de l'employeur ou de l'assureur.</li>
+            <li><b>Institution supplétive LPP</b> — caisse de prévoyance de dernier recours
+            (indépendants volontaires, employeurs sans caisse, chômeurs, libre passage non
+            transférable).</li>
+            <li><b>Fonds de garantie LPP</b> — filet financier de la prévoyance
+            professionnelle, Centrale du 2<sup>e</sup> pilier.</li>
+          </ul>
+        </div>`
     }
   ]);
 })();
