@@ -889,8 +889,422 @@
         <p>Elle est d'une <b>durée limitée</b> : versée jusqu'au <b>18<sup>e</sup>
         anniversaire</b> de l'enfant, ou jusqu'à la <b>fin de la formation</b>, mais
         <b>jamais au-delà de ses 25 ans révolus</b>.</p>
-        <p>Son montant se lit dans l'échelle 44 : elle vaut <b>40 %</b> de la rente de
-        vieillesse (colonne « rente d'orphelin ou pour enfant »).</p>`
+        <p>Son montant correspond à <b>40 % de la rente de vieillesse</b> du parent
+        retraité — c'est la colonne « rente d'orphelin ou pour enfant » de l'échelle 44.</p>
+        <p>Lorsque <b>les deux parents sont à la retraite</b>, chacun des deux conjoints
+        reçoit une rente pour enfant, mais d'un montant <b>réduit</b> : le total des deux
+        rentes ne doit pas dépasser <b>60 % de la rente de vieillesse maximale</b>.</p>
+        <div class="keybox"><h4>Exemple : M. Bloc</h4>
+          <p>65 ans, à la retraite, il reçoit tous les mois sa rente de vieillesse. Il a eu
+          un enfant à 53 ans ; son fils a aujourd'hui 12 ans. M. Bloc reçoit, <b>en plus</b>
+          de sa rente AVS, une rente pour enfant de <b>40 % de sa rente de vieillesse</b>.</p>
+        </div>`
+    },
+    {
+      h: "L'allocation pour impotent de l'AVS",
+      html: `
+        <p>De nombreuses personnes ne sont plus, ou qu'imparfaitement, en mesure
+        d'accomplir les <b>actes ordinaires de la vie</b> — se lever, s'habiller, se laver,
+        manger — en raison de leur handicap. On parle alors d'<b>impotence</b>. Ces
+        personnes <b>dépendent de l'aide de tiers</b> et habitent souvent dans des
+        établissements spécialisés.</p>
+        <ul>
+          <li>L'impotence peut être <b>grave, moyenne ou légère</b> ;</li>
+          <li>le bénéficiaire doit être <b>domicilié en Suisse</b> ;</li>
+          <li>le droit est soumis à un <b>délai de carence de six mois</b> : l'impotence
+          doit avoir duré au moins six mois <b>sans interruption</b>.</li>
+        </ul>
+        <div class="keybox"><h4>Montants 2027 — et une incohérence du support</h4>
+          <p>Le texte de la leçon annonce une fourchette de <b>252 à 1 008 fr.</b> par
+          mois, mais l'exemple de Mme Faure — hémiplégique, degré grave, en EMS — parle
+          de <b>1 024 fr.</b> Les deux ne peuvent pas être justes en même temps.</p>
+          <p>L'explication : l'allocation de l'AVS se calcule en pourcentage de la <b>rente
+          de vieillesse minimale</b> — 20 % pour une impotence légère, 50 % pour une
+          moyenne, 80 % pour une grave.</p>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th>Degré</th><th>% de la rente minimale</th><th>2026 (min. 1 260 fr.)</th><th><b>2027 (min. 1 280 fr.)</b></th></tr>
+            <tr><td>Léger</td><td>20 %</td><td>252 fr.</td><td><b>256 fr.</b></td></tr>
+            <tr><td>Moyen</td><td>50 %</td><td>630 fr.</td><td><b>640 fr.</b></td></tr>
+            <tr><td>Grave</td><td>80 %</td><td>1 008 fr.</td><td><b>1 024 fr.</b></td></tr>
+          </table></div>
+          <p>La fourchette « 252 à 1 008 » est donc celle de <b>2026</b> : le support n'a
+          pas été mis à jour sur cette phrase, alors que l'exemple l'a été. <b>Pour 2027,
+          retenir 256 à 1 024 fr.</b></p>
+        </div>`
+    },
+    {
+      h: "Contribution aux frais des moyens auxiliaires",
+      html: `
+        <p>Les retraités vivant en Suisse ont droit à une contribution aux frais des
+        <b>moyens auxiliaires</b> nécessaires pour développer leur <b>autonomie
+        personnelle</b>. Ces moyens sont répertoriés dans une <b>liste</b> : on y trouve
+        par exemple le coût de la <b>location</b> d'un fauteuil roulant non automobile, des
+        appareils acoustiques, des chaussures orthopédiques, des lunettes-loupes, des
+        perruques.</p>`
+    },
+    {
+      h: "La rente de survivants AVS : le principe",
+      html: `
+        <p>La rente de survivants a pour but d'empêcher que le décès d'un conjoint ne mette
+        <b>financièrement en difficulté</b> l'autre conjoint et ses enfants.</p>
+        <p>Le <b>partenariat enregistré</b> est assimilé au mariage : le partenaire
+        survivant prend la position d'un <b>veuf</b> — et donc, jusqu'à la révision en
+        cours, le régime le moins favorable.</p>
+        <p>Trois types de prestations : la <b>rente de veuve</b>, la <b>rente de veuf</b> et
+        la <b>rente d'orphelin</b>.</p>`
+    },
+    {
+      h: "La rente de veuve",
+      html: `
+        <p>Si le mari décède, son épouse reçoit une rente de veuve égale à <b>80 % de la
+        rente du défunt</b>, si <b>l'une des deux</b> conditions suivantes est remplie :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Condition</th><th>Détail</th></tr>
+          <tr>
+            <td><b>Avec enfant</b> — durée illimitée</td>
+            <td>Elle a <b>un ou plusieurs enfants au moment du veuvage</b>. Peu importe
+            qu'il s'agisse d'enfants communs, de la veuve, du défunt ou d'enfants adoptés,
+            et peu importe qu'ils soient <b>adultes et déjà indépendants</b>.</td>
+          </tr>
+          <tr>
+            <td><b>Sans enfant</b> — durée illimitée</td>
+            <td>Elle a <b>45 ans révolus</b> <u>et</u> est mariée depuis <b>au moins cinq
+            ans</b> au moment du décès.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Deux cas opposés</h4>
+          <ul>
+            <li><b>M. Ramon</b> décède d'un accident. Il laisse une femme et deux enfants
+            de 7 et 13 ans. Mme Ramon a droit à une rente de veuve <b>qui ne s'éteindra
+            qu'à sa mort ou à son remariage</b>.</li>
+            <li><b>M. Sodal</b> meurt subitement. Le mariage a duré 10 ans, mais Mme Sodal
+            a <b>44 ans</b>. Les deux conditions sans enfant sont cumulatives : la durée du
+            mariage est remplie, l'âge ne l'est pas. <b>Elle n'a pas droit à la rente de
+            veuve.</b></li>
+          </ul>
+        </div>
+        <p><b>L'épouse divorcée</b> a également droit à une rente de veuve, pour autant
+        qu'elle remplisse les conditions sur la durée du mariage, l'âge au moment du décès
+        et / ou la présence d'enfants.</p>
+        <p><b>Extinction :</b> la rente de veuve s'éteint au <b>décès</b> de l'ayant droit
+        ou à son <b>remariage</b>.</p>`
+    },
+    {
+      h: "Coexistence d'une rente de survivant et d'une rente de vieillesse ou d'invalidité",
+      html: `
+        <p>S'il existe en même temps un droit à une rente de vieillesse <b>et</b> à une
+        rente de veuve ou de veuf, <b>seule la rente la plus élevée est versée</b>. La même
+        règle s'applique entre une rente d'invalidité et une rente de survivant : on ne
+        cumule jamais deux rentes du premier pilier.</p>
+        <p>Mais il y a un correctif en faveur des petites rentes : <b>la propre rente de
+        vieillesse ou d'invalidité est augmentée de 20 %</b>, pour autant que la rente
+        maximale ne soit pas atteinte. C'est l'objet de la deuxième colonne de l'échelle 44,
+        intitulée « rente de vieillesse et d'invalidité pour veuves / veufs ».</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Revenu annuel moyen déterminant</th><th>Rente ordinaire</th><th>Rente majorée de 20 %</th></tr>
+          <tr><td>jusqu'à 15 360</td><td>1 280</td><td><b>1 536</b></td></tr>
+          <tr><td>jusqu'à 30 720</td><td>1 613</td><td><b>1 935</b></td></tr>
+          <tr><td>jusqu'à 61 440</td><td>2 150</td><td><b>2 560</b> <i>(plafonné au maximum)</i></td></tr>
+        </table></div>
+        <p>La majoration de 20 % cesse donc de produire son effet dès que le plafond de
+        2 560 fr. est atteint.</p>`
+    },
+    {
+      h: "La rente de veuf et la révision en cours",
+      html: `
+        <p><b>Le régime ancien :</b> les veufs avaient droit à une rente de <b>80 %</b> de
+        la rente du défunt, mais <b>uniquement s'ils avaient un enfant à charge de moins de
+        18 ans</b>, et la rente était <b>limitée dans le temps</b> jusqu'au
+        18<sup>e</sup> anniversaire du plus jeune enfant.</p>
+        <p>Selon un jugement de la <b>Cour européenne des droits de l'homme</b>, cette
+        différence de traitement par rapport aux veuves est <b>inadmissible</b>. Le
+        législateur suisse doit éliminer cette inégalité.</p>
+        <p>En attendant la révision de la loi, la <b>réglementation transitoire de
+        l'OFAS</b>, en vigueur depuis le <b>11 octobre 2022</b>, s'applique aux veufs avec
+        enfants :</p>
+        <ul>
+          <li>un homme veuf a droit à une rente de veuf — <b>tout comme une femme veuve</b>
+          — si, au moment du veuvage, il a <b>un ou plusieurs enfants</b>,
+          <b>indépendamment de l'âge de l'enfant</b> ;</li>
+          <li>le droit ne s'éteint plus aux 18 ans du plus jeune enfant mais, comme pour la
+          rente de veuve, <b>au remariage, au décès, ou au remplacement par une rente plus
+          élevée</b>.</li>
+        </ul>
+        <div class="keybox"><h4>Où en est la révision</h4>
+          <p>Le Conseil fédéral veut éliminer l'inégalité et adapter le système à
+          l'évolution de la société. Le <b>23 octobre 2024</b>, il a pris connaissance des
+          résultats de la consultation et adopté le message à l'attention du Parlement. Le
+          <b>Conseil national a approuvé le projet à l'automne 2025</b>. Le Conseil des
+          États doit encore achever l'examen, les divergences doivent être éliminées, et un
+          référendum reste possible : la nouvelle réglementation <b>n'entrera en vigueur
+          qu'en 2027 ou 2028 au plus tôt</b>.</p>
+        </div>`
+    },
+    {
+      h: "La rente d'orphelin",
+      html: `
+        <p>Les enfants dont le père ou la mère est décédé(e) reçoivent une rente d'orphelin
+        qui se monte à <b>40 % de la rente de vieillesse</b>. Les <b>enfants adoptés et
+        recueillis</b> sont ayants droit au même titre que les <b>enfants naturels</b>.</p>
+        <p>La rente est d'une <b>durée limitée</b> :</p>
+        <ul>
+          <li>jusqu'au <b>18<sup>e</sup> anniversaire</b> de l'enfant ;</li>
+          <li>et jusqu'à la <b>fin de la formation</b> si l'enfant ne l'avait pas encore
+          terminée au moment du décès, <b>mais pas au-delà de son 25<sup>e</sup>
+          anniversaire</b>.</li>
+        </ul>
+        <p>Lorsque <b>les deux parents décèdent</b>, les enfants reçoivent en principe
+        <b>deux rentes</b>, dont la somme ne peut excéder <b>60 % de la rente de vieillesse
+        maximale</b> — la même limite que pour la rente pour enfant de deux parents
+        retraités.</p>
+        <div class="keybox"><h4>Exemple</h4>
+          <p>La petite <b>Sarah</b>, 6 ans, vient de perdre son père. Elle recevra une rente
+          équivalant à <b>40 % de la rente de vieillesse de son père</b>.</p>
+        </div>`
+    },
+    {
+      h: "L'AI : « la réadaptation prime la rente »",
+      html: `
+        <p>C'est le principe directeur de l'assurance-invalidité, et la clé de toute
+        question sur l'AI. Cette assurance a pour but de <b>rétablir la capacité de gain</b>
+        des personnes handicapées. L'idée de base : toute personne en âge de travailler
+        doit, dans toute la mesure du possible, <b>pourvoir à son entretien</b>.</p>
+        <p>Les <b>mesures de réhabilitation</b> sont donc au cœur de l'action de l'AI. Un
+        invalide ne peut faire valoir son droit à la rente d'invalidité ou, selon les cas, à
+        l'allocation pour impotent, <b>que lorsque ces mesures n'ont pas atteint leur
+        but</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="2">Mesures de réinsertion professionnelles et moyens auxiliaires</th></tr>
+          <tr><td colspan="2">
+            <ul>
+              <li><b>Mesures d'ordre professionnel, scolaire et médical</b> (le médical jusqu'à l'âge de 20 ans seulement) pour permettre à l'assuré de retrouver sa capacité de gain</li>
+              <li><b>Moyens et appareils auxiliaires</b> servant à développer l'autonomie personnelle du handicapé dans sa vie professionnelle et privée</li>
+              <li><b>Indemnités journalières</b> pendant la durée de la période de réadaptation</li>
+            </ul>
+          </td></tr>
+          <tr><th>Le but est atteint</th><th>Le but n'est pas ou n'est que partiellement atteint</th></tr>
+          <tr>
+            <td><b>Pas de rente</b><br>La personne handicapée peut pourvoir à son entretien.</td>
+            <td><b>Rente AI</b> et éventuellement <b>rente pour enfant</b> :
+              <ul>
+                <li><b>Rente complète</b> en cas d'invalidité permanente (la personne n'est plus en mesure de gagner sa vie)</li>
+                <li><b>Rente partielle</b> en cas d'invalidité partielle (elle est encore en partie capable de gagner sa vie)</li>
+                <li><b>Rente pour enfant</b> jusqu'à 18 ans révolus, et jusqu'à 25 ans révolus s'il est en formation</li>
+              </ul>
+            </td>
+          </tr>
+          <tr><td colspan="2"><b>Droit éventuel à l'allocation pour impotent</b> — le montant varie : il est par exemple <b>plus élevé si la personne vit à la maison</b> et non dans un foyer.</td></tr>
+        </table></div>`
+    },
+    {
+      h: "Les mesures de réadaptation de l'AI",
+      html: `
+        <p><b>Personnes adultes.</b> Lorsqu'un adulte ne peut plus exercer son métier par
+        suite de maladie ou d'accident, l'assurance évalue d'abord sa <b>capacité de gain
+        résiduelle</b>.</p>
+        <ul>
+          <li>Les <b>offices AI</b> sont à la fois des <b>centres de conseils</b> et des
+          <b>services de placement</b>. Le <b>reclassement professionnel</b> — apprentissage
+          d'un nouveau métier — fait partie de ces mesures.</li>
+          <li>Entre l'évaluation des aptitudes résiduelles et le recyclage proprement dit,
+          l'invalide reçoit des <b>indemnités journalières</b>.</li>
+          <li>L'AI prend en charge les <b>moyens auxiliaires</b> : fauteuils roulants,
+          sièges et plates-formes de monte-escaliers, équipement spécial pour ordinateurs.</li>
+        </ul>
+        <div class="keybox"><h4>Les deux exceptions médicales</h4>
+          <ul>
+            <li><b>Assurés jusqu'à 20 ans</b> : l'AI prend en charge des <b>mesures
+            médicales</b>, pour autant qu'elles servent à la réadaptation professionnelle et
+            soient appropriées à l'amélioration durable de la capacité de gain ou à la
+            prévention d'une incapacité de gain.</li>
+            <li><b>Infirmités congénitales</b> : l'AI prend en charge les mesures médicales
+            nécessaires jusqu'à 20 ans, <b>même si cela n'a aucun effet direct sur la
+            capacité de gain future</b>. Après 20 ans, l'<b>assurance obligatoire des
+            soins</b> prend le relais.</li>
+          </ul>
+        </div>
+        <p><b>La 6<sup>e</sup> révision de l'AI</b> met en œuvre le principe « la
+        réadaptation prime la rente ». Ses premières mesures sont en vigueur depuis le
+        <b>1<sup>er</sup> janvier 2012</b> :</p>
+        <ul>
+          <li>les <b>prestations transitoires</b> compensent les pertes de revenu lorsqu'une
+          personne a repris une activité lucrative ou augmenté son degré d'emploi mais que
+          sa capacité de travail baisse à nouveau <b>dans les trois ans</b> pour des
+          raisons sanitaires ;</li>
+          <li>l'<b>emploi à l'essai</b> incite les entreprises à engager des bénéficiaires
+          de rente à titre d'essai. Il dure <b>6 mois</b>, l'entreprise <b>n'est pas liée
+          par un contrat de travail</b>, et le bénéficiaire continue de recevoir des
+          indemnités journalières ou sa rente <b>au lieu d'un salaire</b>.</li>
+        </ul>`
+    },
+    {
+      h: "La réforme « Développement continu de l'AI » (2022)",
+      html: `
+        <p>Entrée en vigueur le <b>1<sup>er</sup> janvier 2022</b>, elle poursuit les
+        efforts des 5<sup>e</sup> et 6<sup>e</sup> révisions : renforcer l'intégration et
+        <b>prévenir</b> l'invalidité.</p>
+        <p><b>Pour les personnes atteintes dans leur santé psychique :</b></p>
+        <ul>
+          <li>la <b>détection précoce</b> peut avoir lieu <b>avant même que le congé de
+          maladie soit pris</b> ;</li>
+          <li>allongement et individualisation des mesures d'insertion socioprofessionnelle ;</li>
+          <li>introduction d'un <b>service de location de personnel</b>, pour que les
+          employeurs rencontrent des employés potentiels ;</li>
+          <li>après l'arrêt de la rente, la période de droit aux indemnités journalières de
+          l'assurance-chômage est prolongée à <b>180 jours</b> (contre 90 auparavant) ;</li>
+          <li><b>coopération accrue avec les médecins et les employeurs</b>, les offices AI
+          étant libérés de l'obligation de confidentialité.</li>
+        </ul>
+        <p><b>Pour les enfants et les adolescents</b>, l'AI paie notamment une partie de
+        l'<b>écolage</b> des écoles spécialisées et le coût des <b>mesures
+        thérapeutiques</b> nécessaires (p. ex. logopédie), les <b>moyens auxiliaires</b>
+        pour les actes quotidiens, et les <b>mesures médicales</b> liées à une infirmité
+        congénitale <b>jusqu'à 20 ans révolus</b>.</p>
+        <p>La réforme ajoute un suivi plus étroit des enfants atteints d'infirmités
+        congénitales complexes. La <b>liste des infirmités congénitales</b> est actualisée :
+        d'autres maladies rares y sont incluses, tandis que les infirmités traitables avec
+        peu d'efforts passent à l'<b>assurance obligatoire des soins</b>.</p>
+        <p>Pour les <b>adolescents et jeunes atteints dans leur santé psychique</b>, les
+        rentes ne devraient être accordées qu'après épuisement de toutes les mesures
+        d'intégration :</p>
+        <ul>
+          <li>détection précoce et mesures d'insertion socioprofessionnelle dès l'âge de
+          <b>13 ans</b> ;</li>
+          <li>au lieu des indemnités journalières de l'AI, les <b>apprentis</b> reçoivent de
+          l'employeur une <b>allocation équivalente au salaire d'un apprenti</b> ;</li>
+          <li>les mesures d'intégration médicale de l'AI sont accordées pendant l'intégration
+          professionnelle, au maximum <b>jusqu'à 25 ans</b>.</li>
+        </ul>`
+    },
+    {
+      h: "Les quatre conditions du droit à une rente AI",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>1. Incapacité de gain</th><td>Les autorités de l'AI n'accordent des rentes que lorsque l'assuré <b>n'est plus en mesure de pourvoir à son entretien</b> : il ne peut plus gagner sa vie, ou qu'en partie seulement.</td></tr>
+          <tr><th>2. Avoir 18 ans révolus</th><td>Les rentes AI ne sont versées qu'<b>après l'âge de 18 ans révolus</b>.</td></tr>
+          <tr><th>3. Délai d'attente d'une année</th><td>Dans presque tous les cas, l'AI prescrit un <b>délai d'attente d'une année</b> pendant laquelle l'incapacité de travail doit avoir été constante d'<b>au moins 40 %</b>, sans interruption notable.</td></tr>
+          <tr><th>4. Cotisations pendant 3 années</th><td>A droit à une rente ordinaire l'assuré qui compte <b>trois années au moins</b> de cotisations.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Incapacité de travail ≠ incapacité de gain</h4>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th></th><th>Incapacité de <b>travail</b></th><th>Incapacité de <b>gain</b></th></tr>
+            <tr><td><b>Définition</b></td><td>La personne est empêchée de poursuivre son activité lucrative ou d'accomplir ses tâches habituelles en raison d'une atteinte à sa santé</td><td>La personne n'est <b>plus en mesure de travailler du tout</b> : elle ne peut même plus envisager d'exercer une <b>autre</b> activité, même après d'éventuelles mesures de réhabilitation</td></tr>
+            <tr><td><b>Qui décide</b></td><td>Le <b>médecin</b>, pendant le délai d'attente d'une année</td><td>Les <b>autorités AI</b>, après l'expiration du délai d'attente d'une année</td></tr>
+            <tr><td><b>Mesure</b></td><td>L'atteinte à la santé</td><td>La <b>diminution de la capacité de gain</b></td></tr>
+          </table></div>
+          <p><b>Exemple : Mme Coray</b>, calligraphe, souffre d'une allergie aux substances
+          contenues dans ses couleurs. Son médecin lui signe un certificat d'arrêt de
+          travail — <b>cela ne veut pas dire qu'elle est incapable de gagner sa vie</b> :
+          elle peut occuper un autre poste sans contact direct avec la peinture. La
+          situation serait différente si ses poumons étaient endommagés au point de ne lui
+          permettre de travailler que quelques heures par jour : une <b>incapacité de gain
+          partielle</b> lui serait alors reconnue.</p>
+        </div>
+        <p><b>Extinction de la rente AI</b> — trois cas, et trois seulement : au <b>décès</b>
+        du bénéficiaire, à l'<b>ouverture du droit à la rente de vieillesse</b> (âge de
+        référence), et à la <b>disparition de l'invalidité</b> (cas rares).</p>`
+    },
+    {
+      h: "Degré d'invalidité et système de rentes linéaire",
+      html: `
+        <p>Le <b>degré d'invalidité</b> s'exprime en pourcentage et indique l'étendue de
+        l'incapacité de gain. Il se mesure différemment selon la personne :</p>
+        <ul>
+          <li><b>Personnes actives</b> : à la <b>perte de gain causée par le handicap</b> —
+          la différence en pourcentage entre le revenu avant et après l'invalidité ;</li>
+          <li><b>Personnes non actives</b> : à la <b>diminution de leur capacité à accomplir
+          les tâches habituelles</b>.</li>
+        </ul>
+        <p>Depuis le <b>1<sup>er</sup> janvier 2022</b>, un <b>système de rentes
+        linéaire</b> est en vigueur, jugé plus juste et destiné à augmenter l'incitation à
+        travailler :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Degré d'invalidité</th><th>Rente</th></tr>
+          <tr><td>0 % – 39 %</td><td><b>0 %</b> — pas de rente</td></tr>
+          <tr><td>40 %</td><td>25 %</td></tr>
+          <tr><td>41 %</td><td>27,5 %</td></tr>
+          <tr><td>42 %</td><td>30 %</td></tr>
+          <tr><td>…</td><td><i>+ 2,5 points par point de degré</i></td></tr>
+          <tr><td>49 %</td><td>47,5 %</td></tr>
+          <tr><td>50 % – 69 %</td><td><b>rente = degré d'invalidité</b></td></tr>
+          <tr><td>dès 70 %</td><td><b>100 %</b> — rente entière</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les deux exemples, et comment les retrouver</h4>
+          <ul>
+            <li><b>M. Adan</b>, menuisier, problèmes de dos, degré d'invalidité
+            <b>58 %</b>. On est dans la tranche 50–69 % : la rente vaut le degré, soit
+            <b>58 %</b>.</li>
+            <li><b>Mme Rosier</b>, femme au foyer, hémorragie cérébrale, degré <b>45 %</b>
+            (elle a perdu 45 % de sa capacité à exécuter ses travaux habituels). On est dans
+            la tranche 40–49 % : 25 % + (5 × 2,5) = <b>37,5 %</b>.</li>
+          </ul>
+        </div>
+        <p>Une rente AI en cours n'est adaptée que si la modification du degré d'invalidité
+        a <b>un effet sur la rente</b> : le changement a un effet si le degré varie d'<b>au
+        moins 5 %</b> ou augmente à 100 % (<b>art. 17 al. 2 LPGA</b>).</p>`
+    },
+    {
+      h: "Dispositions transitoires du système linéaire",
+      html: `
+        <p>Le système linéaire s'applique à tous les droits à rente <b>nouvellement acquis
+        à partir du 1<sup>er</sup> janvier 2022</b>. Pour les rentes qui existaient déjà, le
+        législateur a prévu des règles transitoires, fondées sur l'<b>âge de l'assuré au
+        moment de l'entrée en vigueur</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Âge au 1<sup>er</sup> janvier 2022</th><th>Règle</th></tr>
+          <tr>
+            <td><b>55 ans et plus</b><br>(nés en 1966 et avant)</td>
+            <td><b>Pas de passage</b> au nouveau système : le droit précédent reste applicable.</td>
+          </tr>
+          <tr>
+            <td><b>De 30 à 54 ans</b><br>(cohortes 1967 à 1991)</td>
+            <td>Le droit précédent reste applicable <b>tant que le degré d'invalidité ne change pas avec un effet sur la rente</b>. En cas de modification, la rente est convertie au nouveau droit — <b>avec deux garde-fous</b> (voir ci-dessous).</td>
+          </tr>
+          <tr>
+            <td><b>Moins de 30 ans</b><br>(nés en 1992 et après)</td>
+            <td>Le nouveau système s'applique <b>après 10 ans au plus tard</b>. Si la nouvelle rente devait être <b>inférieure</b> à la précédente, le montant en francs de la rente précédente continue d'être versé jusqu'à ce que le degré change avec un effet sur la rente.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Les deux garde-fous : jamais d'effet pervers</h4>
+          <ul>
+            <li><b>Une augmentation du degré ne doit pas diminuer la rente.</b> Un degré de
+            60 % donnait jusqu'ici une rente de 75 % ; sous la nouvelle loi, une augmentation
+            à 65 % donnerait 65 %, soit <b>moins</b>. Le droit reste donc à <b>75 %</b>.</li>
+            <li><b>Une diminution du degré ne doit pas augmenter la rente.</b> Un degré de
+            59 % donnait une rente de 50 % ; sous la nouvelle loi, une diminution à 54 %
+            donnerait 54 %, soit <b>plus</b>. Le droit reste donc à <b>50 %</b>.</li>
+          </ul>
+          <p>La logique est la même dans les deux cas : la transition ne doit jamais produire
+          un résultat contraire au sens du changement.</p>
+        </div>`
+    },
+    {
+      h: "Le montant de la rente AI, la rente pour enfant et l'allocation pour impotent",
+      html: `
+        <p>Le degré d'invalidité indique <b>quel pourcentage de la rente complète</b> reçoit
+        la personne handicapée — il ne dit rien de son <b>montant</b>. Celui-ci se calcule
+        exactement comme la rente de vieillesse, en trois étapes :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>1. Fixation du revenu annuel moyen déterminant</th><td>Tous les revenus inscrits sur les comptes individuels pour lesquels des cotisations ont été payées, multipliés par le <b>facteur de revalorisation</b>, plus les éventuelles <b>bonifications</b> pour tâches éducatives ou d'assistance. La rente entière se lit ensuite dans l'<b>échelle 44</b>.</td></tr>
+          <tr><th>2. Prise en compte des lacunes de cotisations</th><td>En cas de lacunes, la rente entière est réduite d'un pourcentage : l'assuré ne reçoit plus qu'une <b>rente partielle</b>.</td></tr>
+          <tr><th>3. Prise en compte du degré d'invalidité</th><td>L'AI ne verse qu'<b>une</b> prestation. Selon le degré, l'assuré reçoit la rente entière ou un <b>pourcentage</b> de celle-ci.</td></tr>
+        </table></div>
+        <p><b>Rente pour enfant.</b> Les bénéficiaires d'une rente AI qui ont des enfants ont
+        droit à une rente d'enfant de <b>40 % de leur rente AI</b>, pour <b>chacun des
+        enfants</b> qui recevrait une rente d'orphelin s'ils venaient à manquer. Elle est
+        versée jusqu'au <b>18<sup>e</sup> anniversaire</b>, et au-delà si la formation n'est
+        pas terminée, <b>au maximum jusqu'à 25 ans révolus</b>.</p>
+        <p><b>Allocation pour impotent de l'AI.</b> Même définition que dans l'AVS — une
+        somme versée aux personnes handicapées qui dépendent de tiers pour les actes
+        quotidiens de la vie. L'AI verse entre <b>128 et 2 048 fr. par mois</b>.</p>
+        <div class="keybox"><h4>Pourquoi l'AI paie deux fois plus que l'AVS</h4>
+          <p>L'allocation de l'<b>AI</b> se calcule sur la rente <b>maximale</b>
+          (2 560 fr. en 2027) : 80 % pour une impotence grave à domicile = <b>2 048 fr.</b>
+          Celle de l'<b>AVS</b> se calcule sur la rente <b>minimale</b> (1 280 fr.) :
+          80 % = <b>1 024 fr.</b> Le même degré d'impotence vaut donc le double à l'AI qu'à
+          l'AVS. En établissement, les montants de l'AI sont réduits au quart, d'où le
+          plancher de 128 fr.</p>
+        </div>`
     }
   ]);
 })();

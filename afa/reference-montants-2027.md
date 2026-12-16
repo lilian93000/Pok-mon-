@@ -66,6 +66,23 @@ refusée en votation le 22 septembre 2024, par 67,1 % de non.
 Le montant sans 2e pilier correspond à 20 % du revenu de l'activité lucrative,
 plafonné à ce chiffre.
 
+## Allocation pour impotent
+
+Elle se calcule en pourcentage d'une rente de référence — **minimale pour
+l'AVS, maximale pour l'AI**. C'est ce qui explique le rapport du simple au
+double entre les deux régimes.
+
+| Degré | % | AVS (sur 1 280 fr.) | AI à domicile (sur 2 560 fr.) | AI en établissement (¼) |
+|---|---|---|---|---|
+| Léger | 20 % | 256 fr. | 512 fr. | 128 fr. |
+| Moyen | 50 % | 640 fr. | 1 280 fr. | 320 fr. |
+| Grave | 80 % | **1 024 fr.** | **2 048 fr.** | 512 fr. |
+
+Fourchettes à citer pour 2027 : **AVS 256 à 1 024 fr.**, **AI 128 à 2 048 fr.**
+Le support AFA imprime encore « 252 à 1 008 » pour l'AVS — ce sont les
+montants **2026** (rente minimale 1 260 fr.). Délai de carence : **six mois**
+d'impotence ininterrompue.
+
 ## Prestations complémentaires
 
 Couverture des besoins vitaux, par an : personne seule **21 000 fr.**, couple
