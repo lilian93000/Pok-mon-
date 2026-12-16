@@ -1813,6 +1813,238 @@
             <b>pouvoirs publics</b>.</li>
           </ul>
         </div>`
+    },
+    {
+      h: "Les allocations pour perte de gain (APG) : le vocabulaire",
+      html: `
+        <p>Le régime des APG règle le <b>revenu de substitution</b> des personnes tenues
+        d'accomplir un <b>service pour l'État</b> — des services d'intérêt public. En tout
+        premier lieu le <b>service militaire</b>, mais aussi d'autres services.</p>
+        <div class="keybox"><h4>Une loi qui n'emploie pas le vocabulaire de l'assurance</h4>
+          <p>Dans le régime des APG, on parle de <b>payeurs de cotisations</b> — les
+          personnes soumises à l'obligation de cotiser — et d'<b>ayants droit</b>, ou
+          personnes qui font du service, pour les destinataires des allocations. Les notions
+          de « <b>personnes assurées</b> » et de « <b>prestations d'assurance</b> »,
+          pourtant courantes en technique d'assurance, <b>ne sont pas utilisées dans cette
+          loi</b>. C'est une particularité que l'examen peut tester directement.</p>
+        </div>`
+    },
+    {
+      h: "APG : payeurs de cotisations et calcul",
+      html: `
+        <p>Les règles relatives à l'obligation de cotiser sont <b>analogues à celles de
+        l'AVS</b>. Les cotisants aux APG sont donc :</p>
+        <ul>
+          <li>les <b>salariés</b> travaillant en Suisse et leurs <b>employeurs</b> ;</li>
+          <li>les <b>indépendants</b> dont le lieu de travail est en Suisse ;</li>
+          <li>les <b>personnes non actives</b> domiciliées en Suisse.</li>
+        </ul>
+        <p>Le calcul s'effectue de la même manière que dans l'AVS, c'est-à-dire <b>en pour
+        cent du revenu</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Catégorie</th><th>Qui verse</th><th>Base de calcul</th></tr>
+          <tr><td><b>Salariés</b></td><td>L'employeur les prélève et les déduit chaque mois du salaire, avec celles de l'AVS/AI. La part du salarié ne représente que <b>la moitié</b> ; l'autre moitié est à la charge de l'employeur.</td><td>Le <b>salaire AVS</b></td></tr>
+          <tr><td><b>Indépendants</b></td><td>Ils paient <b>l'intégralité</b> des cotisations APG/AVS/AI à la caisse de compensation compétente.</td><td>Le <b>revenu net</b></td></tr>
+          <tr><td><b>Personnes non actives</b></td><td>Elles versent leurs cotisations à la caisse de compensation compétente. <b>Seule exception</b> : les personnes mariées dont le conjoint paie suffisamment de cotisations pour qu'elles soient considérées comme ayant rempli leur propre devoir de cotiser.</td><td>La fortune fictive, comme dans l'AVS</td></tr>
+        </table></div>
+        <p>Les cotisations APG, AVS et AI sont <b>prélevées conjointement</b> — c'est le
+        bloc unique déjà vu dans le chapitre sur le premier pilier.</p>`
+    },
+    {
+      h: "APG : les ayants droit et le montant de l'allocation",
+      html: `
+        <p>Les prestations APG sont versées <b>pour chaque jour de solde</b>, sous forme
+        d'<b>indemnités journalières</b>. Sont considérés comme services :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Service</th><th>Service civil</th><th>Cours pour moniteurs de Jeunesse et Sport</th><th>Cours pour moniteurs de jeunes tireurs</th></tr>
+          <tr><td><ul><li>dans l'<b>armée</b> (hommes et femmes)</li><li>dans la <b>protection civile</b></li><li>dans la <b>Croix-Rouge</b></li></ul></td><td></td><td></td><td></td></tr>
+        </table></div>
+        <p><b>Le montant.</b> L'allocation comprend l'<b>allocation de base</b> et, le cas
+        échéant, trois suppléments :</p>
+        <ul>
+          <li>l'<b>allocation pour enfant</b> ;</li>
+          <li>l'<b>allocation d'exploitation</b>, pour les indépendants et les entrepreneurs
+          qui doivent assumer les charges de l'entreprise pendant leur service ;</li>
+          <li>l'<b>allocation pour frais de garde</b> — les coûts supplémentaires qu'une
+          personne encourt dans sa sphère privée pour faire garder les enfants dont elle est
+          personnellement responsable.</li>
+        </ul>
+        <div class="keybox"><h4>Le plafond et ses deux exceptions</h4>
+          <p>L'allocation totale — base plus suppléments — est <b>limitée à un certain
+          montant</b>. Mais les <b>allocations d'exploitation et de garde sont payées en sus
+          du montant maximal</b>. Elles échappent donc au plafond, contrairement à
+          l'allocation pour enfant.</p>
+        </div>`
+    },
+    {
+      h: "APG : décompte, paiement et financement",
+      html: `
+        <p>Les personnes qui font du service reçoivent un <b>questionnaire APG</b>. La
+        caisse de compensation compétente <b>ne verse des prestations que sur présentation
+        du questionnaire</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Qui</th><th>À qui remettre le questionnaire</th><th>Qui touche l'allocation</th></tr>
+          <tr>
+            <td><b>Salariés</b></td>
+            <td>À leur <b>employeur</b>, qui le transmet à la caisse de compensation pour décompte</td>
+            <td>L'employeur qui paie son employé pendant sa période de service — volontairement ou par obligation de continuer à payer le salaire en vertu du droit du travail — <b>a le droit de garder les APG pour lui</b></td>
+          </tr>
+          <tr>
+            <td><b>Indépendants</b> et <b>personnes sans activité lucrative</b></td>
+            <td><b>Directement à la caisse</b> de compensation compétente</td>
+            <td>La caisse leur verse <b>directement</b> l'allocation qui leur est due</td>
+          </tr>
+        </table></div>
+        <p><b>Financement.</b> Les APG sont financées selon la <b>méthode de la
+        répartition</b> : les recettes d'une période servent à couvrir les allocations de
+        cette même période, et le <b>fonds de compensation</b> compense les fluctuations.</p>
+        <div class="keybox"><h4>La différence avec l'AVS et l'AI</h4>
+          <p>Les recettes proviennent <b>uniquement des cotisations</b> des personnes
+          soumises à cotisations — salariés, indépendants, employeurs et personnes non
+          actives. <b>Les APG ne reçoivent pas de subventions des pouvoirs publics</b>,
+          contrairement à l'AVS et à l'AI qui touchent les recettes du tabac, des eaux
+          distillées, des maisons de jeux et 1,6 % de la TVA.</p>
+        </div>`
+    },
+    {
+      h: "Maternité et paternité : qui a droit",
+      html: `
+        <p><b>Allocation de maternité.</b> Sont assurées les femmes qui, à l'époque de
+        l'accouchement :</p>
+        <ul>
+          <li>travaillaient en Suisse en tant que <b>salariées</b> ou en tant
+          qu'<b>indépendantes</b> ;</li>
+          <li>étaient <b>demandeuses d'emploi</b> — chômeuses aptes au placement inscrites
+          à l'AC ;</li>
+          <li>ou percevaient des <b>indemnités journalières pour incapacité de travail</b>
+          pour cause de <b>maladie</b> ou d'<b>accident</b>.</li>
+        </ul>
+        <p><b>Congé de paternité.</b> Entré en vigueur le <b>1<sup>er</sup> janvier
+        2021</b>, il est lui aussi réglementé dans la <b>LAPG</b>. <b>Salariés,
+        indépendants et demandeurs d'emploi</b> y ont droit si les trois conditions
+        suivantes sont remplies :</p>
+        <ul>
+          <li>avoir été assuré obligatoirement au sens de la LAVS pendant les <b>neuf
+          mois</b> précédant la naissance ;</li>
+          <li>avoir exercé, au cours de cette période, une activité lucrative durant <b>au
+          moins cinq mois</b> ;</li>
+          <li>exercer une activité lucrative <b>au moment de la naissance</b> de
+          l'enfant.</li>
+        </ul>
+        <p><b>Cotisations.</b> Les allocations de maternité et de paternité sont financées
+        par le régime des APG : les cotisations sont <b>comprises dans celles des APG</b>,
+        payées par les travailleurs, les employeurs, les indépendants dont le lieu de
+        travail est en Suisse et les personnes sans activité lucrative domiciliées en
+        Suisse.</p>`
+    },
+    {
+      h: "Maternité et paternité : durée et montant",
+      html: `
+        <p><b>Le droit à l'allocation de maternité</b> commence <b>le jour de
+        l'accouchement</b> et prend fin <b>14 semaines plus tard — 98 jours au
+        maximum</b>.</p>
+        <ul>
+          <li>Il <b>s'éteint auparavant</b> si la mère reprend <b>complètement ou
+          partiellement</b> son travail avant la fin du congé maternité. Reprendre même à
+          temps partiel fait donc tomber le droit entier.</li>
+          <li>Lorsque le nouveau-né doit rester à l'hôpital <b>plus longtemps que prévu</b>,
+          la mère peut demander que les 14 semaines <b>ne commencent à courir qu'à son
+          retour à la maison</b>, après que l'enfant a quitté l'hôpital.</li>
+        </ul>
+        <p><b>Le congé de paternité</b> est de <b>deux semaines</b> et peut être demandé
+        dans les <b>six mois</b> suivant la naissance. <b>14 indemnités journalières</b>
+        sont versées.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Montant <i>(chiffres 2025 du support)</i></th><th></th></tr>
+          <tr><td>Pourcentage du revenu</td><td><b>80 %</b></td></tr>
+          <tr><td>Gain maximal assuré — salariées</td><td>8 250 fr. par mois</td></tr>
+          <tr><td>Gain maximal assuré — indépendantes</td><td>99 000 fr. par année</td></tr>
+          <tr><td><b>Indemnité journalière maximale</b></td><td><b>220 fr. par jour</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les trois chiffres se déduisent l'un de l'autre</h4>
+          <p>8 250 × 12 = <b>99 000</b> par an. 8 250 × 80 % = 6 600 par mois, soit
+          6 600 ÷ 30 = <b>220 par jour</b>. Il suffit donc de retenir <b>220 fr.</b> et le
+          taux de <b>80 %</b> pour reconstruire le reste. Ce plafond de 220 fr. est
+          <b>toujours celui de 2027</b> et vaut pour les <b>quatre</b> allocations :
+          maternité, paternité, prise en charge et adoption.</p>
+        </div>
+        <p><b>Qui touche l'argent.</b> Les <b>salariées</b> reçoivent les allocations de
+        <b>leurs employeurs</b>. Ceux-ci peuvent <b>les garder</b> s'ils continuent à verser
+        le salaire pendant le congé maternité — c'est l'obligation de continuer à payer le
+        salaire pour incapacité de travail non imputable à l'assurée. Les femmes
+        <b>indépendantes</b> et celles <b>au chômage</b> doivent adresser leur demande
+        <b>directement à la caisse de compensation</b> compétente ; elles paient également
+        des cotisations AVS/AI/APG.</p>`
+    },
+    {
+      h: "L'allocation de prise en charge",
+      html: `
+        <p>Depuis le <b>1<sup>er</sup> juillet 2021</b>, les <b>parents salariés ou
+        indépendants</b> ont droit à un congé de <b>14 semaines au maximum</b> s'ils
+        s'occupent de leur <b>enfant gravement atteint dans sa santé</b>.</p>
+        <ul>
+          <li>Le congé peut être pris <b>en une fois, à la semaine ou à la journée</b>, et
+          les parents sont <b>libres de le répartir entre eux</b>.</li>
+          <li><b>98 indemnités journalières</b> au maximum, versées dans un <b>délai-cadre
+          de 18 mois</b>.</li>
+          <li>L'indemnité se calcule comme l'allocation de maternité : <b>80 % du revenu
+          moyen</b>, sans dépasser <b>220 fr. par jour</b>.</li>
+          <li>Un droit analogue existe pour les parents qui perçoivent des indemnités
+          journalières de l'assurance chômage, ou des indemnités journalières pour cause de
+          maladie ou d'accident.</li>
+        </ul>
+        <p><b>Les quatre conditions :</b></p>
+        <ul>
+          <li>l'enfant à garder doit encore être <b>mineur</b> au moment de la maladie ou de
+          l'accident ;</li>
+          <li>l'<b>atteinte grave à la santé</b> doit être prouvée par un <b>certificat
+          médical</b> ;</li>
+          <li>il doit y avoir un <b>besoin accru de soins</b> de la part des parents ;</li>
+          <li><b>au moins un parent</b> doit interrompre son activité professionnelle pour
+          s'occuper de l'enfant.</li>
+        </ul>
+        <div class="keybox"><h4>Le délai-cadre de 18 mois</h4>
+          <p>Il <b>commence à courir le jour où le premier des deux parents perçoit une
+          indemnité journalière</b> et se termine au plus tard 18 mois après cette première
+          indemnité. Le droit s'éteint avant l'expiration du délai-cadre si l'enfant
+          <b>n'est plus gravement atteint</b> dans sa santé, s'il <b>décède</b>, ou si le
+          droit à l'indemnité est <b>épuisé plus tôt</b>.</p>
+          <p><b>Mais le droit ne prend pas fin prématurément si l'enfant atteint sa majorité
+          pendant la période-cadre.</b> La minorité est exigée au moment de la maladie, pas
+          pendant toute la durée du congé.</p>
+        </div>
+        <p>L'allocation de prise en charge est traitée dans le cadre de la <b>LAPG</b> et
+        financée par les APG.</p>`
+    },
+    {
+      h: "Le congé d'adoption",
+      html: `
+        <p>Depuis le <b>1<sup>er</sup> janvier 2023</b>, les personnes qui exercent une
+        activité lucrative et accueillent un <b>enfant de moins de quatre ans</b> en vue de
+        son adoption bénéficient d'un congé de <b>deux semaines</b>, financé par le régime
+        des APG.</p>
+        <ul>
+          <li>L'allocation se monte à <b>80 % du revenu lucratif moyen</b>, mais au plus à
+          <b>220 fr. par jour</b>.</li>
+          <li>Le congé doit être pris <b>dans le courant de l'année qui suit l'accueil</b>
+          de l'enfant.</li>
+          <li>Si les deux parents exercent une activité lucrative, ils peuvent <b>se
+          partager</b> les deux semaines — <b>sans toutefois pouvoir les prendre
+          simultanément</b>.</li>
+          <li><b>Aucune allocation</b> n'est prévue pour les personnes qui adoptent
+          <b>l'enfant de leur conjoint ou partenaire</b>.</li>
+        </ul>
+        <div class="keybox"><h4>Les quatre allocations de la LAPG en un coup d'œil</h4>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th>Allocation</th><th>En vigueur depuis</th><th>Durée</th><th>Délai pour en bénéficier</th></tr>
+            <tr><td><b>Maternité</b></td><td>1<sup>er</sup> juillet 2005</td><td><b>14 semaines</b> (98 jours)</td><td>Dès le jour de l'accouchement, d'un seul tenant</td></tr>
+            <tr><td><b>Paternité</b></td><td>1<sup>er</sup> janvier 2021</td><td><b>2 semaines</b> (14 indemnités)</td><td>Dans les <b>6 mois</b> suivant la naissance</td></tr>
+            <tr><td><b>Prise en charge</b></td><td>1<sup>er</sup> juillet 2021</td><td><b>14 semaines</b> (98 jours)</td><td>Délai-cadre de <b>18 mois</b></td></tr>
+            <tr><td><b>Adoption</b></td><td>1<sup>er</sup> janvier 2023</td><td><b>2 semaines</b></td><td>Dans l'<b>année</b> qui suit l'accueil</td></tr>
+          </table></div>
+          <p>Même taux pour les quatre — <b>80 % du revenu, plafonné à 220 fr. par
+          jour</b> — et même financement : les <b>APG</b>.</p>
+        </div>`
     }
   ]);
 })();
