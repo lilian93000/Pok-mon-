@@ -1305,6 +1305,40 @@
           l'AVS. En établissement, les montants de l'AI sont réduits au quart, d'où le
           plancher de 128 fr.</p>
         </div>`
+    },
+    {
+      h: "Récapitulation — ce que la synthèse ajoute sur l'AI",
+      html: `
+        <p>La récapitulation de la leçon reprend l'essentiel, mais elle glisse <b>deux
+        précisions</b> qui n'apparaissent pas dans le corps du cours.</p>
+        <div class="keybox"><h4>1. Le supplément de carrière</h4>
+          <p>Le revenu annuel déterminant de la <b>rente AI</b> n'est pas calculé tout à
+          fait comme celui de la rente de vieillesse. À la somme des revenus des comptes
+          individuels, multipliée par le facteur de revalorisation, s'ajoutent :</p>
+          <ul>
+            <li>les <b>bonifications pour tâches éducatives</b> ou <b>pour tâches
+            d'assistance</b> — comme dans l'AVS ;</li>
+            <li><b>et le supplément de carrière</b> — qui, lui, <b>n'existe pas dans
+            l'AVS</b>.</li>
+          </ul>
+          <p>La logique : une personne devenue invalide jeune n'a pas pu réaliser la
+          carrière, et donc la progression de salaire, qu'elle aurait connue. Sans
+          correctif, son revenu déterminant serait figé sur ses salaires de début de
+          carrière et sa rente en souffrirait toute sa vie.</p>
+        </div>
+        <div class="keybox"><h4>2. Ce qui remplace la rente AI à l'âge de référence</h4>
+          <p>La rente AI s'éteint à l'ouverture du droit à la retraite — et la
+          récapitulation précise ce que le corps du cours laissait implicite : <b>elle est
+          remplacée par la rente de vieillesse</b>. Le bénéficiaire ne perd donc rien, il
+          change de régime. Les trois causes d'extinction restent : le <b>décès</b>, la
+          <b>disparition de l'invalidité</b>, et l'<b>âge de référence</b>.</p>
+        </div>
+        <p>Pour le reste, la synthèse confirme les montants et les règles déjà vus : rente
+        de veuve et de veuf à <b>80 %</b>, rente d'orphelin à <b>40 %</b> avec le plafond
+        de <b>60 % de la rente maximale</b> pour deux rentes, rente pour enfant de l'AI à
+        <b>40 % de la rente AI</b>, droit à la rente AI pour les assurés de <b>plus de
+        18 ans</b>, et rattrapage des cotisations dues sur une période maximale de
+        <b>5 ans</b>.</p>`
     }
   ]);
 })();
