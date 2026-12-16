@@ -2675,5 +2675,76 @@
         — autrement dit celles qui vieillissent et dont les bonifications de 18 % pèsent
         lourd — et <b>protéger les assurés en cas d'insolvabilité</b> de leur caisse.</p>`
     }
+,
+    {
+      h: "Fonds de garantie et institution supplétive : les quatre tâches de chacun",
+      html: `
+        <p>Les deux fondations se ressemblent par leur statut — <b>fondations</b>, tâches
+        spéciales, <b>considérées comme des autorités</b>, gérées <b>paritairement</b> —
+        mais pas du tout par leur rôle. Le fonds de garantie <b>paie</b> ; l'institution
+        supplétive <b>exécute</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Fonds de garantie LPP — <i>www.sfbvg.ch</i></th></tr>
+          <tr><td>Toutes les institutions de prévoyance lui sont affiliées et versent à ce titre des cotisations. Ses <b>quatre tâches principales</b> :
+            <ul>
+              <li>verser des <b>subsides</b> aux institutions dont la <b>structure d'âge est défavorable</b> (vieillissement) ;</li>
+              <li><b>garantir les prestations légales — et parfois celles allant au-delà</b> — dues par des institutions de prévoyance <b>ou des employeurs devenus insolvables</b> : c'est la couverture en cas d'insolvabilité ;</li>
+              <li>faire office de <b>« Centrale du 2<sup>e</sup> pilier »</b>, qui traite la problématique des <b>avoirs oubliés</b> et gère les registres de personnes correspondants ;</li>
+              <li>dans le cadre des <b>conventions bilatérales avec l'UE</b>, servir d'<b>organisme de liaison</b> dans le domaine de la prévoyance professionnelle : il garantit la coordination avec les États membres de l'UE et de l'AELE.</li>
+            </ul>
+          </td></tr>
+        </table></div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Institution supplétive LPP — <i>www.chaeis.net/fr</i></th></tr>
+          <tr><td>Cette fondation est chargée de <b>tâches d'exécution ordinaires</b> ainsi que de <b>tâches particulières relevant du droit public</b> :
+            <ul>
+              <li>appliquer la prévoyance professionnelle pour les <b>assurés à titre facultatif</b> et pour les <b>entreprises affiliées à titre obligatoire</b> — celles qui n'ont pas choisi de caisse et y sont rattachées d'office ;</li>
+              <li>appliquer la prévoyance professionnelle pour les <b>chômeurs</b> ;</li>
+              <li>gérer les <b>comptes de libre passage</b> pour les prestations de libre passage <b>non transférables</b> ;</li>
+              <li><b>contrôler la réaffiliation</b> à une institution de prévoyance en cas de dissolution de l'affiliation existante.</li>
+            </ul>
+          </td></tr>
+        </table></div>
+        <div class="keybox"><h4>Comment les distinguer en une phrase</h4>
+          <p>Le <b>fonds de garantie</b> est le filet financier : il paie quand une caisse
+          ou un employeur fait défaut, et il retrouve les avoirs oubliés. L'<b>institution
+          supplétive</b> est la caisse de dernier recours : elle assure ceux que personne
+          d'autre n'assure — indépendants volontaires, employeurs sans caisse, chômeurs,
+          avoirs sans destinataire.</p>
+        </div>`
+    },
+    {
+      h: "Récapitulation du 2e pilier — et une contradiction du support",
+      html: `
+        <p>La récapitulation reprend l'essentiel et ajoute trois précisions utiles :</p>
+        <ul>
+          <li><b>Libre passage</b> : lorsque l'assuré reste sans emploi et place sa
+          prestation sur une police ou un compte de libre passage, <b>dès qu'il retrouve un
+          emploi, l'argent est versé à l'institution de prévoyance du nouvel
+          employeur</b>. Le compte de libre passage n'est qu'une étape.</li>
+          <li><b>Fonds de garantie</b> : les caisses ont l'obligation de s'y affilier, et il
+          <b>suppléera à leurs engagements en cas de faillite</b>.</li>
+          <li><b>Primauté des prestations</b> : ce système <b>exige des rachats d'années de
+          cotisations</b> lorsque, par exemple, le salaire augmente. C'est la formulation la
+          plus claire du « trou » décrit plus haut.</li>
+          <li><b>Rente d'enfant d'invalide</b> : versée pour chaque enfant de moins de
+          18 ans, ou jusqu'à la fin de leur <b>première</b> formation, au maximum jusqu'à
+          25 ans.</li>
+        </ul>
+        <div class="keybox"><h4>Attention : la récapitulation contredit le corps de la leçon</h4>
+          <p>Sur la rente d'invalidité, la récapitulation écrit que « l'assuré peut recevoir
+          <b>un quart de rente, une demi-rente, trois quarts de rente ou une rente
+          complète</b> suivant l'intensité de l'atteinte à sa santé ».</p>
+          <p>C'est le <b>système d'avant 2022</b>, par paliers. Le corps de la même leçon
+          décrit pourtant le <b>système de rentes linéaire</b>, en vigueur depuis le
+          <b>1<sup>er</sup> janvier 2022</b>, où la rente suit le degré d'invalidité point
+          par point : 25 % à 40 %, puis + 2,5 points par point jusqu'à 47,5 % à 49 %, la
+          rente égale le degré de 50 à 69 %, et 100 % dès 70 %.</p>
+          <p><b>C'est le système linéaire qui est en vigueur.</b> La récapitulation n'a pas
+          été mise à jour. Si une question vous propose « un quart / une demie / trois
+          quarts / entière », méfiez-vous : c'est la formulation de l'ancien droit, qui ne
+          subsiste que pour les rentes en cours soumises aux dispositions transitoires.</p>
+        </div>`
+    }
   ]);
 })();
