@@ -2746,5 +2746,141 @@
           subsiste que pour les rentes en cours soumises aux dispositions transitoires.</p>
         </div>`
     }
+,
+    {
+      h: "L'assurance surobligatoire : où s'arrête la LPP",
+      html: `
+        <p>La prévoyance professionnelle vieillesse, survivants et invalidité obligatoire
+        ne prescrit que des <b>prestations minimales</b> — c'est le <b>régime obligatoire
+        LPP</b>. Un grand nombre d'institutions de prévoyance étendent leurs prestations
+        au-delà de ce minimum légal : c'est l'<b>assurance surobligatoire</b>, ou <b>régime
+        surobligatoire</b>. On désigne par ce terme <b>toute extension du minimum
+        légal</b>.</p>
+        <div class="keybox"><h4>La règle centrale</h4>
+          <p>Les dispositions légales relatives aux <b>bonifications de vieillesse</b>, au
+          <b>taux d'intérêt minimal</b> et au <b>taux de conversion</b> <b>ne sont pas
+          applicables à l'assurance surobligatoire</b>. Le régime surobligatoire offre
+          beaucoup plus de liberté — et c'est exactement ce qui le rend moins protecteur.</p>
+        </div>
+        <p>La frontière ne passe pas entre deux contrats mais <b>à l'intérieur du
+        salaire</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Partie du salaire</th><th>Régime</th><th>Conséquence</th></tr>
+          <tr><td>Le <b>salaire coordonné</b></td><td><b>Assurance obligatoire</b></td><td>Les règles sur les bonifications de vieillesse, le taux d'intérêt minimum et le taux de conversion <b>doivent être respectées</b></td></tr>
+          <tr><td>La partie <b>inférieure au seuil d'entrée</b><br>et celle <b>supérieure au salaire maximum LPP</b></td><td><b>Assurance surobligatoire</b></td><td>Les dispositions réglementaires <b>ne sont pas soumises à la LPP</b> : bonifications, taux d'intérêt minimal et taux de conversion peuvent être <b>régis par d'autres règles</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Exemple : l'entreprise XY</h4>
+          <p>Sa caisse de pension prévoit des prestations de vieillesse plus favorables que
+          le régime obligatoire : son règlement couvre <b>l'entier du salaire</b> et non
+          seulement le salaire coordonné. Les cotisations sont naturellement plus élevées,
+          mais elles augmentent aussi les bonifications de vieillesse et, par voie de
+          conséquence, les rentes des collaborateurs.</p>
+        </div>`
+    },
+    {
+      h: "Les quatre extensions surobligatoires les plus répandues",
+      html: `
+        <p>Une entreprise décide <b>librement</b> d'accorder des prestations plus
+        favorables, et à quelles conditions. L'étendue de la protection supplémentaire et
+        les cotisations à verser pour la garantir sont définies dans le <b>règlement de la
+        caisse de pension</b> — ces dispositions sont <b>déterminantes</b>. Les quatre
+        modalités ci-dessous peuvent bien entendu être <b>combinées</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Extension des prestations pour survivants</th>
+            <td>Une <b>rente de viduité et / ou pour orphelin d'un montant supérieur</b> à
+            celui du régime obligatoire. Cette amélioration aide surtout les <b>jeunes</b>,
+            dont la rente de survivant est faible : leur période de cotisations productrice
+            d'intérêts est brève et leur salaire n'est en général pas très élevé non plus.<br>
+            Au lieu d'augmenter la rente, le règlement peut prévoir le versement d'un
+            <b>capital décès</b>, en plus de la rente de viduité et de la rente pour
+            enfant, pour aider les survivants à faire face à leur nouvelle situation
+            financière.</td>
+          </tr>
+          <tr>
+            <th>Extension du cercle des ayants droit aux prestations pour survivants</th>
+            <td>L'institution peut par exemple :
+              <ul>
+                <li>définir de manière <b>plus généreuse</b> le droit à la rente de conjoint ;</li>
+                <li>inclure les personnes <b>à l'entretien desquelles le défunt subvenait en grande partie</b> ;</li>
+                <li>inclure les <b>partenaires des personnes vivant en union libre</b>, <b>même s'ils sont de même sexe</b>. L'union doit au moins avoir duré <b>5 ans</b>.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Extension des rentes d'invalidité</th>
+            <td>Modalités <b>analogues</b> à celles des rentes de survivants. Cette
+            protection supplémentaire profite elle aussi surtout aux <b>jeunes
+            travailleurs</b>.</td>
+          </tr>
+          <tr>
+            <th>Extension des prestations de vieillesse</th>
+            <td>Il s'agit avant tout d'assurer <b>plus que le salaire coordonné</b> : plus
+            l'avoir de vieillesse est important, plus la rente est confortable à la
+            retraite. Le règlement peut assurer les salaires <b>inférieurs au seuil
+            d'entrée</b> ou la partie <b>supérieure au salaire maximum LPP</b>.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Le plafond du surobligatoire : 10 × le plafond LPP</h4>
+          <p>La liberté a une limite. Le <b>salaire maximal assurable dans le régime
+          surobligatoire</b> correspond à <b>10 × le plafond LPP</b>, soit
+          <b>921 600 fr. en 2027</b> (10 × 92 160). Tout ce qui dépasse ce montant <b>ne
+          peut plus être couvert par la prévoyance du personnel</b> — ni dans
+          l'obligatoire, ni dans le surobligatoire.</p>
+        </div>`
+    },
+    {
+      h: "Caisse enveloppante ou splitting",
+      html: `
+        <p>L'entreprise qui veut assurer davantage que le minimum légal a le choix entre
+        <b>deux organisations</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Caisse enveloppante</th><th>Solution « splitting »</th></tr>
+          <tr><td><b>Principe</b></td><td>Minimum LPP et prestations surobligatoires <b>réunis dans un seul contrat</b>. Le surobligatoire <b>enveloppe</b> le minimum légal.</td><td>Minimum légal et prestations surobligatoires <b>assurés séparément</b>.</td></tr>
+          <tr><td><b>Ce que reçoit l'assuré</b></td><td><b>Une</b> attestation de prévoyance et <b>un</b> règlement</td><td><b>Deux</b> attestations et <b>deux</b> règlements</td></tr>
+          <tr><td><b>Quand on la choisit</b></td><td>Lorsque l'entreprise octroie le surobligatoire à <b>l'ensemble de son personnel</b></td><td>Lorsque l'entreprise n'étend la couverture qu'à <b>une catégorie de travailleurs</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Pourquoi « assurance des cadres » et « assurance Bel-étage »</h4>
+          <p>Dans la solution splitting, la catégorie privilégiée est, dans la plupart des
+          cas, celle des <b>cadres</b>. C'est pourquoi le surobligatoire organisé de cette
+          façon s'appelle aussi <b>« assurance des cadres »</b> ou <b>« assurance
+          Bel-étage »</b> — l'image de l'étage noble ajouté au-dessus du socle légal.</p>
+          <p>Le moyen mnémotechnique le plus sûr : <b>une attestation = enveloppante ;
+          deux attestations = splitting</b>.</p>
+        </div>`
+    },
+    {
+      h: "Récapitulation du surobligatoire",
+      html: `
+        <p>Les prestations surobligatoires et les conditions de leur obtention — en
+        particulier les <b>cotisations</b> — doivent être définies dans le <b>règlement</b>
+        de l'institution de prévoyance.</p>
+        <div class="keybox"><h4>La phrase à retenir, et sa portée</h4>
+          <p>« Le surobligatoire <b>n'est en principe pas soumis aux dispositions de la
+          LPP, car la LCA est ici déterminante</b>. » C'est la raison de fond pour laquelle
+          le taux de conversion de 6,8 %, le taux d'intérêt minimal et le barème des
+          bonifications <b>ne s'y appliquent pas</b> : on quitte le droit des assurances
+          sociales pour revenir au droit du contrat d'assurance.</p>
+          <p>Conséquence pratique de conseil : une caisse peut parfaitement appliquer un
+          taux de conversion plus bas sur la part surobligatoire. C'est le mécanisme du
+          <b>taux de conversion enveloppant</b>, et c'est pourquoi lire le <b>règlement</b>
+          compte plus que connaître la loi dès qu'on sort du minimum.</p>
+        </div>
+        <p>Les solutions surobligatoires portent le plus souvent sur :</p>
+        <ul>
+          <li>la <b>libération du paiement des cotisations</b> en cas de maladie et
+          d'accident ;</li>
+          <li>l'<b>amélioration des prestations pour survivants</b> — rentes plus élevées
+          et / ou capital décès ;</li>
+          <li>l'<b>extension du cercle des ayants droit</b> aux prestations pour
+          survivants — inclusion des personnes vivant en union libre ou des partenaires de
+          même sexe ;</li>
+          <li>l'<b>amélioration de la rente d'invalidité</b> ;</li>
+          <li>l'<b>extension des prestations de vieillesse</b>, en particulier la couverture
+          des salaires ou parties de salaire <b>non soumis au régime obligatoire</b>.</li>
+        </ul>
+        <p>Et l'assurance surobligatoire a le choix entre deux organisations :
+        l'<b>assurance enveloppante</b> et le <b>splitting</b>.</p>`
+    }
   ]);
 })();
