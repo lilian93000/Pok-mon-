@@ -3592,5 +3592,85 @@
           </ul>
         </div>`
     }
+,
+    {
+      h: "Les assurances complémentaires AA",
+      html: `
+        <p>L'assurance-accidents obligatoire ne couvre que les <b>prestations légales</b>.
+        Les employeurs peuvent étendre de manière sensible la protection de leurs
+        travailleurs en concluant des <b>assurances complémentaires</b>.</p>
+        <div class="keybox"><h4>Qui a le droit de les offrir</h4>
+          <p>Les assurances complémentaires <b>ne peuvent être offertes que par les
+          assureurs privés</b>. <b>La Suva n'en a pas le droit.</b> C'est une limite de son
+          monopole : elle détient l'obligatoire dans les branches à risque, mais le
+          complémentaire lui est fermé.</p>
+          <p>Et il en découle la règle de droit : <b>les assurances complémentaires ne sont
+          pas soumises à la LAA mais à la LCA</b> — exactement comme le surobligatoire de la
+          prévoyance professionnelle.</p>
+        </div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Domaine</th><th>Ce que la complémentaire ajoute</th></tr>
+          <tr>
+            <td><b>Frais de guérison</b></td>
+            <td>Extension de la protection obligatoire, par exemple :
+              <ul>
+                <li>les frais des séjours hospitaliers en division <b>semi-privée et privée</b> ;</li>
+                <li>et / ou la <b>couverture intégrale (100 %) des frais d'hospitalisation à l'étranger</b> — là où l'obligatoire plafonne le remboursement.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><b>Indemnités journalières</b></td>
+            <td>Extension de la protection obligatoire, par exemple :
+              <ul>
+                <li>l'<b>inclusion des entreprises téméraires</b>, que l'obligatoire exclut ou réduit ;</li>
+                <li>l'<b>augmentation des indemnités journalières jusqu'à 90 voire 100 % du gain assuré</b>, au lieu des 80 % légaux ;</li>
+                <li>et / ou le <b>versement des indemnités journalières également pendant le délai d'attente de 2 jours</b>.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><b>Salaire excédentaire</b></td>
+            <td>Couverture de la partie du salaire <b>excédant le salaire maximal LAA</b> —
+            les 148 200 fr. de 2027. C'est la réponse directe au problème vu plus haut :
+            sans elle, c'est l'employeur qui doit combler de sa poche la différence entre
+            l'indemnité journalière plafonnée et les 80 % du salaire réel.</td>
+          </tr>
+          <tr>
+            <td><b>Prestations en espèces</b></td>
+            <td><b>Capital-décès ou capital-invalidité</b>, en plus des prestations légales
+            versées en cas d'invalidité et / ou aux survivants — par exemple un
+            <b>versement unique de deux années de gain assuré</b>.</td>
+          </tr>
+        </table></div>`
+    },
+    {
+      h: "Récapitulation du 2e pilier : la logique d'ensemble",
+      html: `
+        <p>Les assurances complémentaires permettent d'<b>étendre la couverture
+        obligatoire</b>. L'employeur peut ainsi accorder une protection plus généreuse à
+        ses employés dans le cadre des <b>frais de guérison</b>, des <b>indemnités
+        journalières</b>, du <b>salaire excédentaire</b> et des autres <b>prestations en
+        capital</b>.</p>
+        <div class="keybox"><h4>Le 2e pilier tient en une structure à quatre cases</h4>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th></th><th>Prévoyance professionnelle</th><th>Assurance accidents</th></tr>
+            <tr>
+              <td><b>Obligatoire</b></td>
+              <td><b>LPP</b> — salaire coordonné, bonifications 7/10/15/18 %, taux d'intérêt minimal 2 %, taux de conversion 6,8 %</td>
+              <td><b>LAA</b> — pas de seuil d'entrée, gain assuré plafonné à 148 200 fr., IJ 80 %, rente dès 10 % d'invalidité</td>
+            </tr>
+            <tr>
+              <td><b>Surobligatoire / complémentaire</b></td>
+              <td><b>LCA</b> — salaire sous le seuil et au-dessus du plafond, jusqu'à 10 × le plafond LPP. Caisse enveloppante ou splitting</td>
+              <td><b>LCA</b> — division privée, hospitalisation à l'étranger, IJ à 90-100 %, salaire excédentaire, capital-décès. <b>Assureurs privés seulement</b></td>
+            </tr>
+          </table></div>
+          <p>La même frontière traverse les deux colonnes : <b>dès qu'on dépasse le minimum
+          légal, on quitte le droit des assurances sociales pour la LCA</b>. Et dans les
+          deux cas, c'est le <b>contrat</b> — règlement de caisse ou police — qui fait foi,
+          non plus la loi.</p>
+        </div>`
+    }
   ]);
 })();
