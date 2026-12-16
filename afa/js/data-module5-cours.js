@@ -4209,5 +4209,185 @@
           hypothèque.</p>
         </div>`
     }
+,
+    {
+      h: "L'assurance vie comme instrument de prévoyance privée",
+      html: `
+        <p>L'assurance vie est un instrument important de la prévoyance individuelle et par
+        conséquent du 3<sup>e</sup> pilier : elle <b>complète la protection des assurances
+        sociales et en comble les lacunes</b>. Trois besoins, qui peuvent se combiner
+        (« et / ou ») :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Invalidité</th>
+            <td>L'assurance vie protège l'assuré <b>et sa famille</b> des conséquences
+            économiques d'une éventuelle <b>incapacité de gain</b>.</td>
+          </tr>
+          <tr>
+            <th>Décès</th>
+            <td>Elle permet à l'assuré de pourvoir aux besoins financiers de <b>sa famille
+            et aussi d'autres personnes</b> au cas où il décéderait. La prestation en
+            espèces permet par exemple au bénéficiaire :
+              <ul>
+                <li>de <b>payer les impôts successoraux</b> ;</li>
+                <li>d'<b>amortir l'hypothèque d'une maison</b>, évitant ainsi de devoir la vendre ;</li>
+                <li>de <b>poursuivre des études</b>.</li>
+              </ul>
+              Cette sécurité financière est <b>ouverte à tous</b> : aux couples mariés comme
+              à ceux qui vivent en <b>union libre</b> ou sous d'autres formes de communauté.
+            </td>
+          </tr>
+          <tr>
+            <th>Formation d'un capital<br><i>pour la prévoyance vieillesse ou pour d'autres objectifs</i></th>
+            <td>L'assurance vie est aussi un <b>moyen d'épargne</b> pour des objectifs à
+            atteindre, par exemple :
+              <ul>
+                <li><b>acquérir son propre logement</b> ;</li>
+                <li><b>prendre une retraite anticipée</b> — capital ou <b>rente pont</b> jusqu'à l'ouverture du droit à la retraite ;</li>
+                <li><b>disposer de moyens supplémentaires à la retraite</b>, en capital ou en rentes, en plus des prestations de l'assurance sociale.</li>
+              </ul>
+            </td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>L'argument de conseil le plus fort de cette page</h4>
+          <p>« Cette sécurité financière est ouverte à tous, aux couples mariés <b>comme à
+          ceux qui vivent en union libre</b>. » C'est exactement là que les assurances
+          sociales s'arrêtent : <b>le concubin n'a droit à rien</b> ni de l'AVS ni, sauf
+          règlement surobligatoire, de la PP. L'assurance vie privée est le seul instrument
+          qui le protège.</p>
+        </div>`
+    },
+    {
+      h: "L'assurance vie comme instrument de crédit et de nantissement",
+      html: `
+        <p>La prévoyance n'est pas le seul objectif d'une assurance vie : elle peut aussi
+        être utilisée comme <b>instrument de crédit</b> ou être <b>mise en gage</b>. Deux
+        formes sont les plus connues.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Le prêt sur police</th>
+            <td>Celui qui conclut une assurance vie du <b>pilier 3b avec composante
+            d'épargne</b> reçoit le capital accumulé à la fin du contrat. <b>S'il a besoin
+            de cet argent avant l'échéance</b>, il peut contracter un prêt <b>auprès de
+            l'assureur</b> ; ce prêt est <b>garanti par la police</b>.<br>
+            L'assuré doit payer, <b>en plus de ses primes</b>, les <b>intérêts</b> de
+            l'argent prêté. Le prêt peut être remboursé, mais l'assuré peut aussi
+            <b>attendre la fin du contrat</b> : il ne recevra alors que le <b>capital
+            restant</b>, c'est-à-dire la somme d'assurance <b>moins le montant du
+            prêt</b>.</td>
+          </tr>
+          <tr>
+            <th>Le nantissement de la police</th>
+            <td>Les banques n'accordent de crédits que sur présentation d'une <b>sûreté</b>.
+            L'assurance vie peut être utilisée comme <b>gage</b> : c'est le nantissement de
+            la police. Lorsque la prestation devient exigible — en cas de décès par
+            exemple — <b>l'argent revient au créancier gagiste</b>, en remboursement du
+            crédit ouvert.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Prêt sur police ou nantissement : à qui s'adresse-t-on</h4>
+          <p>Dans le <b>prêt sur police</b>, le prêteur est <b>l'assureur lui-même</b> et
+          l'argent sert à l'assuré. Dans le <b>nantissement</b>, le prêteur est un
+          <b>tiers</b> — typiquement une banque — et la police ne fait que <b>garantir</b>
+          son crédit. Dans les deux cas, la prestation finale est amputée d'autant.</p>
+        </div>`
+    },
+    {
+      h: "Les quatre avantages propres à l'assurance vie",
+      html: `
+        <p>L'assurance vie présente toute une série d'avantages qui la distinguent en partie
+        des autres instruments de prévoyance et de placements de capitaux :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Privilèges en droit successoral</th><th>Privilèges en droit des poursuites</th><th>Privilèges fiscaux</th><th>Sécurité</th></tr>
+        </table></div>
+        <p><b>1. Les privilèges en droit successoral.</b> Lorsqu'un assuré décède, ses
+        héritiers héritent <b>automatiquement de sa fortune comme de ses dettes</b>, et ils
+        sont <b>solidairement responsables</b> des obligations <b>avec tous leurs
+        biens</b>. Le défunt peut ne laisser que des dettes : le cas échéant, les héritiers
+        ont le droit de <b>répudier la succession</b>, c'est-à-dire de renoncer à
+        l'héritage.</p>
+        <div class="keybox"><h4>Le privilège successoral en une phrase</h4>
+          <p><b>La renonciation à la succession n'affecte pas les assurances vie.</b> Si les
+          bénéficiaires sont le <b>conjoint survivant</b>, les <b>enfants ou
+          petits-enfants</b>, les <b>parents</b>, ou les <b>frères et sœurs</b>, ils
+          <b>toucheront la prestation quand bien même ils ont répudié la
+          succession</b>.</p>
+          <p><b>Exemple : M. Rostand</b> meurt en laissant une femme, deux enfants et des
+          dettes dépassant largement son avoir. Sa femme et ses enfants <b>répudient la
+          succession</b>, et l'office des poursuites se saisit des biens du défunt pour les
+          réaliser. <b>L'assurance vie conclue en faveur de sa femme et de ses enfants est
+          le seul bien qui ne sera pas réalisé</b> : ils recevront la somme d'assurance
+          <b>immédiatement après le décès</b>, bien qu'ayant répudié la succession.</p>
+        </div>
+        <p><b>2. Le privilège en droit des poursuites</b> (privilège en cas de faillite).
+        Les personnes qui ne paient pas leurs dettes sont mises en poursuite à la demande
+        des créanciers. Selon la situation, les valeurs patrimoniales du débiteur sont
+        <b>saisies</b> — poursuite par voie de saisie, pour les personnes privées — ou
+        tombent dans la <b>masse en faillite</b> — poursuite par voie de faillite, pour les
+        entreprises.</p>
+        <p>Les polices d'assurance <b>peuvent</b> être saisies ou tomber dans la masse en
+        faillite. Mais la <b>LCA prévoit quelques exceptions</b> : une de ses dispositions
+        <b>privilégie le conjoint et / ou les enfants</b> du preneur d'assurance
+        <b>lorsqu'ils ont été désignés comme bénéficiaires prioritaires</b>. Dans ce cas,
+        <b>la police ne peut pas être saisie ni tomber dans la masse en faillite</b>.</p>
+        <div class="keybox"><h4>Exemple : M. Faro</h4>
+          <p>Il a conclu une assurance de capitaux avec clause bénéficiaire pour sa femme et
+          ses deux enfants : à son décès, sa femme doit recevoir la moitié de la somme et
+          ses enfants l'autre moitié. Ayant perdu beaucoup d'argent en bourse, il ne peut
+          plus payer ses factures et il est mis en poursuite. L'office saisit son salaire et
+          ses valeurs patrimoniales.</p>
+          <p><b>Normalement, l'assurance vie devrait être saisie</b> : elle a une valeur de
+          rachat, et cette valeur représente une valeur patrimoniale. <b>Tel ne sera
+          pourtant pas le cas.</b> Mme Faro et ses enfants ayant été institués bénéficiaires,
+          ils profitent du privilège en droit des poursuites : <b>la valeur de rachat ne
+          sera pas réalisée et l'assurance reste dans les mains des Faro</b>.</p>
+        </div>
+        <p><b>3. Les privilèges de droit fiscal.</b> Les assurances vie bénéficient de
+        plusieurs avantages fiscaux en raison de leur appartenance à <b>deux
+        prévoyances</b> : celle du <b>pilier 3a</b> et celle du <b>pilier 3b</b>. Le détail
+        fait l'objet d'une leçon séparée.</p>
+        <p><b>4. La sécurité.</b> Les assurances vie sont avant tout des produits fiables :
+        <b>la Suisse n'a connu jusqu'ici aucun cas de faillite d'un assureur vie</b>, la loi
+        leur imposant des règles particulièrement strictes. Les placements des capitaux sont
+        également sûrs : <b>le taux technique est garanti pour toute la durée du
+        contrat</b>, de sorte que le client n'a pas à craindre les fluctuations du marché.
+        De plus, il <b>participe aux excédents</b> — dont le montant, lui, <b>n'est pas
+        garanti</b>.</p>
+        <div class="keybox"><h4>Le couple à retenir sur la sécurité</h4>
+          <p><b>Le taux technique est garanti ; les excédents ne le sont pas.</b> C'est la
+          phrase qui résume toute la promesse d'une assurance vie classique — un plancher
+          sûr, et un bonus incertain par-dessus.</p>
+        </div>`
+    },
+    {
+      h: "Récapitulation des bases de l'assurance vie",
+      html: `
+        <p>La synthèse reprend les six bases légales, la personne assurée, les
+        bénéficiaires, les quatre formes et leurs prestations. Elle apporte <b>trois
+        précisions</b> que le corps du cours laissait implicites.</p>
+        <div class="keybox"><h4>Sur le dépôt de primes</h4>
+          <p>« À la demande du client, un dépôt de primes peut être ouvert en son nom.
+          L'assuré peut l'alimenter comme bon lui semble. Les primes sont <b>débitées</b> du
+          dépôt. <b>L'avoir sur ce compte ne doit toutefois pas dépasser le montant total
+          des primes encore exigibles.</b> » Noter la formulation : ce sont les primes
+          <b>encore exigibles</b>, donc celles qui restent à payer — pas le total depuis le
+          début du contrat.</p>
+        </div>
+        <div class="keybox"><h4>Sur le bonus (accumulation des parts)</h4>
+          <p>Les excédents sont accumulés sur un <b>compte séparé productif d'intérêts</b>,
+          et <b>l'avoir final sera versé à l'assuré en même temps que la somme d'assurance
+          convenue</b>. C'est exactement ce qui se passe dans l'exemple de M. Tille :
+          100 000 fr. de somme assurée <b>plus</b> 15 000 fr. d'excédents accumulés, versés
+          ensemble à l'échéance.</p>
+        </div>
+        <div class="keybox"><h4>Sur le financement</h4>
+          <p>Avec les primes qu'il encaisse, l'assureur constitue <b>la réserve
+          mathématique</b> pour les assurances de capitaux et les rentes viagères, et
+          <b>des réserves</b> pour les assurances de risques. Les deux mots ne sont pas
+          interchangeables : la <b>réserve mathématique</b> est individuelle et doit
+          correspondre à la somme d'assurance à l'échéance ; les <b>réserves</b> des
+          assurances de risque sont collectives.</p>
+        </div>`
+    }
   ]);
 })();
