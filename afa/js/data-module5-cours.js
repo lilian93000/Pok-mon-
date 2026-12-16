@@ -3673,4 +3673,541 @@
         </div>`
     }
   ]);
+
+  /* ═══════════════════════════════════════════════════════════
+     c6 — 3e pilier et assurance vie individuelle
+     ═══════════════════════════════════════════════════════════ */
+  put('c6', [
+    {
+      h: "3e pilier et assurance vie : deux notions à ne pas confondre",
+      html: `
+        <p>Le troisième pilier est la <b>prévoyance individuelle</b>, ou privée :
+        <b>facultative</b>, elle étend la protection de base par des compléments individuels
+        aux 1<sup>er</sup> et 2<sup>e</sup> piliers, sous forme de <b>prévoyance liée
+        (pilier 3a)</b> ou de <b>prévoyance libre (pilier 3b)</b>, et verse un <b>capital ou
+        une rente</b> selon la solution d'assurance.</p>
+        <div class="keybox"><h4>Trois distinctions que le support pose d'emblée</h4>
+          <ul>
+            <li>Bien qu'étroitement liés, <b>le 3<sup>e</sup> pilier et l'assurance vie
+            n'en sont pas moins différents</b>. L'assurance vie sert avant tout à constituer
+            une prévoyance privée contre les risques de vieillesse, de décès et
+            d'invalidité — mais <b>ce n'est pas le seul instrument</b> à poursuivre ce but :
+            il y a aussi, par exemple, les <b>comptes d'épargne prévoyance des
+            banques</b>.</li>
+            <li>L'assurance vie peut être utilisée <b>hors du contexte de la prévoyance
+            privée</b> : elle peut servir d'<b>instrument de crédit</b> dans les
+            affaires.</li>
+            <li>L'assurance vie appartient à la branche des <b>assurances privées</b>. Les
+            principes de l'assurance sociale ne lui sont applicables que dans le secteur de
+            la <b>prévoyance liée (pilier 3a)</b>.</li>
+          </ul>
+          <p>Autrement dit : <b>tout 3a n'est pas une assurance vie, et toute assurance vie
+          n'est pas de la prévoyance.</b> Les deux cercles se recoupent sans se
+          confondre.</p>
+        </div>`
+    },
+    {
+      h: "Les six bases légales de l'assurance vie",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Loi</th><th>Ce qu'elle règle</th></tr>
+          <tr><td><b>LCA</b></td><td>Les <b>rapports juridiques entre le client et l'assureur</b>. Les <b>CGA</b> et les <b>CPA</b> traduisent cette réglementation dans la pratique.</td></tr>
+          <tr><td><b>LPP</b></td><td>En tant qu'instrument de la prévoyance vieillesse du 3<sup>e</sup> pilier, l'assurance vie est soumise à la loi sur la prévoyance professionnelle et à son Ordonnance. Ces dispositions règlent entre autres les <b>avantages fiscaux du pilier 3a</b>.</td></tr>
+          <tr><td><b>LSA</b></td><td>Des exigences supplémentaires s'appliquent à la distribution des <b>assurances vie qualifiées</b> — par exemple les assurances vie liées à des fonds.</td></tr>
+          <tr><td><b>CC</b> (successions)</td><td>Les assurances vie couvrent la vie d'une personne et donc le <b>risque de décès</b> : les successions y ont un rôle à jouer. Les règles se trouvent au <b>Livre 5<sup>e</sup> du code civil suisse</b>.</td></tr>
+          <tr><td><b>Législation fiscale</b></td><td>De la Confédération <b>et</b> des cantons : elle règle l'<b>imposition</b> des assurances vie.</td></tr>
+          <tr><td><b>LBA</b></td><td>Impose un <b>devoir de diligence</b> aux assureurs vie quant à l'acceptation des fonds pour les <b>assurances de capitaux dans le pilier 3b</b>.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Pourquoi les CGA d'une assurance vie ne changent jamais</h4>
+          <p>L'assurance vie est en général conclue pour une <b>longue période</b> — 20,
+          30 ans ou plus. L'assureur est tenu de fournir la prestation convenue <b>pendant
+          toute la durée</b> : <b>il n'a pas la possibilité de se départir du contrat ni de
+          le modifier avant terme</b>.</p>
+          <p>Lorsqu'un assureur modifie les dispositions de ses CGA ou de ses CPA, <b>les
+          nouvelles règles s'appliquent uniquement aux nouveaux contrats</b>. Un contrat
+          signé il y a vingt ans reste régi par les conditions de l'époque.</p>
+        </div>`
+    },
+    {
+      h: "La personne assurée et le preneur d'assurance",
+      html: `
+        <p>La <b>personne assurée</b> est celle <b>dont le sort déclenche le versement</b>
+        de la prestation assurée. Ce n'est pas nécessairement celle qui paie, ni celle qui
+        touche.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Forme d'assurance vie</th><th>Personne assurée</th></tr>
+          <tr><td><b>Assurances de risque</b></td><td>La personne qui <b>décède</b> (assurance risque décès) ou qui est <b>frappée d'incapacité de gain</b> (assurance pour incapacité de gain) et qui, le cas échéant, déclenche l'obligation de fournir la prestation.</td></tr>
+          <tr><td><b>Assurances de capitaux</b></td><td>La personne à qui échoit le capital accumulé <b>si elle est en vie à la fin du contrat</b>.</td></tr>
+          <tr><td><b>Assurances de rentes viagères</b></td><td>La personne qui ne reçoit la rente <b>que si elle reste en vie</b> pendant la période convenue.</td></tr>
+        </table></div>
+        <p>En général, la personne assurée est <b>aussi celle qui conclut l'assurance</b> :
+        elle est à la fois <b>preneur d'assurance et personne assurée</b>. Mais il est
+        possible de conclure une assurance <b>sur la vie de quelqu'un d'autre</b> — on parle
+        alors d'<b>assurance sur la vie d'autrui</b>, et le preneur et la personne assurée
+        sont <b>deux personnes différentes</b>.</p>
+        <p><b>Assurance sur une ou sur deux têtes.</b> L'assurance vie peut prévoir la
+        couverture d'une, de deux ou même de plusieurs personnes. Si elle assure <b>une
+        personne</b>, on parle d'<b>assurance sur une tête</b> ; si elle en assure
+        <b>deux</b>, d'<b>assurance vie sur deux têtes</b>.</p>`
+    },
+    {
+      h: "Les bénéficiaires et la clause bénéficiaire standard",
+      html: `
+        <p>Le <b>bénéficiaire</b> est la personne qui <b>reçoit la prestation</b>. Il faut
+        distinguer les prestations en cas de décès et celles en cas de vie.</p>
+        <ul>
+          <li><b>Prestations en cas de décès</b> : lorsque l'obligation de fournir la
+          prestation est déclenchée <b>par le décès de l'assuré</b>, la prestation échoit à
+          la personne <b>encore en vie</b>. Le preneur d'assurance peut <b>désigner
+          lui-même</b> la ou les personnes qu'il institue comme bénéficiaires.</li>
+          <li><b>Prestations en cas de vie</b> : lorsque la prestation dépend de la
+          <b>survie</b> de l'assuré à un moment donné — en général à l'échéance du
+          contrat — <b>le preneur d'assurance est presque toujours le destinataire</b>. Mais
+          il peut ici aussi en avoir disposé autrement.</li>
+        </ul>
+        <p>Le preneur peut en principe <b>désigner librement</b> ses bénéficiaires. Peu
+        importe qu'il s'agisse d'une <b>personne physique</b> — conjoint, compagnon ou
+        compagne de vie, enfants, petits-enfants, associé en affaires, ami — ou d'une
+        <b>personne morale</b>, comme le WWF ou Greenpeace. <b>La situation est différente
+        dans la prévoyance liée (pilier 3a)</b> : sa marge de manœuvre y est <b>limitée par
+        les dispositions légales</b>.</p>
+        <div class="keybox"><h4>La clause bénéficiaire standard du pilier 3b</h4>
+          <p>Une clause bénéficiaire figure en principe <b>dans toutes les propositions</b>
+          d'assurance vie. Elle <b>fait foi si le preneur n'en a pas disposé autrement</b>.
+          Pour les contrats d'<b>assurance risque décès</b>, elle définit l'ordre
+          suivant :</p>
+          <p style="text-align:center"><b>1. le conjoint survivant → 2. à défaut, ses
+          enfants → 3. à défaut, les parents → 4. puis les frères et sœurs → 5. ensuite les
+          autres héritiers.</b></p>
+        </div>
+        <div class="keybox"><h4>Exemple : Mme Richard et sa fille Bianca</h4>
+          <p>Mme Richard élève seule sa fille. Elle conclut une assurance risque décès et
+          institue Bianca comme bénéficiaire. À quelles rentes sociales Bianca aurait-elle
+          droit si sa mère venait à manquer ?</p>
+          <ul>
+            <li><b>Si Mme Richard est employée de bureau</b> : rente d'orpheline
+            <b>AVS</b>, rente d'orpheline <b>AA</b> en cas de décès par accident, ou rente
+            d'orpheline <b>PP</b> en cas de décès des suites d'une maladie.</li>
+            <li><b>Si Mme Richard est indépendante</b> : rente d'orpheline <b>AVS</b>
+            seulement.</li>
+          </ul>
+          <p>C'est toute la lacune de l'indépendant résumée en deux lignes — et l'argument
+          le plus direct pour une assurance vie privée.</p>
+        </div>
+        <div class="keybox"><h4>Nouveauté : plus de souplesse dans le 3a dès juin 2027</h4>
+          <p>À partir de <b>début juin 2027</b>, les titulaires d'un compte du <b>pilier
+          3a</b> bénéficieront d'une <b>plus grande flexibilité</b> pour désigner les
+          bénéficiaires de leur capital de prévoyance <b>en cas de décès</b>. Ils pourront
+          par exemple désigner <b>leurs enfants comme premiers bénéficiaires, même s'ils
+          sont mariés ou vivent en partenariat enregistré</b>.</p>
+          <p>Cette marge de manœuvre permet de tenir compte des situations des <b>familles
+          recomposées</b>. C'est une nouveauté toute récente : notez bien la date, elle est
+          très probablement testable.</p>
+        </div>`
+    },
+    {
+      h: "Les trois grandes formes d'assurance vie",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="2">Assurances de risque</th></tr>
+          <tr><th>Assurances risque décès</th><th>Assurances pour incapacité de gain</th></tr>
+          <tr>
+            <td><b>Protection</b> : les conséquences économiques d'un <b>décès</b>.<br>
+            <b>Prestation</b> : la somme convenue échoit au bénéficiaire <b>si l'assuré meurt avant l'échéance du contrat</b>.</td>
+            <td><b>Protection</b> : la <b>perte de la capacité de gain</b> due à la maladie ou à un accident.<br>
+            <b>Prestation</b> : la somme d'assurance inscrite dans la police. Elle est versée sous forme de <b>rentes payables jusqu'à l'échéance du contrat</b>.</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>L'assurance additionnelle qu'il ne faut jamais oublier</h4>
+          <p>La plupart des assurances vie prévoient en complément l'<b>assurance de
+          libération du paiement des primes en cas d'incapacité de gain</b>. Grâce à cette
+          assurance additionnelle, <b>l'assurance principale ne s'éteint pas</b> lorsque
+          l'assuré perd sa capacité de gain : l'assureur paie les primes à sa place. Sans
+          elle, l'invalidité ferait tomber la prévoyance au moment précis où elle devient
+          indispensable.</p>
+        </div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Assurances de capitaux</th><td>
+            <b>Protection</b> : elles comprennent une <b>partie épargne</b> et très souvent une <b>partie risque décès</b>. On les appelle aussi <b>assurances constitutives de capital</b>.<br>
+            <b>Prestation</b> :
+            <ul>
+              <li><b>Composante épargne</b> — lorsque l'assuré est <b>en vie à la fin du contrat</b>, la prestation en espèces échoit au <b>preneur d'assurance</b> ou au bénéficiaire désigné dans la police ;</li>
+              <li><b>Composante risque décès</b> — lorsque l'assuré <b>décède en cours d'assurance</b>, la somme assurée est versée au <b>bénéficiaire désigné</b> dans la police.</li>
+            </ul>
+          </td></tr>
+          <tr><th>Assurances de rentes vieillesse<br><i>(rentes viagères)</i></th><td>
+            <b>Protection</b> : la personne assurée <b>achète une rente</b> qui lui sera versée à partir de la date convenue.<br>
+            <b>Prestation</b> :
+            <ul>
+              <li>à la date prévue, l'assureur verse une rente du montant convenu, <b>aussi longtemps que le contrat le prévoit</b> — la plupart du temps <b>la vie durant</b>. Les rentes sont versées <b>périodiquement</b> ;</li>
+              <li>lorsque l'assuré <b>décède avant d'avoir épuisé le capital</b> qu'il a versé ou accumulé, l'assureur rembourse le bénéficiaire désigné dans la police, conformément aux conventions (police et CGA). Ce remboursement s'appelle la <b>restitution</b>.</li>
+            </ul>
+          </td></tr>
+        </table></div>`
+    },
+    {
+      h: "Les modes de paiement de la prime",
+      html: `
+        <p>Le preneur d'assurance a le choix entre <b>deux modes</b> de paiement.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Prime annuelle</th><th>Prime unique</th></tr>
+          <tr>
+            <td>Le preneur paie la prime convenue <b>une fois par année</b> pendant toute la
+            durée de l'assurance. Elle peut être <b>fragmentée</b> — versement trimestriel
+            par exemple — si le client le désire, moyennant toutefois une <b>légère
+            augmentation de la prime</b> pour les frais supplémentaires.<br>
+            Très répandue dans les <b>assurances de risque pur</b> et dans les
+            <b>assurances de capitaux</b>.</td>
+            <td>Le preneur paie la prime intégrale <b>en une seule fois au début du
+            contrat</b>. Les montants sont la plupart du temps très importants, surtout
+            lorsqu'ils sont affectés à l'<b>achat de rentes de vieillesse</b> — et en partie
+            aussi lorsque le preneur choisit ce mode au lieu de la prime annuelle dans les
+            assurances de capitaux.</td>
+          </tr>
+          <tr>
+            <td><i><b>Mme Burdet</b> a conclu une assurance de capitaux dont l'échéance
+            coïncide avec le début de sa retraite. Elle devra payer <b>6 000 fr.</b> de
+            prime par an jusqu'à l'expiration du contrat.</i></td>
+            <td><i><b>M. Simon</b> vient de faire un héritage. Comme il pense à une retraite
+            anticipée, il l'investit dans l'achat d'une <b>assurance de rentes</b> pour
+            combler la perte de gain jusqu'à l'ouverture de son droit à la retraite.</i></td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Le dépôt de primes</h4>
+          <p>C'est un <b>compte que l'assureur ouvre et tient au nom de l'assuré</b>. Le
+          client peut l'alimenter <b>quand il veut et du montant qu'il veut</b>, et les
+          sommes versées sont <b>productives d'intérêts</b> — comme un compte d'épargne. La
+          prime est <b>prélevée sur ce compte une fois par année</b>, à la date de son
+          exigibilité.</p>
+          <p>Une seule limite : le preneur <b>ne peut pas créditer ce compte d'un montant
+          supérieur au total de toutes les futures primes</b>. Le dépôt sert à payer des
+          primes, pas à placer de l'argent.</p>
+        </div>`
+    },
+    {
+      h: "Les trois éléments de la prime",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Prime =</th><th>Prime de risque</th><th>+</th><th>Prime d'épargne</th><th>+</th><th>Prime de frais</th></tr>
+        </table></div>
+        <p><b>La prime de risque</b> est la partie affectée à la <b>couverture des risques
+        assurés</b>. Elle se calcule sur la base de <b>tables</b> indiquant les probabilités
+        de décès (assurance risque décès) ou les probabilités d'invalidité (assurance en cas
+        d'invalidité), établies à partir de <b>données statistiques</b>. Le <b>montant de la
+        prestation</b>, l'<b>âge</b> et le <b>sexe</b> de l'assuré sont également des
+        facteurs déterminants.</p>
+        <p><b>La prime d'épargne</b> joue un rôle important dans les <b>assurances
+        constitutives de capital</b>. C'est elle qui, année après année, <b>forme le
+        capital</b> versé à l'expiration du contrat : plus elle est élevée, plus le capital
+        est important.</p>
+        <div class="keybox"><h4>Le taux technique et la réserve mathématique</h4>
+          <p>Les assureurs vie rémunèrent les primes d'épargne à un <b>taux minimal fixé à
+          la conclusion du contrat</b> : c'est le <b>taux technique</b>. Il doit avoir été
+          <b>approuvé par la FINMA</b>, et il est en général <b>inférieur</b> aux taux
+          pratiqués sur le marché des capitaux.</p>
+          <p>Pourquoi cette prudence ? Parce que l'assureur doit fixer <b>un seul taux pour
+          toute la durée du contrat</b> — en général longue — <b>sans pouvoir prévoir
+          l'évolution des taux du marché</b> pendant cette période.</p>
+          <p>Les primes d'épargne et les intérêts produits par leur rémunération au taux
+          technique constituent la <b>réserve mathématique</b>, aussi appelée <b>capital de
+          couverture</b>. <b>À la fin du contrat, elle doit correspondre à la somme
+          d'assurance.</b></p>
+        </div>
+        <p><b>La prime de frais</b> couvre les coûts, formés des <b>frais d'acquisition,
+        d'encaissement et d'administration</b>. Les assureurs en répercutent une partie sur
+        les assurés.</p>`
+    },
+    {
+      h: "Les excédents et la participation aux excédents",
+      html: `
+        <p>Les assureurs vie doivent garantir la <b>prestation convenue</b> et la <b>même
+        prime</b> pendant toute la durée du contrat — une très longue période, puisque la
+        plupart des assurances vie sont conclues pour <b>10 à 30 ans</b>.</p>
+        <p>Bien des choses peuvent arriver en si longtemps. C'est pourquoi les assureurs
+        doivent être <b>très prudents</b> dans leurs calculs : ils s'accordent une <b>marge
+        de sécurité</b> en <b>surévaluant les coûts et les risques</b> et en
+        <b>sous-estimant le rendement des capitaux</b> — l'intérêt technique. Ils peuvent
+        ainsi fournir les prestations promises même au prix de fluctuations défavorables.</p>
+        <p>Les affaires se déroulant en général <b>mieux que prévu</b> grâce à ces
+        hypothèses prudentes, les assureurs bouclent leur exercice sur des <b>excédents</b>.
+        Ils peuvent découler de <b>trois sources</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Source</th><th>Origine</th></tr>
+          <tr><td><b>Excédent sur primes de risque</b></td><td>Le <b>cours du risque a été plus favorable</b> que ce que l'assureur avait calculé dans sa tarification.</td></tr>
+          <tr><td><b>Excédent sur primes d'épargne</b></td><td>La <b>différence entre le taux du marché et le taux technique</b> : lorsque les taux du marché sont plus élevés, le rendement dépasse le taux technique.</td></tr>
+          <tr><td><b>Excédent sur primes de frais</b></td><td>Les <b>frais effectifs</b> de l'assureur se révèlent <b>inférieurs à ceux qu'il avait prévus</b>.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Ce qui est garanti et ce qui ne l'est pas</h4>
+          <p>La participation aux excédents <b>n'est pas garantie</b> : l'assureur ne les
+          répartit que <b>s'il a effectivement bouclé son exercice sur des excédents</b>.
+          Les clients ne doivent pas compter les recevoir chaque année.</p>
+          <p>Mais <b>ce qui a été donné ne peut être repris</b> : les parts d'excédents
+          redistribués <b>appartiennent aux clients</b>, et l'assureur ne peut en exiger le
+          remboursement si ses affaires se dégradent par la suite.</p>
+        </div>
+        <p><b>Trois modes de répartition</b> des parts aux excédents :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Mode</th><th>Mécanisme</th></tr>
+          <tr><td><b>Le bonus</b>, ou accumulation des parts</td><td>Accumulation des excédents sur un <b>compte rémunéré</b>.</td></tr>
+          <tr><td><b>La bonification d'épargne</b>, ou augmentation de la somme d'assurance</td><td>Augmentation de la <b>prestation</b>. Ce mode est <b>plutôt rare</b>.</td></tr>
+          <tr><td><b>La réduction de la prime</b></td><td>Imputation des excédents <b>sur la prime</b> : les parts en sont déduites, et le client paie l'année suivante une prime réduite du montant qui lui a été redistribué.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les deux exemples chiffrés</h4>
+          <ul>
+            <li><b>Accumulation des parts</b> — l'assurance de <b>M. Tille</b>, conclue il y
+            a 20 ans, arrive à échéance. L'assureur lui verse la somme d'assurance garantie
+            par contrat de <b>100 000 fr.</b>, <b>plus</b> les parts aux excédents accumulées
+            pendant toute la durée du contrat, soit <b>15 000 fr.</b></li>
+            <li><b>Réduction de la prime</b> — <b>M. Valois</b> paie chaque année
+            <b>1 000 fr.</b> de prime. Sa participation aux excédents se monte une année à
+            <b>80 fr.</b> : l'année suivante, il ne paiera plus que <b>920 fr.</b></li>
+          </ul>
+        </div>
+        <p><b>Financement.</b> Les assurances vie sont financées selon le <b>système de la
+        capitalisation</b>. Dans les <b>assurances de capitaux et les rentes viagères</b>,
+        les primes servent à constituer la <b>réserve mathématique</b> qui financera les
+        prestations exigibles ; dans les <b>assurances de risques</b>, elles servent à
+        constituer des <b>réserves</b>.</p>`
+    },
+    {
+      h: "La conclusion du contrat : les trois étapes",
+      html: `
+        <p>Les règles sont en principe les mêmes que pour tout contrat d'assurance privée.
+        Le preneur doit remplir une <b>proposition d'assurance</b> et l'envoyer à l'assureur
+        sur le <b>formulaire prévu à cet effet</b>. Après examen, l'assureur décide s'il
+        l'accepte, la refuse, ou s'il y a lieu de faire des réserves.</p>
+        <div class="keybox"><h4>Les délais de réponse</h4>
+          <p>L'assureur a <b>14 jours</b> pour faire connaître sa décision. Ce délai est
+          <b>prolongé à 4 semaines lorsqu'un examen médical est exigé</b>.</p>
+        </div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>1<sup>re</sup> étape<br>Envoi de la proposition</th>
+            <td>En vertu de la <b>LCA</b>, le proposant est tenu de <b>communiquer par
+            écrit</b> à l'assureur <b>toutes les informations importantes</b> pour
+            l'évaluation du risque. Il doit répondre de manière <b>précise et conforme à la
+            vérité</b> aux questions du formulaire. Pour les assurances sur la vie, sont
+            particulièrement importants : l'<b>état de santé</b> de l'assuré, <b>mais aussi
+            sa situation économique</b>.</td>
+          </tr>
+          <tr>
+            <th>2<sup>e</sup> étape<br>Examen de la proposition</th>
+            <td>L'assureur examine la proposition sous l'angle à la fois <b>médical</b> et
+            <b>économique</b>.
+              <ul>
+                <li><b>Médical</b> : se faire une idée de l'état de santé du proposant.
+                Lorsque la <b>somme assurée n'est pas très importante</b>, l'assureur s'en
+                tient aux <b>déclarations écrites</b>. Il exige un <b>examen médical</b>
+                lorsque la somme est élevée — la limite dépend du type d'assurance et de la
+                politique de l'entreprise ; dans les assurances risque décès, l'examen est
+                exigé <b>à partir de 250 000 fr. environ</b>.</li>
+                <li><b>Économique</b> : l'assurance demandée est-elle judicieuse ? Le
+                proposant est-il <b>surassuré</b>, ou existe-t-il des indices permettant de
+                penser que son but est de <b>profiter injustement de l'assurance</b> au
+                détriment de la communauté des assurés ? Il s'agit là d'un <b>risque
+                typiquement subjectif</b>.</li>
+              </ul>
+              <p>L'analyse a un caractère <b>actuariel</b>. L'assureur doit en outre
+              s'assurer qu'elle ne contrevient pas aux normes de la <b>LBA</b> : il doit
+              surtout <b>vérifier l'authenticité des documents du preneur d'assurance et du
+              bénéficiaire</b>.</p>
+            </td>
+          </tr>
+          <tr>
+            <th>3<sup>e</sup> étape<br>Décision</th>
+            <td>L'assureur peut réagir de <b>trois manières</b> :
+              <ul>
+                <li><b>Accepter</b> la proposition ;</li>
+                <li><b>Accepter</b> en y mettant :
+                  <ul>
+                    <li>une <b>réserve</b> — à condition par exemple qu'une certaine maladie ne se déclare pas dans les <b>5 premières années</b> du contrat ; et / ou</li>
+                    <li>une <b>exclusion</b> — un certain risque ne sera pas couvert <b>pendant toute la durée du contrat</b> ; et / ou</li>
+                    <li>une <b>surprime</b> — supplément de prime pour risque de santé prévisible ;</li>
+                  </ul>
+                </li>
+                <li><b>Refuser</b> la proposition.</li>
+              </ul>
+            </td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Réserve, exclusion, surprime : la nuance</h4>
+          <p>La <b>réserve</b> est <b>temporaire</b> (5 ans par exemple) et conditionnelle.
+          L'<b>exclusion</b> vaut <b>toute la durée</b> du contrat. La <b>surprime</b> ne
+          retire rien de la couverture : elle la fait simplement payer plus cher.</p>
+        </div>`
+    },
+    {
+      h: "Résiliation anticipée, rachat et transformation",
+      html: `
+        <p>Les assurances vie impliquent un <b>engagement financier de longue durée</b> —
+        les contrats courant sur 20, 30 ans et plus ne sont pas rares. En contrepartie, ils
+        bénéficient d'une protection appropriée à leurs besoins… <b>du moins à ceux de
+        l'époque où le contrat a été conclu</b>. Par la suite, la situation peut varier
+        voire changer du tout au tout :</p>
+        <ul>
+          <li>l'assuré ne peut ou ne veut plus payer les primes en raison de <b>difficultés
+          financières</b> ;</li>
+          <li>ou son <b>besoin de protection a changé</b> — mariage, charge d'enfants,
+          ouverture d'un magasin, création de sa propre entreprise.</li>
+        </ul>
+        <p>Trois instruments répondent à ces situations, tous <b>réglés par la LCA</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>La résiliation anticipée</th>
+            <td>La LCA prévoit que le preneur <b>peut résilier le contrat après un an</b>,
+            <b>par écrit ou par tout autre moyen permettant d'en établir la preuve par un
+            texte</b>, <b>quelle que soit la durée convenue</b>, lorsqu'il a <b>payé la
+            première prime annuelle</b>.</td>
+          </tr>
+          <tr>
+            <th>Le rachat<br><i>(extinction de l'assurance)</i></th>
+            <td>Le rachat <b>n'est possible que pour les assurances dont les prestations
+            sont financées par la réserve mathématique</b> : les <b>assurances de
+            capitaux</b> et les <b>assurances de rentes viagères avec restitution</b>.<br>
+            La <b>valeur de rachat</b> correspond en principe à la <b>réserve
+            mathématique</b> nécessaire au paiement de la prestation assurée, y compris les
+            éventuelles parts aux excédents. L'assureur <b>déduit de ce montant les frais
+            d'acquisition non amortis</b> — c'est pourquoi la valeur de rachat est <b>très
+            peu élevée en début de contrat</b>.</td>
+          </tr>
+          <tr>
+            <th>La transformation<br><i>(en assurance libérée du paiement des primes)</i></th>
+            <td>L'assurance est transformée en une assurance <b>de même nature et de même
+            durée</b>, à la différence que l'assuré <b>ne doit plus verser de primes</b>.<br>
+            Les primes déjà versées sont utilisées comme <b>prime unique</b> et créditées de
+            l'<b>intérêt technique</b> jusqu'à la fin du contrat. La <b>prestation est
+            réduite</b> en fonction de la réserve mathématique ainsi constituée — et elle est
+            <b>d'autant plus faible que le contrat en est à ses débuts</b>.</td>
+          </tr>
+        </table></div>
+        <p>Les transformations ont principalement lieu :</p>
+        <ul>
+          <li><b>sur initiative de l'assureur</b>, lorsque le preneur n'a toujours pas payé
+          la prime à l'expiration du <b>délai de grâce</b> malgré la <b>sommation écrite</b>
+          de l'assureur — avec fixation d'un délai supplémentaire et mention de la
+          transformation ;</li>
+          <li>dans les assurances <b>ayant une valeur de rachat</b>, mais seulement <b>à la
+          demande du client</b> ;</li>
+          <li>dans les <b>assurances de risque pur</b>.</li>
+        </ul>
+        <div class="keybox"><h4>La LCA pose un minimum, les CGA font souvent mieux</h4>
+          <p>La renonciation, le rachat et la transformation sont les moyens prévus par la
+          <b>LCA</b> pour se départir d'un contrat ou le modifier. <b>Ce ne sont pas les
+          seuls</b> : les assureurs prévoient dans leurs CGA et leurs CPA des solutions plus
+          avantageuses pour les clients — par exemple la <b>prise en compte des cotisations
+          déjà versées</b> et la <b>garantie d'assurabilité</b>.</p>
+        </div>`
+    },
+    {
+      h: "Les assurances vie qualifiées",
+      html: `
+        <p>Par <b>assurances vie qualifiées</b>, on entend les assurances sur la vie dans
+        lesquelles le preneur d'assurance supporte un <b>risque de perte dans le processus
+        d'épargne</b>, ainsi que les <b>opérations de capitalisation</b> et les
+        <b>opérations tontinières</b> (<b>art. 39a LSA</b>).</p>
+        <div class="keybox"><h4>Les opérations tontinières</h4>
+          <p>Ce sont des contrats qui prévoient que les versements opérés par les personnes
+          assurées soient <b>capitalisés en commun</b> ; les contrats règlent aussi la
+          répartition de l'avoir ainsi constitué, soit entre les <b>survivants</b>, soit
+          entre les <b>ayants droit des personnes décédées</b>.</p>
+        </div>
+        <p><b>L'élément déterminant</b> pour l'assujettissement aux nouvelles <b>normes de
+        protection de la clientèle</b> de la LSA est le <b>risque de perte potentiel dans le
+        processus d'épargne</b>. L'assurance vie liée à des fonds en est l'exemple type :
+        c'est l'assuré qui porte le risque de placement.</p>
+        <p>Avant la conclusion d'une assurance vie qualifiée, il convient, sur le point de
+        vente, de remettre au client une <b>feuille d'information de base</b> et d'effectuer
+        une <b>vérification du caractère approprié</b>.</p>`
+    },
+    {
+      h: "La feuille d'information de base",
+      html: `
+        <p>Elle contient toutes les indications essentielles permettant aux preneurs de
+        <b>comparer des assurances similaires</b> (<b>art. 39c LSA</b>) :</p>
+        <ul>
+          <li>le <b>nom de l'assurance</b> et l'<b>identité de l'entreprise</b> qui la
+          propose ;</li>
+          <li>le <b>type et les caractéristiques</b> de l'assurance ;</li>
+          <li>le <b>profil de risque et de rendement</b>, avec la mention de la <b>perte
+          maximale sur le capital investi</b> qui menace les preneurs ;</li>
+          <li>les <b>coûts</b> de l'assurance ;</li>
+          <li>les informations sur les <b>autorisations et approbations</b> liées à
+          l'assurance.</li>
+        </ul>
+        <p>Elle doit être <b>compréhensible</b> et constituer un <b>document à part
+        entière</b>, qui se distingue clairement du <b>matériel publicitaire</b>.</p>
+        <div class="keybox"><h4>La sanction</h4>
+          <p>Quiconque fournit des indications <b>inexactes, trompeuses ou non conformes aux
+          exigences légales</b> dans la feuille d'information de base <b>répond du dommage
+          ainsi causé</b> (<b>art. 39g LSA</b>). C'est une responsabilité personnelle, pas
+          une simple règle de forme.</p>
+        </div>
+        <p><b>Les obligations de l'intermédiaire.</b> Lorsqu'ils recommandent une assurance
+        vie qualifiée, les entreprises d'assurance et les intermédiaires mettent
+        <b>gratuitement</b> la feuille d'information de base à disposition <b>avant la
+        conclusion du contrat</b>. Les entreprises informent également les preneurs des
+        <b>rémunérations acceptées de tiers</b> en lien avec des assurances vie qualifiées
+        (<b>art. 39h LSA</b>).</p>
+        <p><b>La publicité</b> pour des assurances vie qualifiées doit être <b>clairement
+        identifiable</b> comme telle. Elle doit <b>mentionner la feuille d'information de
+        base et la manière de l'obtenir</b>, et son contenu doit <b>concorder</b> avec les
+        indications qui y figurent.</p>`
+    },
+    {
+      h: "La vérification du caractère approprié et la documentation",
+      html: `
+        <p>Avant de recommander une assurance vie qualifiée, l'entreprise d'assurance ou
+        l'intermédiaire doivent se renseigner sur les <b>connaissances et l'expérience</b>
+        du preneur d'assurance et vérifier si l'assurance en question est <b>appropriée</b>
+        pour lui (<b>art. 39j LSA</b>).</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Situation</th><th>Obligation</th></tr>
+          <tr><td><b>Estimation négative</b></td><td>Ils doivent lui <b>déconseiller</b> la conclusion d'un contrat.</td></tr>
+          <tr><td><b>Informations insuffisantes</b></td><td>Ils doivent <b>signaler au preneur qu'ils ne procéderont pas</b> à la vérification du caractère approprié.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les deux soupapes</h4>
+          <ul>
+            <li>Lorsque l'assurance vie qualifiée est conclue <b>à la demande du preneur
+            d'assurance et sans conseil personnalisé préalable</b>, la vérification <b>n'est
+            pas nécessaire</b>.</li>
+            <li>Un <b>manque de connaissances et d'expériences peut être compensé</b> par les
+            renseignements pris par le preneur d'assurance lui-même.</li>
+          </ul>
+        </div>
+        <p><b>La documentation.</b> L'entreprise ou l'intermédiaire <b>documente de manière
+        appropriée</b> : l'assurance vie qualifiée qui a été conclue, les connaissances et
+        l'expérience du preneur qu'ils ont constatées, la <b>non-vérification</b> du
+        caractère approprié, et le fait qu'ils ont <b>déconseillé</b> au preneur de conclure.
+        <b>Sur demande, les preneurs reçoivent une copie de la documentation.</b></p>
+        <div class="keybox"><h4>Ce que cela change pour vous, intermédiaire</h4>
+          <p>Pour une assurance vie qualifiée, trois gestes sont désormais obligatoires
+          <b>avant</b> la signature : remettre la <b>feuille d'information de base</b>
+          gratuitement, procéder à la <b>vérification du caractère approprié</b>, et
+          <b>documenter</b> le tout — y compris lorsque vous avez déconseillé la conclusion
+          ou renoncé à vérifier. Et le client peut en demander copie.</p>
+        </div>`
+    },
+    {
+      h: "L'assurance vie, instrument diversifié et outil de crédit",
+      html: `
+        <p>Selon sa conception, l'assurance vie permet de poursuivre des objectifs très
+        différents. À chaque besoin correspond un instrument :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Prestation recherchée</th><th>Instrument</th></tr>
+          <tr><td>Prestation en espèces versée au <b>bénéficiaire en cas de décès</b> de l'assuré</td><td><b>Assurances risque décès</b></td></tr>
+          <tr><td>Prestation en espèces en cas d'<b>incapacité de gain</b> de l'assuré</td><td><b>Assurances pour incapacité de gain</b></td></tr>
+          <tr><td><b>Constitution d'un capital</b> pendant la durée de l'assurance</td><td><b>Assurances de capitaux</b></td></tr>
+          <tr><td><b>Revenu de substitution</b> en cas de perte de gain</td><td><b>Assurances rentes de vieillesse</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>La grille de conseil en quatre lignes</h4>
+          <p>Ce tableau est l'outil de vente le plus direct de toute la leçon : on part
+          <b>du besoin du client</b>, pas du produit. « De quoi avez-vous besoin —
+          protéger vos proches, protéger votre revenu, constituer un capital, ou remplacer
+          un revenu ? » Chacune des quatre réponses désigne un produit et un seul.</p>
+          <p>Et rappelez-vous le quatrième usage, hors prévoyance : l'assurance vie sert
+          aussi d'<b>instrument de crédit</b> — nantie en garantie d'un prêt ou d'une
+          hypothèque.</p>
+        </div>`
+    }
+  ]);
 })();
