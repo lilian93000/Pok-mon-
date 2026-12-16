@@ -450,9 +450,86 @@
         <div class="keybox"><h4>Exemple</h4>
           <p><b>M. Vuillaume</b> est homme au foyer : il s'occupe du ménage et des enfants.
           Sa femme est cheffe de service dans une fiduciaire. En tant que salariée, ses
-          cotisations AVS sont déduites directement de son salaire — et comme elles
-          dépassent largement 1 082 fr. par an, M. Vuillaume est libéré de l'obligation de
-          cotiser.</p>
+          cotisations AVS sont déduites directement de son salaire.</p>
+          <p>Mme Vuillaume gagne <b>76 000 fr. par an</b> (salaire AVS). Avec son employeur,
+          elle verse annuellement <b>8 056 fr.</b> de cotisations AVS/AI/APG — soit
+          exactement 76 000 × 10,6 %. Sa contribution dépassant largement le double de la
+          cotisation minimale des personnes non actives, <b>son mari ne devra rien
+          payer</b>.</p>
+        </div>`
+    },
+    {
+      h: "Récapitulation — personnes assurées et cotisations",
+      html: `
+        <p><b>Personnes assurées à l'AVS</b></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Régime obligatoire</th>
+            <td>
+              <ul>
+                <li>Personnes non actives domiciliées en Suisse</li>
+                <li>Personnes actives habitant et travaillant en Suisse</li>
+                <li>Frontaliers travaillant en Suisse mais domiciliés à l'étranger</li>
+                <li>Citoyens suisses travaillant à l'étranger au service de la Confédération, de certaines organisations internationales et des œuvres d'entraide reconnues par la Confédération</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Ne sont pas assurés</th>
+            <td>
+              <ul>
+                <li>Les diplomates étrangers en Suisse</li>
+                <li>Les fonctionnaires étrangers d'organisations internationales basées en Suisse</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Maintien de l'affiliation à l'AVS / assurance facultative</th>
+            <td>Dans certains cas, les ressortissants suisses séjournant à l'étranger peuvent rester affiliés à l'AVS ou s'assurer facultativement.</td>
+          </tr>
+        </table></div>
+
+        <p><b>Personnes soumises à cotisation</b></p>
+        <ul>
+          <li>Les cotisations des <b>salariés</b> sont payées pour <b>moitié par
+          l'employeur et moitié par l'employé</b>.</li>
+          <li>Les <b>indépendants</b> et les <b>personnes sans activité lucrative</b>
+          paient les cotisations <b>de leur propre poche</b>.</li>
+        </ul>
+
+        <p><b>Âge de référence</b> — à partir de 2025, l'âge de référence des femmes passe
+        de 64 à 65 ans par tranches successives de <b>3 mois</b>. L'augmentation concerne
+        pour la première fois les femmes nées en <b>1961</b> (âge de référence : 64 ans
+        + 3 mois). À partir de <b>2028</b>, l'âge de référence est le même pour les femmes
+        et pour les hommes : <b>65 ans</b>.</p>
+
+        <p><b>Montant des cotisations</b> — les cotisations AVS/AI/APG sont perçues
+        <b>en bloc</b>.</p>
+        <ul>
+          <li><b>Salariés</b> : le <b>salaire brut</b> mentionné sur la fiche de salaire est
+          déterminant. L'employeur déduit les cotisations des travailleurs à chaque
+          paiement de salaire et les <b>reverse ensuite avec sa propre part</b> à la caisse
+          de compensation compétente.</li>
+          <li><b>Indépendants</b> : c'est le <b>revenu net AVS</b> qui fait foi. Les
+          cotisations sont versées directement à la caisse de compensation AVS
+          compétente.</li>
+          <li><b>Personnes non actives</b> : le calcul s'effectue sur la base d'une
+          <b>fortune fictive</b> ; le taux correspondant est fourni par le <b>tableau
+          synoptique des taux de cotisations de l'OFAS</b>. L'époux ou l'épouse sans
+          activité lucrative est <b>libéré(e)</b> de l'obligation de cotiser si son conjoint
+          s'acquitte déjà du <b>double de la cotisation minimale</b> AVS des personnes non
+          actives.</li>
+        </ul>
+        <p>Les barèmes officiels sont publiés sur <b>www.avs-ai.ch</b>.</p>
+
+        <div class="keybox"><h4>Une nuance à connaître : cotiser après l'âge de référence</h4>
+          <p>Le tableau principal précise que l'obligation ne subsiste que pour qui
+          poursuit une activité lucrative, <b>à l'exclusion des montants-limites non soumis
+          à l'AVS</b> (la franchise des rentiers). La récapitulation ajoute l'autre face de
+          la règle : ces cotisations versées après l'âge de référence peuvent servir à
+          <b>combler des années de cotisation manquantes</b>. Les deux formulations ne se
+          contredisent pas — l'une porte sur ce qui est exonéré, l'autre sur ce que la
+          cotisation rapporte.</p>
         </div>`
     }
   ]);
