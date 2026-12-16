@@ -1339,6 +1339,480 @@
         <b>40 % de la rente AI</b>, droit à la rente AI pour les assurés de <b>plus de
         18 ans</b>, et rattrapage des cotisations dues sur une période maximale de
         <b>5 ans</b>.</p>`
+    },
+    /* ----- Leçon « Financement de l'AVS et de l'AI » ----- */
+    {
+      h: "Le financement par répartition",
+      html: `
+        <p>L'AVS et l'AI sont financées par le <b>système de la répartition</b> : les
+        cotisants d'aujourd'hui financent les rentes de vieillesse, de survivants et
+        d'invalidité de ceux qui les reçoivent. Rien n'est capitalisé pour soi-même — c'est
+        l'opposé exact du 2<sup>e</sup> pilier.</p>
+        <p>Trois sources alimentent le système :</p>
+        <ul>
+          <li>les <b>assurés</b> versent des cotisations ;</li>
+          <li>leurs <b>employeurs</b> aussi ;</li>
+          <li>les <b>pouvoirs publics</b> versent des contributions.</li>
+        </ul>
+        <p>Au niveau fédéral, ces contributions proviennent des recettes de l'imposition
+        sur le <b>tabac</b>, sur les <b>eaux distillées</b>, sur les <b>maisons de jeux</b>,
+        et de <b>1,6 % de la TVA</b>. La Confédération verse à l'AVS/AI une <b>part</b> des
+        recettes de la TVA, mais la <b>totalité</b> de celles qui proviennent du tabac, des
+        eaux distillées et des maisons de jeux.</p>
+        <div class="keybox"><h4>Les fonds de compensation</h4>
+          <p>L'AVS et l'AI gèrent des fonds de compensation <b>distincts</b>, administrés
+          conjointement par <b>compenswiss</b>. Ils servent à compenser les <b>fluctuations
+          des recettes à court terme</b> — pas à financer le système.</p>
+          <ul>
+            <li>Le fonds de l'<b>AVS</b> ne doit pas être inférieur au niveau d'<b>une
+            dépense annuelle</b> ;</li>
+            <li>les fonds de l'<b>AI</b> et de la <b>LAPG</b> ne doivent pas être inférieurs
+            à <b>50 % d'une dépense annuelle</b>.</li>
+          </ul>
+        </div>`
+    },
+    {
+      h: "Les problèmes de financement de l'AVS et de l'AI",
+      html: `
+        <p><b>L'AVS est solide à court terme.</b> Selon les experts, ses recettes annuelles
+        suffiront à payer les rentes jusqu'en <b>2030</b> — et la réforme AVS 21 n'a pas
+        déplacé cet horizon. L'avenir est moins rose à long terme : l'allongement de
+        l'espérance de vie et la baisse des naissances creusent un déséquilibre toujours
+        plus marquant. Il n'y aura plus assez de cotisants pour financer les prestations des
+        ayants droit.</p>
+        <p>Les propositions avancées ont toutes leurs perdants :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Proposition</th><th>Ce qu'elle signifie</th></tr>
+          <tr><td>Augmenter la contribution de l'État</td><td>Plus d'impôts</td></tr>
+          <tr><td>Augmenter les cotisations</td><td>Réduction du revenu et charges accrues pour les employeurs</td></tr>
+          <tr><td>Diminuer les rentes</td><td>Économie sur le dos des personnes âgées</td></tr>
+          <tr><td>Augmenter l'âge de la retraite</td><td>Réduction de la durée du versement des rentes</td></tr>
+          <tr><td>Les riches renoncent à l'AVS</td><td>Rupture avec le principe d'universalité</td></tr>
+          <tr><td>Ouvrir les frontières aux travailleurs étrangers</td><td>Étendre le noyau d'actifs supportant les rentes</td></tr>
+        </table></div>
+        <p>Ce qui est encore plus problématique que de choisir, c'est d'évaluer les
+        <b>effets secondaires</b> de chaque solution sur le bien-être de la population et
+        sur le développement économique de la Suisse. On comprend pourquoi les différents
+        groupes d'intéressés ont tant de peine à trouver un compromis.</p>
+        <div class="keybox"><h4>La phrase à retenir</h4>
+          <p>« À long terme, il n'existe en fait que <b>trois options</b> pour résoudre le
+          problème : <b>travailler plus longtemps, cotiser davantage, ou réduire les
+          rentes</b>. » Toutes les propositions ci-dessus se ramènent à l'une des trois.
+          Aussi impopulaires qu'elles soient, la politique ne pourra pas éviter de les
+          affronter.</p>
+        </div>
+        <p><b>L'AI, elle, est déjà dans les chiffres rouges.</b> Depuis <b>2017</b>, le
+        nombre de nouvelles rentes est en hausse ; relativement stable mais à un niveau
+        élevé de 2020 à 2022, il a de nouveau augmenté significativement <b>depuis
+        2023</b>. L'AI est déficitaire depuis plusieurs années et doit <b>puiser dans son
+        fonds de compensation</b> pour continuer à fournir ses prestations. La Confédération
+        table en outre sur des <b>taux de sortie plus faibles que prévu</b>.</p>
+        <p>Les hausses viennent notamment des rentes de personnes travaillant <b>à temps
+        partiel</b> et de personnes souffrant d'une <b>addiction</b> ou d'une <b>maladie
+        psychique</b>, en particulier chez les jeunes. Les causes sont complexes et âprement
+        discutées : une partie de la classe politique y voit des abus et parle de
+        « pseudo-invalides », d'autres incriminent un climat de travail délétère qui rend
+        les gens malades, d'autres encore accusent les entreprises de se débarrasser de
+        leurs travailleurs en les mettant à l'invalidité.</p>
+        <p>Conséquence : l'AI ne pourrait pas se désendetter à moyen terme par ses propres
+        moyens. Ses <b>dettes envers l'AVS s'élèvent à environ dix milliards de
+        francs</b>.</p>`
+    },
+    {
+      h: "Les prestations complémentaires (PC)",
+      html: `
+        <p>Les rentes AVS et AI suffisent à peine aux besoins vitaux. Dans le système des
+        trois piliers, la plupart des bénéficiaires perçoivent certes d'autres prestations
+        du 2<sup>e</sup> ou du 3<sup>e</sup> pilier — et pourtant le revenu de nombreux
+        citoyens ne suffit pas à couvrir leur <b>base d'existence</b>. Pour ces personnes
+        dans la précarité, l'État a prévu les <b>prestations complémentaires</b>, cette
+        manne supplémentaire qui leur permet de couvrir leurs besoins vitaux.</p>
+        <p><b>Ayants droit.</b> Seules les personnes <b>vivant en Suisse</b>. Un <b>délai de
+        carence</b> — un séjour minimal en Suisse — est appliqué aux ressortissants
+        étrangers. Il faut en principe être <b>bénéficiaire d'une rente AVS</b> (vieillesse,
+        veuve, veuf, orphelin) <b>ou d'une rente AI</b>.</p>
+        <div class="keybox"><h4>Les PC ne s'obtiennent pas automatiquement</h4>
+          <p>Une <b>demande écrite</b> doit être déposée auprès de l'office compétent, qui
+          tient à la disposition du requérant les <b>formulaires officiels</b>. Même logique
+          que pour la rente de vieillesse : l'administration ne verse rien d'elle-même.</p>
+        </div>
+        <p><b>Deux sortes de prestations</b> — et elles ne se demandent pas de la même
+        façon :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Prestations périodiques</th><th>Indemnités pour frais</th></tr>
+          <tr><td><b>Objet</b></td><td>Combler l'<b>écart entre le revenu trop faible et les dépenses</b> de l'assuré</td><td>Payer des <b>dépenses découlant d'une maladie ou d'une invalidité</b> — le dentiste, par exemple</td></tr>
+          <tr><td><b>Calcul</b></td><td>Calculées pour une <b>année</b>, servies <b>mensuellement</b></td><td>Au cas par cas</td></tr>
+          <tr><td><b>Demande</b></td><td>Une seule</td><td><b>Une demande séparée pour chaque dépense</b></td></tr>
+        </table></div>
+        <p>N'y ont droit que les personnes <b>dans le besoin</b>. La loi fixe les
+        <b>dépenses maximales autorisées</b> et les autorités compétentes en tiennent compte
+        dans l'établissement du <b>budget</b> de l'ayant droit. Lorsque les ressources de
+        l'assuré, ajoutées à sa fortune personnelle, ne suffisent plus à couvrir ses
+        dépenses d'entretien, les PC <b>comblent la différence</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Dépenses reconnues d'une personne</th><th>Revenus déterminants d'une personne</th></tr>
+          <tr>
+            <td><ul><li>Besoins vitaux</li><li>Logement</li><li>Assurance-maladie</li><li>(éventuellement d'autres dépenses)</li></ul></td>
+            <td><ul><li>Rentes</li><li>Fortune</li><li>etc.</li></ul></td>
+          </tr>
+          <tr><th colspan="2">L'écart entre les deux colonnes = les prestations complémentaires</th></tr>
+        </table></div>
+        <div class="keybox"><h4>Le piège du financement</h4>
+          <p>Les PC <b>ne sont pas financées par les cotisations des assurés</b> mais
+          uniquement par les <b>pouvoirs publics</b> : Confédération, cantons et, au besoin,
+          communes. C'est ce qui les distingue radicalement de l'AVS et de l'AI, alors
+          qu'elles appartiennent au même premier pilier.</p>
+        </div>`
+    }
+  ]);
+
+  /* ═══════════════════════════════════════════════════════════
+     c3 — Autres assurances sociales : l'assurance chômage
+     ═══════════════════════════════════════════════════════════ */
+  put('c3', [
+    {
+      h: "L'assurance chômage : qui est assuré",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Assurés</th><th>Pas assurés</th></tr>
+          <tr>
+            <td>Les <b>travailleurs dépendants</b> (salariés) :
+              <ul>
+                <li>domiciliés en Suisse ;</li>
+                <li>dès la <b>fin de l'école obligatoire</b> jusqu'au <b>premier versement
+                de la rente AVS anticipée</b> ou, au plus tard, jusqu'à l'<b>âge ordinaire
+                de la retraite</b>.</li>
+              </ul>
+            </td>
+            <td>
+              <ul>
+                <li>Les <b>indépendants</b> et les entreprises</li>
+                <li>Les personnes <b>sans activité lucrative</b></li>
+              </ul>
+              <p><b>On ne peut pas s'assurer facultativement à l'assurance chômage !</b></p>
+            </td>
+          </tr>
+        </table></div>
+        <p>C'est une différence majeure avec la LAA, où l'indépendant peut adhérer à titre
+        facultatif. Ici, pas d'issue : qui travaille à son compte n'a <b>aucune</b>
+        couverture chômage, ni obligatoire ni volontaire. C'est l'une des grandes lacunes
+        de l'indépendant, avec l'absence de 2<sup>e</sup> pilier obligatoire.</p>`
+    },
+    {
+      h: "Cotisations de l'assurance chômage",
+      html: `
+        <p>Travailleurs et employeurs sont soumis à l'obligation de cotiser, chacun pour
+        <b>la moitié</b>. Mais <b>l'employeur est le seul débiteur envers l'assurance</b> :
+        c'est lui qui prélève les cotisations sur le salaire de ses employés et les
+        transmet, avec sa propre part, à la <b>caisse de compensation AVS</b> compétente —
+        les caisses AVS étant responsables de l'encaissement des cotisations AVS/AI/APG.</p>
+        <p>Les cotisations sont prélevées en pourcentage du <b>salaire assuré</b>. Point
+        clé : le <b>gain maximal assuré est le même que celui de l'assurance-accidents
+        obligatoire (LAA)</b>. Les parties du salaire qui le dépassent ne sont pas soumises
+        à cotisations.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Année 2024 <i>(chiffres imprimés dans le support)</i></th><th></th></tr>
+          <tr><td>Salaire annuel maximal assuré — égal à celui de l'assurance-accidents</td><td><b>148 200 fr.</b></td></tr>
+          <tr><td>Gain maximal assuré par mois</td><td><b>12 350 fr.</b></td></tr>
+          <tr><td>Taux de cotisation</td><td><b>2,2 %</b> — 1,1 % travailleur, 1,1 % employeur</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Attention : cette leçon est restée en 2024</h4>
+          <p>Contrairement aux pages sur l'AVS, qui portent les montants 2027, celle-ci
+          affiche encore l'année <b>2024</b>. Ce qui est structurel et sûr : le plafond de
+          l'AC <b>suit</b> celui de la LAA, et le montant mensuel est le douzième de
+          l'annuel (148 200 ÷ 12 = 12 350). Le taux de <b>2,2 %</b> partagé par moitié est
+          stable. En revanche, <b>vérifiez le plafond LAA de l'année de votre examen</b>
+          avant de citer un chiffre en francs.</p>
+        </div>
+        <p>Le Conseil fédéral peut soumettre à cotisations la <b>partie excédentaire</b> du
+        salaire — celle qui dépasse le salaire maximal assuré — <b>en temps de crise</b>,
+        pour aider les caisses à faire face aux pics de chômage.</p>
+        <p><b>Début et fin de l'obligation de cotiser :</b></p>
+        <ul>
+          <li>elle <b>prend naissance</b> avec le début de l'activité lucrative, mais au
+          plus tôt le 1<sup>er</sup> janvier de l'année qui suit le <b>17<sup>e</sup>
+          anniversaire</b> — exactement comme pour l'AVS ;</li>
+          <li>elle <b>prend fin</b> à la cessation des rapports de travail, au premier
+          versement de la rente AVS anticipée, ou au plus tard à l'âge ordinaire de la
+          retraite. Qui continue à travailler au-delà n'a <b>plus droit aux prestations</b>
+          de l'assurance chômage, et se trouve de ce fait <b>libéré de l'obligation de
+          cotiser</b>.</li>
+        </ul>`
+    },
+    {
+      h: "Protection d'assurance et les cinq prestations",
+      html: `
+        <p>L'assurance chômage garantit deux choses :</p>
+        <ul>
+          <li>un <b>revenu de substitution temporaire</b> aux travailleurs qui ne touchent
+          plus de salaire, ou qu'une partie seulement, en raison d'une perte d'emploi, de
+          l'insolvabilité de leur employeur, d'une réduction de leur horaire de travail ou
+          d'une interruption causée par les intempéries ;</li>
+          <li>la possibilité de recourir à des <b>mesures relatives au marché du travail</b>
+          pour faciliter le retour à l'emploi.</li>
+        </ul>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Situation</th><th>Prestation</th></tr>
+          <tr><td rowspan="2"><b>Chômage</b></td><td>Indemnités de chômage</td></tr>
+          <tr><td>Mesures relatives au marché du travail</td></tr>
+          <tr><td><b>Insolvabilité de l'employeur</b></td><td>Indemnité d'insolvabilité</td></tr>
+          <tr><td><b>Réduction de l'horaire de travail</b></td><td>Indemnité en cas de réduction de l'horaire de travail</td></tr>
+          <tr><td><b>Interruption forcée due aux intempéries</b><br><i>dans certaines branches économiques seulement</i></td><td>Indemnité en cas d'intempéries</td></tr>
+        </table></div>
+        <p>Quatre situations, <b>cinq prestations</b> : c'est le chômage proprement dit qui
+        en compte deux.</p>`
+    },
+    {
+      h: "Les sept conditions du droit aux indemnités de chômage",
+      html: `
+        <p>Les indemnités journalières ne sont <b>pas automatiquement allouées</b> aux
+        travailleurs qui s'inscrivent au chômage. Les autorités compétentes vérifient sept
+        conditions.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>1. Chômage total ou partiel</th><td>Être inscrit à l'<b>office régional de placement</b> en qualité de demandeur d'emploi, et en outre : être à la recherche d'un emploi <b>à la suite d'un licenciement</b>, <u>ou</u> à la recherche d'un emploi à temps complet ou partiel pour <b>combler le vide laissé par une réduction de l'horaire</b>, <u>ou</u> avoir <b>vainement essayé de renouer</b> avec la vie professionnelle.</td></tr>
+          <tr><th>2. Perte de l'emploi</th><td>Une perte de travail d'<b>au moins 2 jours</b>, avec répercussion sur le salaire.</td></tr>
+          <tr><th>3. Domicile en Suisse</th><td>Seules les personnes <b>domiciliées en Suisse</b> ont droit aux indemnités.</td></tr>
+          <tr><th>4. Âge</th><td>Le droit naît à la <b>fin de la scolarité obligatoire</b> et dure jusqu'à ce que l'assuré touche une rente AVS anticipée, au plus tard jusqu'à l'<b>âge ordinaire de la retraite</b>.</td></tr>
+          <tr><th>5. Période de cotisations</th><td><b>Principe :</b> pendant les <b>deux ans</b> précédant le début du chômage, le travailleur doit avoir payé des cotisations pendant <b>douze mois au moins</b>.</td></tr>
+          <tr><th>6. Être apte au placement</th><td>Être prêt à accepter n'importe quel emploi <b>jugé convenable</b> pour lui. Être apte au placement, c'est non seulement <b>pouvoir</b> mais aussi <b>vouloir</b> travailler.</td></tr>
+          <tr><th>7. Collaborer avec l'ORP</th><td>Coopérer avec les conseillers de l'ORP, qui peuvent obliger l'assuré à participer à des séances d'information et à suivre des cours — reconversion, formation continue.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Le cas des frontaliers</h4>
+          <p>Les frontaliers — qui travaillent en Suisse mais sont domiciliés à l'étranger —
+          <b>doivent cotiser</b> à l'assurance chômage en Suisse, mais <b>les prestations
+          leur sont versées par leur pays de domicile</b>. Ils cotisent ici et touchent
+          ailleurs.</p>
+        </div>`
+    },
+    {
+      h: "Les deux exceptions à la période de cotisation",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Prolongation du délai-cadre</th><th>Suspension de la période de cotisation</th></tr>
+          <tr>
+            <td>12 mois de cotisations dans les <b>quatre années</b> précédant le chômage —
+            au lieu de deux — pour les personnes qui ont des <b>enfants à charge de moins de
+            10 ans</b>.</td>
+            <td>Pas d'emploi pendant les douze derniers mois pour cause de :
+              <ul>
+                <li><b>formation</b> — à condition que l'assuré ait vécu en Suisse pendant
+                au moins <b>10 ans</b> ;</li>
+                <li><b>maladie, accident ou maternité</b> — toujours pour autant que
+                l'assuré ait vécu en Suisse pendant cette période ;</li>
+                <li><b>séjour dans un établissement</b> : prison, maison d'éducation, etc.</li>
+              </ul>
+              <p>Également : la reprise d'un emploi après une période sans activité
+              lucrative en raison d'un <b>changement de situation</b>, notamment un
+              <b>divorce ou une séparation</b>, ou la <b>perte de salaire du conjoint</b>
+              (invalidité, chômage, faillite).</p>
+            </td>
+          </tr>
+        </table></div>`
+    },
+    {
+      h: "Aptitude au placement et suspension du droit",
+      html: `
+        <p>Sont <b>inaptes au placement</b> les malades et les accidentés qui ne peuvent pas
+        travailler, ainsi que les personnes occupées à plein temps par leur formation.</p>
+        <p>Sont considérées comme <b>réfractaires au travail</b>, et par conséquent inaptes
+        au placement, les personnes qui refusent de participer activement à la recherche
+        d'un emploi, ou qui refusent d'accepter un emploi jugé convenable pour elles parce
+        qu'il ne correspond pas à leur profession et / ou parce qu'il est moins bien
+        rémunéré.</p>
+        <p>Le demandeur d'emploi doit se mettre <b>immédiatement et activement</b> à la
+        recherche d'un travail convenable <b>dès qu'il sait qu'il va être mis au
+        chômage</b> — et non le jour de son inscription. Il doit fournir aux conseillers en
+        placement de l'ORP les <b>preuves</b> de ses recherches.</p>
+        <div class="keybox"><h4>La suspension du droit (jours bloqués)</h4>
+          <p>C'est une <b>peine</b>. Il appartient aux <b>autorités de l'office du
+          travail</b> de la prononcer et d'en fixer la durée. L'assuré ne reçoit rien
+          pendant un certain nombre de jours.</p>
+          <p>Elle est prise à l'encontre des assurés qui : ne recherchent pas assez
+          activement un nouvel emploi ; violent le <b>devoir de renseigner</b> (informations
+          incomplètes ou erronées aux autorités) ; refusent un emploi jugé convenable ; sont
+          au chômage <b>par leur propre faute</b> (résiliation sans motifs valables,
+          licenciement pour faute) ; ne se conforment pas aux directives de l'ORP, par
+          exemple en refusant de participer à un programme de formation.</p>
+          <p>Durée : de <b>1 à 60 jours</b> selon le degré de la faute. En cas de
+          <b>récidive</b>, les autorités peuvent même <b>priver définitivement</b> l'assuré
+          de son droit aux prestations.</p>
+        </div>`
+    },
+    {
+      h: "Début, durée et fin des indemnités journalières",
+      html: `
+        <p>Les prestations sont allouées sous forme d'indemnités journalières. L'assurance
+        en alloue <b>5 par semaine</b> — c'est la clé de tous les calculs de durée.</p>
+        <p><b>Début :</b> dès que l'assuré s'est inscrit à l'Office du travail <b>et après
+        la fin du délai d'attente</b>. Les indemnités ne sont pas versées immédiatement.</p>
+        <ul>
+          <li><b>Délai d'attente général : 5 jours.</b> Quelques groupes d'assurés en sont
+          exceptés, pour éviter des cas sociaux extrêmes.</li>
+          <li><b>Délai d'attente particulier</b>, supplémentaire, pour les assurés
+          <b>libérés de l'obligation de cotiser</b> : <b>5, 10 ou 15 jours</b> en général
+          pour les personnes sans obligations alimentaires, et <b>120 jours</b> de plus pour
+          les personnes en formation scolaire, en perfectionnement professionnel, ou
+          libérées de cotisations pour cause de maladie, accident, maternité ou
+          hospitalisation.</li>
+          <li>Le délai d'attente <b>ne s'applique pas</b> aux personnes dont le gain assuré
+          est peu élevé.</li>
+        </ul>
+        <p><b>Durée :</b> les indemnités sont limitées à un nombre maximal de jours.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Situation</th><th>Indemnités journalières</th></tr>
+          <tr><td>Jusqu'à 55 ans, période de cotisation de <b>12 mois</b> dans le délai-cadre</td><td><b>260</b></td></tr>
+          <tr><td>Jusqu'à 55 ans, période de cotisation de <b>18 mois</b></td><td><b>400</b></td></tr>
+          <tr><td><b>Dès 55 ans</b>, période de cotisation de <b>24 mois</b></td><td><b>520</b><br><i>+ 120 pour les personnes qui sont à 4 ans de l'âge donnant droit à la rente AVS</i></td></tr>
+          <tr><td>Bénéficiaires d'une <b>rente AI</b> (degré d'invalidité d'au moins 40 %), période de cotisation de 24 mois</td><td><b>520</b></td></tr>
+          <tr><td>Personnes <b>libérées</b> des conditions relatives à la période de cotisation</td><td><b>90</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>D'où viennent 260 et 520</h4>
+          <p>5 indemnités par semaine × 52 semaines = <b>260 par an</b>, donc <b>520 en deux
+          ans</b>. Les indemnités doivent être touchées en l'espace de <b>deux ans</b> — le
+          délai-cadre pour le versement — parfois prolongé, par exemple juste avant la
+          retraite. Un chômeur de moins de 55 ans n'a donc droit qu'à <b>un an</b>
+          d'indemnités en pratique. La menace d'un chômage de longue durée motive à prendre
+          des emplois temporaires pour ne pas être en fin de droit avant l'expiration du
+          délai-cadre de 2 ans.</p>
+        </div>
+        <p><b>Fin :</b> les indemnités cessent d'être versées lorsque l'assuré <b>accepte un
+        travail jugé convenable</b> ; lorsqu'il est <b>en fin de droit</b>, c'est-à-dire
+        qu'il a reçu le nombre d'indemnités auquel il avait droit ; à l'<b>expiration du
+        délai-cadre</b> ; à l'âge de la retraite ou au premier versement de la rente AVS
+        anticipée ; à la <b>perte de l'aptitude au placement</b> (maladie, accident)
+        pendant <b>plus de 30 jours</b> ; au <b>décès</b> de l'assuré.</p>`
+    },
+    {
+      h: "Le montant des indemnités journalières",
+      html: `
+        <p><b>La base.</b> Les indemnités se calculent sur le salaire des <b>six ou douze
+        derniers mois</b> précédant le début du délai-cadre prévu pour le versement de la
+        prestation. Le 13<sup>e</sup> mois et les autres versements en espèces convenus sont
+        calculés <b>au pro rata et ajoutés</b>. Tout ce qui dépasse le gain maximal assuré
+        n'est pas pris en considération.</p>
+        <p><b>Le gain journalier</b> s'obtient en divisant le salaire mensuel par le nombre
+        de jours ouvrables que compte le mois — <b>21,7 en moyenne</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Situation de l'assuré</th><th>Taux</th></tr>
+          <tr><td>Il <b>n'a pas</b> d'obligation d'entretien envers ses propres enfants</td><td><b>70 %</b> du gain journalier</td></tr>
+          <tr><td>Il <b>a</b> des enfants à charge</td><td><b>80 %</b> du gain journalier</td></tr>
+        </table></div>
+        <p>Le montant ainsi obtenu est l'<b>indemnité de chômage brute</b>. Pour obtenir le
+        montant net :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><td>Indemnité de chômage <b>brute</b></td><td></td></tr>
+          <tr><td><b>+</b> allocations familiales</td><td><i>pour les enfants, et éventuellement les suppléments pour formation</i></td></tr>
+          <tr><td><b>−</b> cotisations AVS/AI/APG</td><td><i>part du travailleur</i></td></tr>
+          <tr><td><b>−</b> ½ de la prime AA</td><td><i>pour les accidents non professionnels</i></td></tr>
+          <tr><td><b>−</b> cotisations PP</td><td><i>pour les risques invalidité et décès, <b>sauf vieillesse</b></i></td></tr>
+          <tr><th>= Indemnité journalière <b>nette</b></th><td></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Deux détails qui font des questions</h4>
+          <ul>
+            <li>Les allocations familiales <b>s'ajoutent</b>, elles ne se déduisent pas :
+            c'est la seule ligne positive du calcul.</li>
+            <li>Le chômeur continue de cotiser à la prévoyance professionnelle pour les
+            <b>risques décès et invalidité uniquement</b> — <b>pas pour la vieillesse</b>.
+            Sa constitution de capital de retraite s'arrête donc pendant son chômage, alors
+            que sa protection contre les risques, elle, se poursuit.</li>
+          </ul>
+        </div>
+        <p>Les personnes libérées des conditions relatives à la période de cotisation n'ont
+        pas de dernier salaire mensuel : le Conseil fédéral a prévu pour elles un <b>taux
+        forfaitaire</b>.</p>`
+    },
+    {
+      h: "Les mesures relatives au marché du travail et la LPtra",
+      html: `
+        <p>Les indemnités de chômage ne sont qu'une <b>aide temporaire</b> pendant que
+        l'assuré cherche un emploi — ce qui est loin d'être facile, surtout pour les peu
+        qualifiés. Pour améliorer leurs aptitudes et augmenter leurs chances sur le marché
+        du travail, l'assurance chômage met des <b>conseillers</b> à leur disposition et
+        <b>finance des cours</b> de reconversion, de perfectionnement ou de retour à la
+        profession.</p>
+        <p>Les <b>conditions à remplir sont les mêmes</b> que pour les indemnités de
+        chômage : l'assuré doit satisfaire aux exigences de la période de cotisation ou en
+        être libéré. Les <b>offices régionaux de placement (ORP)</b> sont compétents en la
+        matière. Ils peuvent même <b>obliger</b> un demandeur d'emploi à participer à des
+        mesures destinées à améliorer son aptitude au placement — suivre des cours
+        d'informatique, par exemple. Les désirs de formation individuels sont également
+        pris en considération.</p>
+        <p>Au-delà des cours, l'assurance chômage paie, pendant un certain temps :</p>
+        <ul>
+          <li>le coût des <b>déplacements</b> entre le domicile et le lieu des cours ;</li>
+          <li>les frais de <b>séjours hebdomadaires</b> ;</li>
+          <li>des <b>allocations d'initiation au travail</b>, versées <b>au nouvel
+          employeur</b> ;</li>
+          <li>des <b>mesures d'encouragement</b> pour les personnes qui veulent se mettre à
+          leur compte.</li>
+        </ul>
+        <div class="keybox"><h4>La LPtra</h4>
+          <p>La loi fédérale sur les <b>prestations transitoires pour les chômeurs âgés</b>
+          est en vigueur depuis le <b>1<sup>er</sup> juillet 2021</b>. Les personnes exclues
+          de l'assurance chômage <b>à partir de 60 ans</b> peuvent, si nécessaire, demander
+          des prestations transitoires pour assurer leur existence <b>jusqu'à la
+          retraite</b>. C'est le filet tendu entre la fin de droit et l'AVS, qui évite le
+          passage par l'aide sociale.</p>
+        </div>`
+    },
+    {
+      h: "Insolvabilité, réduction de l'horaire de travail et intempéries",
+      html: `
+        <p><b>Indemnité en cas d'insolvabilité.</b> Une entreprise est insolvable lorsqu'elle
+        ne peut plus faire face à ses engagements ; une des conséquences est le retard dans
+        le paiement des salaires — les travailleurs ne sont pas payés pour le travail qu'ils
+        ont fourni. Ils peuvent faire valoir leur droit à une indemnité pour perte de
+        salaire auprès de la <b>caisse de chômage publique</b> compétente.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Conditions</th><td><b>Faillite ouverte</b> de l'employeur, ou dépôt par le travailleur d'une <b>demande de saisie</b> pour créance de salaire à l'encontre de l'employeur.</td></tr>
+          <tr><th>Montant</th><td>Le paiement des <b>4 derniers mois de salaire</b>, assuré jusqu'à concurrence du <b>montant-limite maximal</b>. La créance du travailleur <b>appartient à la caisse de chômage</b> aussi longtemps qu'elle verse des indemnités ; la caisse peut exiger qu'elle soit <b>distraite de la masse en faillite</b>.</td></tr>
+        </table></div>
+        <p><b>Indemnité en cas de réduction de l'horaire de travail</b> — le chômage
+        partiel.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Conditions</th><td>Réduction temporaire ou interruption complète de l'exploitation d'une entreprise, due à des <b>facteurs économiques défavorables</b> comme un manque de commandes. <b>Il ne s'agit pas d'un droit</b> : l'employeur <b>ne peut pas l'imposer à son personnel sans son assentiment</b>. La mesure vise surtout à éviter les licenciements — les employés travaillent moins, ou arrêtent de travailler pendant un certain temps, et se contentent d'un salaire réduit ; en contrepartie, l'employeur maintient les emplois, licencie moins, ou renonce à fermer l'entreprise.<br>Le chômage partiel peut aussi résulter de <b>mesures prises par les autorités</b> qui empêchent les travailleurs de se rendre à leur travail — une route bloquée à cause du danger d'avalanches — ou de la <b>désaffection des touristes</b> pour une région, en raison d'un manque chronique de neige ou de pluies trop fréquentes.</td></tr>
+          <tr><th>Montant</th><td><b>80 % de la perte de gain</b>, au maximum 80 % du gain maximal assuré par mois. Les <b>cotisations aux assurances sociales continuent d'être prélevées sur le plein salaire</b>.</td></tr>
+          <tr><th>Qui reçoit</th><td>L'employeur est tenu d'<b>aviser la caisse de chômage</b> de la réduction, et c'est <b>lui qui reçoit les indemnités</b> — parce que c'est lui qui doit payer les salaires aux employés : plein salaire pour les heures de travail effectuées, plus l'indemnité de chômage.</td></tr>
+        </table></div>
+        <p><b>Indemnité en cas d'intempéries.</b></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Conditions</th><td>Interruption de travail et perte de commandes causées par de <b>mauvaises conditions météorologiques</b>. Les indemnités sont principalement allouées dans l'<b>industrie du bâtiment, la sylviculture et la pisciculture</b>.</td></tr>
+          <tr><th>Montant</th><td><b>80 % du gain assuré</b>.</td></tr>
+          <tr><th>Qui reçoit</th><td>Elle est versée <b>au travailleur concerné</b>.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Le contraste à retenir</h4>
+          <p>Même taux de <b>80 %</b>, mais <b>destinataire opposé</b> : l'indemnité pour
+          <b>réduction de l'horaire</b> va à l'<b>employeur</b>, celle pour
+          <b>intempéries</b> va au <b>travailleur</b>. Et la cause diffère : économique dans
+          un cas, météorologique dans l'autre.</p>
+        </div>`
+    },
+    {
+      h: "Le financement de l'assurance chômage",
+      html: `
+        <p>L'assurance chômage fonctionne elle aussi selon le <b>système de la
+        répartition</b> : les cotisations des travailleurs et des employeurs versées au
+        cours d'une période doivent couvrir les prestations <b>et les charges
+        administratives</b> de cette même période.</p>
+        <p>Le <b>fonds de compensation AC</b> compense les fluctuations. Particularité : les
+        <b>intérêts de ce fonds</b> — le rendement des capitaux placés — sont également
+        affectés au paiement des dépenses.</p>
+        <p>Lorsque les moyens sont insuffisants pour couvrir les charges, la
+        <b>Confédération et les cantons accordent des prêts</b>. En outre, en périodes
+        difficiles, la Confédération peut <b>augmenter le taux de cotisations</b> des
+        assurés soumis à l'obligation de cotiser, et l'appliquer aussi aux <b>salaires
+        excédentaires</b>.</p>
+        <div class="keybox"><h4>Trois répartitions, trois nuances</h4>
+          <ul>
+            <li><b>AVS / AI</b> : fonds alimenté aussi par des impôts affectés — tabac, eaux
+            distillées, maisons de jeux, 1,6 % de TVA — et géré par compenswiss.</li>
+            <li><b>AC</b> : pas d'impôt affecté, mais des <b>prêts</b> de la Confédération et
+            des cantons, la possibilité de relever le taux, et les intérêts du fonds
+            affectés aux dépenses.</li>
+            <li><b>PC</b> : pas de répartition du tout — entièrement financées par les
+            <b>pouvoirs publics</b>.</li>
+          </ul>
+        </div>`
     }
   ]);
 })();
