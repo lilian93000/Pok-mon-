@@ -2047,4 +2047,633 @@
         </div>`
     }
   ]);
+
+  /* ═══════════════════════════════════════════════════════════
+     c4 — 2e pilier : la prévoyance professionnelle
+     ═══════════════════════════════════════════════════════════ */
+  put('c4', [
+    {
+      h: "Le 2e pilier en bref : obligatoire et surobligatoire",
+      html: `
+        <p>Le deuxième pilier sert à couvrir l'<b>activité professionnelle</b>. Il englobe
+        <b>deux</b> régimes, et pas un seul : la <b>prévoyance professionnelle vieillesse,
+        survivants et invalidité (PP)</b> <u>et</u> l'<b>assurance accidents (AA)</b>.</p>
+        <p>Son but est d'<b>étendre la couverture du premier pilier</b>. Joint à ce dernier,
+        il garantit aux <b>salariés</b> une <b>protection de base</b> conforme aux exigences
+        du droit des assurances sociales. Les deux piliers doivent <b>ensemble</b> permettre
+        aux assurés de <b>maintenir de façon appropriée leur niveau de vie antérieur</b> —
+        c'est l'objectif du couple, pas du 2<sup>e</sup> pilier seul.</p>
+        <div class="keybox"><h4>Obligatoire et surobligatoire</h4>
+          <p>La PP selon la <b>LPP</b> et l'assurance accidents selon la <b>LAA</b> ne
+          prescrivent que des <b>prestations minimales</b>, qui doivent être respectées. On
+          parle dans ce cas d'<b>assurance obligatoire</b> ou de <b>régime
+          obligatoire</b>.</p>
+          <p>Mais <b>rien n'empêche les employeurs d'étendre cette protection au-delà du
+          minimum légal</b>. Cette couverture étendue est le <b>surobligatoire</b>, ou
+          <b>assurance surobligatoire</b> : la partie de la protection qui va au-delà de
+          l'obligatoire.</p>
+        </div>`
+    },
+    {
+      h: "Qui est assuré obligatoirement à la PP",
+      html: `
+        <p><b>Sont soumis au régime obligatoire :</b></p>
+        <ul>
+          <li>les <b>salariés travaillant en Suisse</b> dont le salaire annuel est supérieur
+          au <b>seuil d'entrée</b> (montant limite minimal). Ils sont automatiquement
+          affiliés à partir du <b>1<sup>er</sup> janvier qui suit leur 17<sup>e</sup>
+          anniversaire</b>, jusqu'à l'âge de la retraite ;</li>
+          <li>les <b>demandeurs d'emploi</b> — chômeurs — dès le moment où ils reçoivent des
+          indemnités journalières.</li>
+        </ul>
+        <div class="keybox"><h4>Les trois exceptions à retenir</h4>
+          <p>Ces catégories ne sont <b>pas soumises au régime obligatoire</b>, en raison de
+          leurs rapports de travail particuliers :</p>
+          <ul>
+            <li>les salariés engagés pour une <b>durée limitée de 3 mois au maximum</b> ;</li>
+            <li>les salariés exerçant une <b>activité accessoire</b> et qui sont <b>déjà
+            assurés pour leur activité principale</b> ;</li>
+            <li>les personnes <b>invalides au sens de l'AI dont le degré d'invalidité est
+            d'au moins 70 %</b>.</li>
+          </ul>
+        </div>
+        <p><b>Assurés facultativement.</b> Les <b>travailleurs indépendants</b> ne sont pas
+        obligés de s'assurer, mais ils peuvent le faire en s'affiliant volontairement à une
+        institution de prévoyance — en général à la caisse de leurs employés, ou à celle de
+        leur association professionnelle lorsqu'ils n'ont pas d'employés. Peuvent également
+        s'affilier facultativement les <b>travailleurs exclus du régime obligatoire</b>.</p>`
+    },
+    {
+      h: "Début, fin et maintien temporaire de l'assurance",
+      html: `
+        <p>Les employeurs délèguent l'exécution de la prévoyance professionnelle aux
+        <b>caisses de pension</b> du personnel de leur entreprise. Le travailleur y adhère
+        <b>dès le premier jour de son travail</b> dans l'entreprise, et son affiliation
+        prend fin lorsqu'il la quitte : l'assurance obligatoire <b>commence et s'éteint en
+        même temps que les rapports de travail</b>.</p>
+        <div class="keybox"><h4>Le maintien temporaire de l'assurance</h4>
+          <p>Pour éviter que le travailleur ne soit totalement privé de protection à la
+          cessation des rapports de travail, la loi oblige l'institution de prévoyance à
+          maintenir sa protection contre les <b>risques décès et invalidité</b> pendant
+          encore <b>un mois</b> après la fin de l'engagement. Attention : seulement ces deux
+          risques, et seulement un mois.</p>
+        </div>
+        <ul>
+          <li>Le travailleur est affilié à la prévoyance de son <b>nouvel employeur dès le
+          premier jour de travail</b>.</li>
+          <li>Les travailleurs <b>au chômage</b> sont assurés contre les risques de décès et
+          d'invalidité par l'<b>institution de prévoyance de l'assurance chômage</b>, dès le
+          moment où ils reçoivent leur <b>première indemnité journalière</b>. Cette
+          protection dure jusqu'à ce qu'ils aient retrouvé un emploi ou jusqu'à l'expiration
+          de leur droit aux indemnités.</li>
+        </ul>
+        <div class="keybox"><h4>Deux trajectoires, un seul trou : Caduff et Suter</h4>
+          <p>M. Caduff et Mme Suter sont licenciés de la Banque SA ; leur dernier jour de
+          travail est le <b>30 juin</b>.</p>
+          <ul>
+            <li><b>Mme Suter</b> retrouve un emploi pour le <b>1<sup>er</sup> août</b>. La
+            caisse de la Banque SA la couvre pour tous les risques jusqu'au 30 juin, puis
+            pour le décès et l'invalidité pendant tout le mois de juillet ; le nouvel
+            employeur prend le relais le 1<sup>er</sup> août. <b>Aucune lacune.</b></li>
+            <li><b>M. Caduff</b> n'a rien trouvé. Il prend un mois de vacances, rentre le
+            5 août, s'inscrit au chômage, et doit encore passer le délai d'attente avant de
+            toucher sa première indemnité journalière. <b>Il n'est plus couvert à partir du
+            1<sup>er</sup> août</b>, et cette lacune dure jusqu'à sa première indemnité.
+            <b>S'il devient invalide entre-temps, la PP ne lui versera pas de rente
+            d'invalidité.</b></li>
+          </ul>
+          <p>La leçon de conseil : ce n'est pas l'inscription au chômage qui rétablit la
+          couverture, c'est le <b>premier versement</b>. Tout retard à s'inscrire se paie en
+          jours de trou.</p>
+        </div>`
+    },
+    {
+      h: "L'étendue de la protection : qui est couvert contre quoi",
+      html: `
+        <p>La protection pour la <b>retraite</b> — le risque vieillesse — ne court
+        <b>qu'à partir du 1<sup>er</sup> janvier de l'année qui suit le 24<sup>e</sup>
+        anniversaire</b>. Les travailleurs plus jeunes sont en revanche automatiquement
+        assurés contre les risques de <b>décès et d'invalidité</b>, dès le
+        1<sup>er</sup> janvier qui suit leur 17<sup>e</sup> anniversaire.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Travailleurs</th><th colspan="3">Risques assurés</th></tr>
+          <tr><td>Dès le 1<sup>er</sup> janvier qui suit leur <b>17<sup>e</sup></b> anniversaire</td><td></td><td><b>Décès</b></td><td><b>Invalidité</b></td></tr>
+          <tr><td>Dès le 1<sup>er</sup> janvier qui suit leur <b>24<sup>e</sup></b> anniversaire et jusqu'à la retraite, dans le cadre des rapports de travail</td><td><b>Vieillesse</b></td><td><b>Décès</b></td><td><b>Invalidité</b></td></tr>
+          <tr><td>Bénéficiaires d'<b>indemnités journalières de l'assurance chômage</b></td><td></td><td><b>Décès</b></td><td><b>Invalidité</b></td></tr>
+        </table></div>
+        <p>Pour les chômeurs, les <b>cotisations sont moins élevées</b> — logique, puisque
+        l'épargne vieillesse n'est pas financée.</p>
+        <p><b>Les deux âges à ne pas confondre : 17 pour les risques, 24 pour
+        l'épargne.</b> Entre les deux, le jeune travailleur est protégé mais ne constitue
+        aucun capital.</p>`
+    },
+    {
+      h: "Le salaire coordonné : les quatre montants charnières",
+      html: `
+        <p>Le <b>salaire coordonné</b> est la partie du salaire qui est <b>obligatoirement
+        assurée</b>. Il se calcule sur la base du <b>salaire annuel</b>, autrement dit du
+        <b>salaire brut</b> pour lequel le travailleur paie des cotisations.</p>
+        <p>« Coordonner » veut dire <b>harmoniser</b> — en l'occurrence l'AVS et la PP.
+        L'AVS/AI garantit les besoins vitaux à toute la population ; la PP, jointe au
+        premier pilier, doit permettre de maintenir le niveau de vie antérieur. Si la PP
+        assurait la <b>totalité</b> des salaires, cela équivaudrait à une <b>double
+        assurance</b>. Pour éviter ce cumul, la PP pratique la <b>déduction de
+        coordination</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Par rapport à la rente AVS maximale</th><th>Chiffres 2027</th></tr>
+          <tr><td><b>Salaire maximal LPP</b></td><td><b>3 ×</b> la rente AVS annuelle maximale</td><td><b>92 160 fr.</b></td></tr>
+          <tr><td>Rente AVS annuelle maximale</td><td>—</td><td>30 720 fr.</td></tr>
+          <tr><td><b>Déduction de coordination</b></td><td><b>7/8</b> de la rente AVS annuelle maximale</td><td><b>26 880 fr.</b></td></tr>
+          <tr><td><b>Seuil d'entrée LPP</b></td><td><b>6/8</b> de la rente AVS annuelle maximale</td><td><b>23 040 fr.</b></td></tr>
+          <tr><td>Salaire coordonné minimal</td><td><b>1/8</b> de la rente AVS annuelle maximale</td><td><b>3 840 fr.</b></td></tr>
+        </table></div>
+        <p>Tout découle donc de <b>30 720 fr.</b> — la rente AVS maximale sur 12 mois, et
+        non les 33 280 fr. de la 13<sup>e</sup> rente.</p>
+        <ul>
+          <li>Les salariés dont le revenu annuel est <b>inférieur au seuil d'entrée</b> ne
+          sont <b>pas</b> obligatoirement assurés.</li>
+          <li>Ceux qui ont un revenu <b>supérieur</b> le sont.</li>
+          <li>Les <b>hauts revenus</b> ne sont garantis que jusqu'au <b>salaire maximal
+          LPP</b> ; tout ce qui dépasse est exclu de l'assurance obligatoire.</li>
+        </ul>
+        <div class="keybox"><h4>Deux exemples du support</h4>
+          <ul>
+            <li><b>M. Jean</b>, aide-serveur, gagne 1 000 fr. par mois, soit 12 000 fr. par
+            an. Il <b>n'est pas soumis</b> au régime obligatoire : son salaire est inférieur
+            au seuil d'entrée.</li>
+            <li><b>Mme Santschi</b> gagne 4 600 fr. par mois, soit 55 200 fr. par an. Elle
+            est <b>obligatoirement assurée</b>.</li>
+          </ul>
+        </div>`
+    },
+    {
+      h: "Les trois cas de calcul du salaire coordonné",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Cas</th><th>Situation</th><th>Formule</th></tr>
+          <tr>
+            <td><b>1</b></td>
+            <td>Le salaire est <b>égal ou supérieur au plafond LPP</b></td>
+            <td><b>salaire maximum LPP − déduction de coordination</b><br><i>Le salaire maximum LPP étant le montant le plus élevé pouvant être assuré</i></td>
+          </tr>
+          <tr>
+            <td><b>2</b></td>
+            <td>Le salaire est <b>inférieur au plafond LPP</b> mais supérieur à la rente AVS maximale annuelle</td>
+            <td><b>salaire brut − déduction de coordination</b></td>
+          </tr>
+          <tr>
+            <td><b>3</b></td>
+            <td>Le salaire se situe <b>entre la rente AVS maximale annuelle et le seuil d'entrée LPP</b></td>
+            <td><b>1/8 de la rente AVS annuelle maximale</b><br><i>= le salaire coordonné minimal des bas salaires</i></td>
+          </tr>
+        </table></div>
+        <p>Le troisième cas existe parce que, sans lui, la déduction de coordination
+        avalerait presque tout : la LPP ne voulant pas assurer quelques centaines de francs,
+        elle fixe un <b>plancher</b>.</p>
+        <div class="keybox"><h4>Les trois exemples chiffrés, année 2027</h4>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th>Cas</th><th>Assuré</th><th>Calcul</th><th>Salaire coordonné</th></tr>
+            <tr><td>1</td><td><b>Mme Landry</b>, 98 000 fr. par an</td><td>92 160 − 26 880</td><td><b>65 280 fr.</b></td></tr>
+            <tr><td>2</td><td><b>Mme Réal</b>, 52 000 fr. par an</td><td>52 000 − 26 880</td><td><b>25 120 fr.</b></td></tr>
+            <tr><td>3</td><td><b>M. Gross</b>, 25 000 fr. par an</td><td>1/8 de 30 720</td><td><b>3 840 fr.</b></td></tr>
+          </table></div>
+          <p>Noter le cas 1 : Mme Landry gagne 98 000 fr., mais on part de <b>92 160</b>, pas
+          de 98 000. Les 5 840 fr. du dessus n'existent pas pour la LPP obligatoire.</p>
+        </div>`
+    },
+    {
+      h: "Les cotisations de la PP",
+      html: `
+        <p>Le salaire coordonné sert de base au calcul des cotisations LPP. Les montants
+        sont fixés par les <b>institutions de prévoyance du personnel</b>, et chaque
+        institution doit avoir un <b>règlement</b> qui les mentionne. Deux principes
+        s'imposent :</p>
+        <ul>
+          <li>les institutions fixent des cotisations <b>couvrant les coûts</b> : elles
+          doivent suffire à financer les <b>prestations</b> et les <b>dépenses
+          d'administration</b> ;</li>
+          <li>conformément à la LPP, les <b>employeurs doivent verser une contribution au
+          moins égale à la somme des cotisations de tous les employés</b>. L'employeur paie
+          donc au minimum la moitié de l'ensemble — jamais moins.</li>
+        </ul>
+        <p>L'employeur fournit à l'institution le décompte en pourcentage des cotisations
+        prélevées chaque mois sur le salaire de ses employés, et lui verse la <b>totalité</b>
+        des montants — ceux payés par le travailleur et les siens.</p>
+        <div class="keybox"><h4>L'erreur classique</h4>
+          <p>Le pourcentage fixé par l'assurance obligatoire selon la LPP est prélevé
+          <b>non pas sur le salaire brut mais sur le salaire coordonné</b>. Calculer une
+          cotisation LPP sur le salaire brut est la faute la plus fréquente — et la plus
+          facile à sanctionner dans une question.</p>
+        </div>`
+    },
+    {
+      h: "Bonifications de vieillesse, primes de risque et autres positions",
+      html: `
+        <p>Les cotisations versées par les travailleurs et les employeurs doivent suffire à
+        financer <b>trois choses</b> : les bonifications de vieillesse, les prestations en
+        cas de décès ou d'invalidité, et d'autres positions.</p>
+        <p><b>1. Les bonifications de vieillesse.</b> La prévoyance vieillesse fonctionne
+        comme une <b>assurance d'épargne</b>. Les institutions tiennent un <b>compte de
+        vieillesse</b> — un compte technique — pour chaque travailleur affilié, où elles
+        enregistrent ses bonifications et les <b>intérêts de l'avoir existant</b>. La
+        bonification de vieillesse est la part des cotisations <b>affectée à l'épargne</b>.
+        Elle se calcule en <b>pourcentage du salaire coordonné</b>, et le pourcentage dépend
+        de l'<b>âge de l'assuré</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Âge</th><th>Bonification annuelle (2027)</th></tr>
+          <tr><td>dès <b>25 ans</b></td><td><b>7 %</b></td></tr>
+          <tr><td>dès <b>35 ans</b></td><td><b>10 %</b></td></tr>
+          <tr><td>dès <b>45 ans</b></td><td><b>15 %</b></td></tr>
+          <tr><td>dès <b>55 ans</b> et jusqu'à l'âge de référence</td><td><b>18 %</b></td></tr>
+        </table></div>
+        <p>C'est cette progression qui explique pourquoi un travailleur de plus de 55 ans
+        coûte plus cher à son employeur — et pourquoi la réforme LPP rejetée voulait
+        l'aplatir.</p>
+        <p><b>2. Les primes de risque</b> (décès et invalidité). De même que les assurances
+        vie encaissent des primes, les institutions de prévoyance prélèvent des cotisations
+        pour financer les prestations qu'elles doivent fournir aux survivants et aux
+        invalides. Leur <b>montant dépend de l'âge et du sexe</b> du travailleur assuré.</p>
+        <p><b>3. Les autres positions.</b> Les cotisations financent également la
+        <b>compensation du renchérissement</b>, prescrite par la loi pour les <b>rentes
+        d'invalidité et de survivants</b>, le <b>fonds de garantie</b> au financement duquel
+        les institutions sont tenues de participer, et les <b>frais d'administration</b>.</p>`
+    },
+    {
+      h: "Les prestations de vieillesse de la PP",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Prestations d'invalidité</th><th>Prestations de vieillesse</th><th>Prestations pour survivants</th></tr>
+          <tr>
+            <td>Rente d'invalidité<br>Rente pour enfant</td>
+            <td>Rente de vieillesse<br>Rente pour enfant</td>
+            <td>Rente de viduité (veuves et veufs)<br>Rente d'orphelin</td>
+          </tr>
+        </table></div>
+        <p>Les assurés ont droit aux prestations de vieillesse dès qu'ils atteignent
+        l'<b>âge de référence</b>, le même pour les femmes et les hommes depuis AVS 21 :
+        <b>65 ans révolus</b> pour les hommes ; pour les femmes, passage progressif de 64 à
+        65 ans dès le 1<sup>er</sup> janvier 2025, à partir de la classe d'âge 1961, à
+        raison de trois mois par classe, jusqu'à l'uniformisation <b>à partir de 2028</b>.</p>
+        <div class="keybox"><h4>Anticipation et ajournement : le règlement commande</h4>
+          <p>Contrairement à l'AVS, où la flexibilisation est un droit légal, les caisses de
+          pension <b>peuvent</b> prévoir des dispositions réglementaires autorisant
+          l'anticipation ou l'ajournement. <b>L'assuré ne peut en profiter que si cette
+          possibilité figure dans le règlement de sa caisse.</b> Comme dans l'AVS, les
+          versements anticipés entraînent une réduction et le différé une augmentation, et
+          l'étendue de l'une comme de l'autre <b>ressort du règlement</b>, non de la loi.</p>
+        </div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Rente ou capital</th><td>La prestation de vieillesse est <b>en principe viagère</b> : presque tous les ayants droit bénéficient d'une rente leur vie durant. L'assuré a cependant le droit de retirer <b>au moins un quart</b> de son avoir de vieillesse sous forme de <b>capital</b> ; le reste lui est versé sous forme de rentes <b>réduites en proportion</b>.</td></tr>
+          <tr><th>Rente pour enfant</th><td>Les bénéficiaires d'une rente de vieillesse ayant des enfants à charge ont droit à une rente pour <b>chaque enfant</b>, s'élevant à <b>20 % de leur rente de vieillesse</b>. Acquise dans tous les cas jusqu'au <b>18<sup>e</sup> anniversaire</b>, prorogée jusqu'à la fin des études si l'enfant est encore en formation, mais <b>au maximum jusqu'à son 25<sup>e</sup> anniversaire</b>.</td></tr>
+        </table></div>
+        <p><b>Attention à la différence avec l'AVS</b> : la rente pour enfant vaut
+        <b>40 %</b> dans l'AVS, mais seulement <b>20 %</b> dans la PP. Même remarque pour
+        les rentes de survivants : 80 % dans l'AVS, 60 % dans la PP.</p>`
+    },
+    {
+      h: "Le montant de la rente de vieillesse : avoir et taux de conversion",
+      html: `
+        <p>La prévoyance professionnelle finance ses prestations de vieillesse sur le modèle
+        des <b>assurances d'épargne</b>. Les bonifications de vieillesse accumulées au fil
+        des ans forment l'<b>avoir de vieillesse</b>.</p>
+        <p>L'institution inscrit les bonifications annuelles ainsi que le produit de leur
+        rendement <b>au taux d'intérêt minimum</b> sur le compte de l'assuré. Le <b>taux
+        d'intérêt minimal est fixé par le Conseil fédéral</b>. Le compte est <b>bouclé à
+        l'âge de la retraite</b> ; son solde sert de base au calcul de la rente. La
+        transformation de l'avoir en rentes s'effectue au moyen du <b>taux de
+        conversion</b>, lui aussi prescrit.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Année 2027</th><th></th></tr>
+          <tr><td>Bonification</td><td>7 / 10 / 15 / 18 % selon l'âge</td></tr>
+          <tr><td><b>Taux d'intérêt minimal</b></td><td><b>2,0 %</b></td></tr>
+          <tr><td><b>Taux de conversion</b></td><td><b>6,80 %</b> — hommes et femmes</td></tr>
+        </table></div>
+        <p style="text-align:center"><b>(Avoir de vieillesse + intérêts) × taux de
+        conversion = rente de vieillesse annuelle</b></p>
+        <div class="keybox"><h4>Exemple : M. Pralong</h4>
+          <p>Son compte à la caisse de pension accuse un solde de <b>353 000 fr.</b><br>
+          353 000 × 0,068 = <b>24 004 fr.</b> de rente viagère par année.</p>
+          <p><i>Le texte du support annonce « un solde de 350 000 », mais le tableau de
+          calcul porte 353 000 — et c'est 353 000 qui donne exactement 24 004. Fiez-vous au
+          tableau.</i></p>
+        </div>
+        <div class="keybox"><h4>L'histoire du taux de conversion</h4>
+          <p>Il était de <b>7,2 % jusqu'à la fin 2004</b>. L'espérance de vie augmentant, il
+          a été décidé de le ramener progressivement à <b>6,8 % d'ici 2014</b>. Dans
+          l'intervalle, hommes et femmes se voyaient appliquer un taux différent, en raison
+          de l'augmentation simultanée de la rente AVS des femmes. Aujourd'hui il est
+          <b>identique</b> pour les deux.</p>
+        </div>
+        <div class="keybox"><h4>Les couples mariés dans la LPP</h4>
+          <p>La LPP traite les couples mariés <b>séparément</b> : chacun accumule son propre
+          avoir de vieillesse pendant les années où il exerce une activité lucrative, et sa
+          rente est calculée <b>séparément</b> sur la base de cet avoir. Il n'y a donc
+          <b>ni splitting ni plafonnement</b> comme dans l'AVS.</p>
+          <p>En revanche, la PP connaît le <b>partage de la prévoyance professionnelle en
+          cas de divorce</b> : l'avoir de vieillesse accumulé <b>pendant les années de
+          mariage</b> est partagé entre les conjoints.</p>
+        </div>`
+    },
+    {
+      h: "Les prestations en cas d'incapacité de gain",
+      html: `
+        <p>Les personnes qui ne sont plus en mesure de gagner leur vie ont droit à une
+        <b>rente d'invalidité</b> et éventuellement à une <b>rente d'enfant</b>.</p>
+        <p>Comme dans l'AI, l'assuré ne reçoit la rente qu'après un <b>délai d'attente d'un
+        an</b>. Les caisses de pension peuvent prévoir dans leur règlement un <b>délai de
+        2 ans</b> lorsque l'assurance collective d'indemnités journalières maladie de
+        l'employeur couvre son obligation de continuer à payer le salaire pendant cette
+        période — à condition que <b>l'employeur paie au minimum 50 % des primes</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Rente d'invalidité</th><td>Elle dépend du <b>degré d'invalidité</b>, calculé <b>exactement comme dans l'AI</b> : 0 % jusqu'à 39 %, 25 % à 40 %, puis +2,5 points par point jusqu'à 47,5 % à 49 %, la rente égale le degré de 50 à 69 %, et 100 % dès 70 %.</td></tr>
+          <tr><th>Rente d'enfant</th><td><b>20 % de la rente d'invalidité</b> par enfant à charge, versée jusqu'au <b>18<sup>e</sup> anniversaire</b>, prolongée jusqu'à la fin des études si l'enfant est encore en formation, <b>au maximum jusqu'à 25 ans</b>.</td></tr>
+        </table></div>
+        <p><b>Le montant.</b> On ne connaît pas, au moment du calcul, l'avoir de vieillesse
+        qui sera disponible à la retraite. Il doit donc être <b>extrapolé</b> : la rente
+        d'invalidité se calcule à l'aide du <b>taux de conversion</b> sur la base d'un
+        <b>avoir de vieillesse prévisionnel</b>.</p>
+        <div class="keybox"><h4>Comment se compose l'avoir prévisionnel</h4>
+          <ul>
+            <li>le <b>solde du compte de vieillesse à la survenance de l'invalidité</b> —
+            les bonifications versées jusque-là, <b>y compris les intérêts déjà
+            crédités</b> ;</li>
+            <li><b>plus</b> les <b>bonifications de vieillesse prévisionnelles</b>,
+            extrapolées pour la période après l'invalidité, <b>mais sans les
+            intérêts</b>.</li>
+          </ul>
+          <p>C'est la subtilité du calcul : <b>les intérêts comptent pour le passé, pas pour
+          l'avenir</b>. Exemple du support : M. Carlen, atteint de myopathie, se trouve à
+          43 ans hors d'état d'exercer une quelconque activité lucrative.</p>
+        </div>
+        <div class="keybox"><h4>La règle de surindemnisation</h4>
+          <p>Les rentes d'invalidité de la PP sont généralement versées <b>en complément</b>
+          aux rentes de l'AI. Les prestations de la PP <b>peuvent être réduites si la somme
+          des prestations excède 90 % du gain</b> — et seulement <b>si cela est prévu dans
+          le règlement</b>. Le règlement de la caisse de pension s'applique. La même règle
+          vaut pour les prestations de survivants.</p>
+        </div>`
+    },
+    {
+      h: "Les prestations en cas de décès",
+      html: `
+        <p>Les survivants d'un assuré décédé peuvent prétendre à une rente pour survivants,
+        sous réserve de remplir certaines conditions. Par survivants, il faut entendre le
+        <b>conjoint du défunt</b> — veuve ou veuf — et ses <b>enfants</b> (orphelins). Les
+        <b>partenaires enregistrés sont assimilés aux conjoints mariés</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Rente de viduité<br>ou indemnité en capital</th>
+            <td>
+              Le conjoint survivant a droit à une rente de veuf ou de veuve s'il remplit
+              <b>l'une</b> des deux conditions suivantes :
+              <ul>
+                <li>avoir <b>au moins un enfant à charge</b> au moment du décès de l'assuré ;</li>
+                <li>ou être <b>âgé de plus de 45 ans</b> et avoir <b>au moins 5 ans de mariage</b>.</li>
+              </ul>
+              La rente se monte à <b>60 %</b> de la rente de vieillesse ou de la rente
+              d'invalidité du défunt. Elle est servie <b>à vie ou jusqu'au remariage</b>.<br>
+              <b>Lorsque ces conditions ne sont pas remplies</b>, le veuf ou la veuve reçoit
+              une <b>indemnité en capital</b> équivalant à <b>trois fois la rente annuelle
+              de viduité</b>.
+            </td>
+          </tr>
+          <tr>
+            <th>Rente d'orphelin</th>
+            <td>
+              D'une <b>durée limitée</b> : versée dans tous les cas jusqu'à <b>18 ans
+              révolus</b>, prolongée jusqu'à la fin des études mais <b>au maximum jusqu'à
+              25 ans révolus</b> si l'enfant est encore en formation. Elle s'élève à
+              <b>20 %</b> de la rente de vieillesse ou d'invalidité de l'assuré décédé.
+            </td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>La PP met veufs et veuves sur pied d'égalité</h4>
+          <p>Dans la prévoyance professionnelle, les prestations pour survivants sont
+          <b>les mêmes pour les veufs que pour les veuves</b>. C'est une différence avec le
+          <b>premier pilier</b>, où la veuve bénéficie d'un meilleur soutien — et c'est
+          précisément cette inégalité du 1<sup>er</sup> pilier que la Cour européenne des
+          droits de l'homme a jugée inadmissible.</p>
+        </div>
+        <p><b>Sur quelle rente calcule-t-on ?</b></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Le défunt…</th><th>Base de calcul</th><th>Conjoint</th><th>Enfants</th></tr>
+          <tr><td>…était <b>déjà à la retraite</b></td><td>sa <b>rente de vieillesse</b></td><td><b>60 %</b></td><td><b>20 %</b></td></tr>
+          <tr><td>…<b>n'était pas encore</b> à la retraite</td><td>sa <b>rente d'invalidité</b></td><td><b>60 %</b></td><td><b>20 %</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les deux exemples du support</h4>
+          <ul>
+            <li><b>M. Artois</b> s'occupe du ménage et de ses enfants de 12 et 15 ans ; son
+            épouse, médecin cheffe, travaille à 100 % et meurt à 48 ans. Elle n'était pas à
+            la retraite : le calcul se fait sur la <b>rente d'invalidité qu'elle aurait
+            touchée</b>. M. Artois reçoit <b>60 %</b>, et chacun des enfants <b>20 %</b>.</li>
+            <li><b>M. et Mme Koller</b>, mariés depuis 35 ans. M. Koller, 70 ans, est à la
+            retraite. Mme Koller a 58 ans ; leurs enfants ont 30 et 34 ans. Au décès de
+            M. Koller, Mme Koller a droit à une rente de veuve — <b>plus de 45 ans et
+            mariage de plus de 5 ans</b> — de <b>60 % de la rente de vieillesse</b> de son
+            mari. <b>Les enfants ne reçoivent rien</b> : ils avaient plus de 25 ans au
+            moment du décès.</li>
+          </ul>
+        </div>`
+    },
+    {
+      h: "L'attestation de prévoyance",
+      html: `
+        <p>L'institution de prévoyance est tenue d'envoyer <b>chaque année</b> une
+        <b>attestation de prévoyance</b> à l'assuré. Ce document le renseigne sur :</p>
+        <ul>
+          <li>son <b>salaire coordonné</b> ;</li>
+          <li>les <b>prestations</b> auxquelles il aura probablement droit ;</li>
+          <li>son <b>avoir de vieillesse</b> ;</li>
+          <li>l'<b>organisation et le financement</b> de l'institution de prévoyance.</li>
+        </ul>
+        <p>Chaque institution a sa propre attestation, mais elles correspondent la plupart
+        du temps au modèle suivant :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="2">Salaire assuré et avoir de vieillesse</th><th>Commentaire</th></tr>
+          <tr><td>Salaire annuel AVS</td><td>62 900</td><td></td></tr>
+          <tr><td>① Salaire annuel assuré</td><td>37 175</td><td>Salaire annuel AVS <b>moins la déduction de coordination</b></td></tr>
+          <tr><td>② Avoir de vieillesse au 1.1.</td><td>37 595</td><td>Solde du compte de vieillesse au jour de référence (bonifications + intérêts)</td></tr>
+          <tr><td>③ Capital vieillesse probable <b>avec</b> intérêts</td><td>298 873</td><td>Capital prévisionnel à l'âge de référence — base de l'évaluation des <b>prestations de vieillesse</b></td></tr>
+          <tr><td>④ Capital vieillesse prévisionnel <b>sans</b> intérêts</td><td>194 351</td><td>Base du calcul des prestations d'<b>invalidité</b> et de <b>survivants</b></td></tr>
+          <tr><th colspan="3">⑤ Prestations</th></tr>
+          <tr><td>En cas de retraite — rente de vieillesse</td><td>20 323</td><td rowspan="6">Les prestations d'invalidité et pour survivants sont calculées sur le <b>capital prévisionnel</b>. Tout changement de conditions (augmentation ou diminution de salaire) modifie les prestations. Si la caisse verse des prestations <b>surobligatoires</b>, celles-ci doivent être <b>mentionnées à part</b>.</td></tr>
+          <tr><td>— rente pour enfant de retraité</td><td>4 065</td></tr>
+          <tr><td>En cas de décès — rente de conjoint / partenaire</td><td>7 930</td></tr>
+          <tr><td>— rente d'orphelin</td><td>2 643</td></tr>
+          <tr><td>En cas d'invalidité — rente entière</td><td>13 216</td></tr>
+          <tr><td>— rente pour enfant d'invalide</td><td>2 643</td></tr>
+          <tr><th colspan="3">⑥ Financement</th></tr>
+          <tr><td>Cotisations d'épargne annuelles</td><td>3 970</td><td rowspan="4">Ces données renseignent le travailleur sur le montant des cotisations versées et sur leur <b>affectation</b></td></tr>
+          <tr><td>Prime de risque annuelle</td><td>1 350</td></tr>
+          <tr><td><b>Total</b></td><td><b>5 320</b></td></tr>
+          <tr><td>Dont à la charge de l'employé</td><td>2 660</td></tr>
+          <tr><th colspan="3">⑦ Autres</th></tr>
+          <tr><td>Éventuel retrait anticipé pour acquisition du logement</td><td>37 595</td><td rowspan="2">Les deux possibilités de retrait anticipé et le montant du rachat <b>doivent être indiqués</b></td></tr>
+          <tr><td>Rachat éventuel</td><td>74 382</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Lire une attestation : les rapports se vérifient</h4>
+          <ul>
+            <li>Rente pour enfant ÷ rente de vieillesse : 4 065 ÷ 20 323 = <b>20 %</b> ✓</li>
+            <li>Rente d'orphelin ÷ rente d'invalidité : 2 643 ÷ 13 216 = <b>20 %</b> ✓</li>
+            <li>Rente de conjoint ÷ rente d'invalidité : 7 930 ÷ 13 216 = <b>60 %</b> ✓</li>
+            <li>Part de l'employé ÷ total : 2 660 ÷ 5 320 = <b>la moitié exactement</b> ✓</li>
+          </ul>
+          <p>Un modèle intérieurement cohérent : si un chiffre ne tombe pas sur ces
+          rapports, c'est qu'il y a du <b>surobligatoire</b>.</p>
+          <p><i>Noter que ce modèle est générique et n'est pas actualisé à 2027 : 62 900
+          − 37 175 donne une déduction de coordination de 25 725 fr., soit celle d'une année
+          antérieure. Ce sont les rapports qui comptent ici, pas les montants.</i></p>
+        </div>`
+    },
+    {
+      h: "Primauté des cotisations et primauté des prestations",
+      html: `
+        <p>Tout ce qui précède repose sur le principe de la <b>primauté des
+        cotisations</b>. <b>Presque toutes les caisses de pension</b> ont adopté ce système
+        — ce qui n'empêche pas certaines d'être organisées en primauté de prestations,
+        devenue rare.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Primauté des <b>cotisations</b></th><th>Primauté des <b>prestations</b></th></tr>
+          <tr><td><b>Ce qui est fixé en premier</b></td><td>Les <b>cotisations</b></td><td>Les <b>prestations</b></td></tr>
+          <tr><td><b>Ce qui en découle</b></td><td>Les prestations dépendent de l'<b>avoir accumulé</b> au cours de la vie active</td><td>Les cotisations sont déterminées de manière à <b>pouvoir financer</b> les prestations promises</td></tr>
+          <tr><td><b>Mécanisme</b></td><td>L'avoir est formé du total des bonifications augmentées des intérêts. À la retraite, le <b>compte de vieillesse est bouclé</b> et son solde <b>sert à calculer la rente</b>.</td><td>Le montant de la prestation est <b>garanti à l'avance</b></td></tr>
+          <tr><td><b>Pour l'employé</b></td><td>Incertitude sur le montant final</td><td><b>Avantage sécuritaire</b> : il sait ce qu'il touchera</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Pourquoi la primauté des prestations a presque disparu</h4>
+          <p>Les problèmes se rencontrent <b>dans la pratique</b>.</p>
+          <ul>
+            <li>Une <b>augmentation de salaire</b> entraîne automatiquement celle de la
+            prestation. Comment financer une prestation majorée avec des cotisations
+            déterminées pour un salaire inférieur ? Il en résulte un <b>« trou » dans le
+            financement</b>, qui ne peut être comblé que par une <b>augmentation des
+            cotisations</b> ou par un <b>rachat</b>.</li>
+            <li>Même problème lors d'un <b>changement de caisse</b> : si la prestation de
+            libre passage ne suffit pas à financer les prestations de la nouvelle
+            institution, il y a un <b>déficit</b> qui peut atteindre des milliers de
+            francs.</li>
+          </ul>
+          <p>Pour ces raisons, la plupart des institutions ont adopté la primauté des
+          cotisations.</p>
+        </div>`
+    },
+    {
+      h: "Le financement de la PP : la capitalisation",
+      html: `
+        <p>La PP est financée selon le <b>système de la capitalisation</b> — et non de la
+        répartition comme l'AVS, l'AI, l'AC et les APG. C'est la différence structurelle la
+        plus importante entre le 1<sup>er</sup> et le 2<sup>e</sup> pilier.</p>
+        <ul>
+          <li>Les institutions de prévoyance constituent un <b>capital de couverture</b>
+          pour <b>chaque assuré</b>. Il doit être assez élevé pour garantir le financement
+          des prestations de vieillesse, survivants et invalidité.</li>
+          <li>Ce capital est formé des <b>cotisations versées à parts égales par les assurés
+          et les employeurs</b>, complétées par le <b>rendement du capital</b> — intérêts et
+          intérêts composés de l'avoir existant.</li>
+        </ul>
+        <p>La faillite d'une caisse de pension aurait des conséquences dramatiques :
+        les bénéficiaires ne recevraient plus de rentes et les salariés actifs perdraient
+        l'avoir de vieillesse déjà accumulé. La LPP a prévu <b>quatre garde-fous</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Surveillance</th><td>Les caisses de pension sont soumises à une surveillance <b>cantonale ou fédérale</b>.</td></tr>
+          <tr><th>Organe de contrôle</th><td>Il doit examiner <b>chaque année</b> la gestion et le placement de la fortune.</td></tr>
+          <tr><th>Expert agréé</th><td>Un <b>expert agréé</b> en matière de prévoyance professionnelle vérifie <b>régulièrement</b> si le règlement des caisses est conforme aux dispositions légales et si elles offrent en tout temps la garantie de remplir leurs engagements. Il établit un <b>rapport écrit</b>.</td></tr>
+          <tr><th>Fonds de garantie</th><td>Les institutions y sont <b>obligatoirement affiliées</b> et doivent contribuer chaque année à son financement. Il sert avant tout à <b>protéger les assurés d'une éventuelle faillite</b> de leur caisse.</td></tr>
+        </table></div>`
+    },
+    {
+      h: "Les problèmes de financement de la PP et les réformes rejetées",
+      html: `
+        <p>Comme l'AVS, la PP a des problèmes de financement, dus en grande partie au fait
+        que <b>nous vivons de plus en plus longtemps</b>.</p>
+        <p>Une mesure préventive a déjà été prise : le <b>taux de conversion a été abaissé
+        de 7,2 % à 6,8 %</b>. Cette diminution permet de répartir l'avoir de vieillesse sur
+        un plus grand nombre d'années, de façon à couvrir l'allongement de l'espérance de
+        vie. <b>En contrepartie, la déduction de coordination a été réduite</b>, ce qui a
+        augmenté le salaire coordonné et donc l'avoir de vieillesse. Ce double mouvement a
+        permis d'<b>éviter une baisse sensible des futures rentes</b>.</p>
+        <p>Mais le taux de 6,8 % actuellement en vigueur dans le régime obligatoire reste
+        <b>beaucoup trop élevé</b>, et un environnement difficile pour les investissements
+        financiers s'y est ajouté. Trois tentatives de réforme ont échoué :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Date</th><th>Projet</th><th>Contenu</th><th>Issue</th></tr>
+          <tr><td><b>7 mars 2010</b></td><td>Réduction du taux de conversion</td><td>De <b>6,8 à 6,4 %</b> d'ici 2016</td><td><b>Rejeté</b> par le peuple</td></tr>
+          <tr><td><b>24 septembre 2017</b></td><td><b>Prévoyance vieillesse 2020</b></td><td>Réduction du taux de conversion de <b>6,8 à 6 %</b>, entre autres</td><td><b>Rejeté</b> par le peuple</td></tr>
+          <tr><td><b>22 septembre 2024</b></td><td><b>Réforme LPP</b>, adoptée par le Parlement le 17 mars 2023</td><td>Abaissement du taux de conversion, renforcement du processus d'épargne, supplément de rente pour la génération transitoire</td><td><b>Rejetée</b> par le peuple après un référendum lancé avec succès</td></tr>
+        </table></div>
+        <p>L'une des raisons invoquées pour expliquer le refus de 2017 était que réformer
+        l'AVS et la prévoyance professionnelle <b>dans un seul et même projet</b> était
+        trop complexe. L'objection a été prise en compte : on met désormais en œuvre les
+        mesures nécessaires aux deux piliers <b>au moyen de deux propositions
+        distinctes</b> — c'est ainsi qu'AVS 21 a pu passer en 2022.</p>
+        <p>La réforme LPP de 2024 visait à <b>renforcer le financement du 2<sup>e</sup>
+        pilier</b>, à <b>maintenir globalement le niveau des rentes</b> et à <b>améliorer la
+        couverture des personnes à temps partiel, principalement les femmes</b>. Son rejet
+        laisse la nécessité d'une réforme intacte : <b>le Conseil fédéral a la
+        responsabilité d'élaborer une nouvelle proposition</b>.</p>
+        <div class="keybox"><h4>À retenir pour l'examen</h4>
+          <p>Le taux de conversion minimal reste <b>6,8 %</b>. Toute question qui suppose
+          qu'il a été abaissé depuis est fausse : <b>les trois tentatives ont échoué en
+          votation populaire</b>.</p>
+        </div>`
+    },
+    {
+      h: "Libre passage et encouragement à la propriété du logement",
+      html: `
+        <p><b>Le libre passage.</b> La protection d'assurance s'éteint avec la cessation des
+        rapports de travail : le salarié qui quitte son emploi quitte aussi l'institution de
+        prévoyance de son employeur. Il a droit à l'avoir de vieillesse qu'il y a accumulé —
+        mais cet avoir lui est remboursé <b>non pas en espèces</b>, sous la forme d'une
+        <b>prestation de sortie</b>. C'est ce qu'on appelle le <b>libre passage</b>, et cet
+        argent doit obligatoirement être <b>affecté à la prévoyance</b>.</p>
+        <ul>
+          <li>Si l'assuré <b>reprend tout de suite un autre travail</b>, la prestation de
+          sortie est transférée à la caisse de pension du nouvel employeur.</li>
+          <li>S'il <b>reste sans emploi</b>, elle doit être placée sur une <b>police de
+          libre passage</b> (auprès d'une assurance) ou sur un <b>compte de libre
+          passage</b> (auprès d'une banque).</li>
+        </ul>
+        <div class="keybox"><h4>Les trois seuls cas de versement en espèces</h4>
+          <p>Le versement en espèces de la prestation de sortie avant l'âge ordinaire de la
+          retraite n'est autorisé que dans de rares cas :</p>
+          <ul>
+            <li>lorsque l'assuré <b>quitte définitivement la Suisse</b> pour un pays
+            <b>hors UE / AELE</b> — l'AELE comprenant le Liechtenstein, l'Islande et la
+            Norvège ;</li>
+            <li>lorsqu'il <b>s'engage dans une activité lucrative indépendante</b> ;</li>
+            <li>lorsque la <b>prestation de sortie est peu élevée</b> : le paiement comptant
+            est possible lorsqu'elle est <b>inférieure au montant des cotisations annuelles</b>
+            de l'assuré.</li>
+          </ul>
+        </div>
+        <p><b>L'encouragement à la propriété du logement.</b> La loi permet aux assurés
+        d'utiliser une partie de leurs fonds de prévoyance pour financer l'<b>acquisition ou
+        la construction de leur propre logement</b>. <b>Jusqu'à 50 ans, l'assuré peut
+        retirer tout son avoir de vieillesse</b> ; par la suite, les retraits sont soumis à
+        des <b>restrictions</b>.</p>`
+    },
+    {
+      h: "Travailleurs âgés, fonds de garantie et institution supplétive",
+      html: `
+        <p><b>Deux mesures en faveur des travailleurs âgés</b>, destinées à encourager leur
+        participation au marché du travail et à favoriser leur maintien :</p>
+        <ul>
+          <li>les personnes qui, <b>à partir de 58 ans</b>, réduisent leur taux d'activité —
+          avec une diminution de salaire de <b>50 % au maximum</b> — peuvent <b>maintenir
+          leur salaire assuré au même niveau</b> que précédemment ;</li>
+          <li>les personnes qui souhaitent poursuivre leur activité <b>après l'âge ordinaire
+          de la retraite</b> peuvent continuer de cotiser auprès de leur institution de
+          prévoyance <b>jusqu'à 70 ans</b>.</li>
+        </ul>
+        <p>Il existe par ailleurs, dans le cadre de la LPP, <b>deux piliers particuliers</b>
+        de la prévoyance professionnelle : le <b>fonds de garantie LPP</b> et
+        l'<b>institution supplétive LPP</b>. Les deux sont des <b>fondations</b>, assument
+        des <b>tâches spéciales</b>, sont en outre <b>considérées comme des autorités</b>,
+        et sont gérées de manière <b>paritaire</b>.</p>
+        <p><b>Le fonds de garantie.</b> Toutes les institutions de prévoyance lui sont
+        affiliées et versent à ce titre des cotisations. Parmi ses tâches principales :
+        <b>verser des subsides aux institutions dont la structure d'âge est défavorable</b>
+        — autrement dit celles qui vieillissent et dont les bonifications de 18 % pèsent
+        lourd — et <b>protéger les assurés en cas d'insolvabilité</b> de leur caisse.</p>`
+    }
+  ]);
 })();
