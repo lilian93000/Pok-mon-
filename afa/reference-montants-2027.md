@@ -16,10 +16,24 @@ ans. **Vérifier l'année avant d'écrire ou de réviser une question chiffrée.
 | Rente d'invalidité minimale / maximale | 1 280 fr. / 2 560 fr. |
 
 La rente de vieillesse est versée **13 fois** (la 13e correspond à un douzième du
-total versé dans l'année). La rente AI reste à 12 versements — c'est une
-distinction que l'examen peut chercher.
+total versé dans l'année, versée en décembre, automatiquement). Les rentes de
+**survivants et d'invalidité** restent à 12 versements — distinction que
+l'examen cherche.
 
-Rente maximale annuelle : 2 560 × 12 = **30 720 fr.**
+**Attention : deux « rentes annuelles » coexistent, ne pas les confondre.**
+
+| | 12 mois — base de calcul LPP | 13 mois — versé réellement |
+|---|---|---|
+| Rente minimale | 15 360 fr. | **16 640 fr.** |
+| Rente maximale | **30 720 fr.** | **33 280 fr.** |
+| Maximum pour un couple marié | 46 080 fr. | **49 920 fr.** |
+
+Les charnières de la LPP se calculent **toujours sur 30 720 fr.** (seuil
+d'entrée ¾, déduction de coordination ⅞, limite supérieure ×3). Ne jamais y
+appliquer le chiffre de la 13e rente.
+
+Le revenu annuel moyen déterminant qui donne droit à la rente maximale est de
+**92 160 fr.** — soit 3 × 30 720, le même chiffre que la limite supérieure LPP.
 
 **Cotisations minimales** AVS/AI/APG : 541 fr. par an (AVS 444, AI 71, APG 26).
 AVS/AI facultative : 1 030 fr. Barème dégressif des indépendants : de 10 300 à

@@ -531,6 +531,366 @@
           contredisent pas — l'une porte sur ce qui est exonéré, l'autre sur ce que la
           cotisation rapporte.</p>
         </div>`
+    },
+
+    /* ----- Leçon « Prestations des assurances AVS et AI » ----- */
+    {
+      h: "Les prestations de l'AVS et de l'AI en bref",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Prestations AVS couvrant le risque de <b>vieillesse</b></th>
+            <th>Prestations de l'AVS pour les <b>survivants</b></th>
+            <th>Prestations de l'AI en cas d'<b>incapacité de gain</b></th>
+          </tr>
+          <tr>
+            <td><ul><li>Rente de vieillesse</li><li>Rente pour enfant</li><li>Allocation pour impotent</li><li>Moyens auxiliaires</li></ul></td>
+            <td><ul><li>Rente de veuve</li><li>Rente de veuf</li><li>Rente d'orphelin</li></ul></td>
+            <td><ul><li>Mesures de réinsertion dans la vie active</li><li>Moyens auxiliaires</li><li>Rente AI</li><li>Rente pour enfant</li><li>Allocation pour impotent</li></ul></td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>La règle qu'on oublie</h4>
+          <p>Lorsque l'âge de référence est atteint, le droit aux prestations de vieillesse
+          commence — mais <b>la caisse de compensation ne paie pas d'elle-même</b>. Celui
+          qui veut faire valoir ses droits doit adresser sa demande à la caisse sur un
+          <b>formulaire officiel</b>.</p>
+        </div>`
+    },
+    {
+      h: "La rente de vieillesse : les deux facteurs",
+      html: `
+        <p>La rente de vieillesse est une somme d'argent versée <b>mensuellement</b> aux
+        personnes qui ont atteint l'âge de référence. Son <b>montant</b> dépend de
+        <b>deux facteurs</b>, et de deux seulement :</p>
+        <ul>
+          <li>la <b>somme des années de cotisations</b> ;</li>
+          <li>le <b>revenu annuel moyen déterminant</b>.</li>
+        </ul>
+        <p>Le premier décide si la rente est <b>complète ou partielle</b>, le second
+        <b>à quel niveau</b> de l'échelle 44 elle se situe. Les deux questions sont
+        indépendantes : on peut avoir un revenu élevé et une rente réduite par des lacunes,
+        comme l'inverse.</p>`
+    },
+    {
+      h: "Durée de cotisation : rente complète ou rente partielle",
+      html: `
+        <p>Avec la réforme AVS 21, l'âge de référence des femmes est progressivement relevé
+        de 64 à 65 ans. Les <b>hommes</b> doivent avoir cotisé <b>44 ans</b> comme
+        auparavant ; les <b>femmes nées jusqu'en 1960</b>, <b>43 ans</b>, avec une
+        augmentation de trois mois par an pour les années <b>1961 à 1964</b>. À partir de
+        <b>2028, hommes et femmes doivent avoir 44 années de cotisation.</b></p>
+        <ul>
+          <li>Seuls les assurés qui ont payé leurs cotisations <b>pendant toute la durée</b>
+          de leur assujettissement à l'AVS ont droit à une <b>rente complète</b>.</li>
+          <li>Les autres reçoivent une <b>rente partielle</b>. Les cotisations non versées
+          pendant des années de séjour ou d'études à l'étranger réduisent la rente complète
+          d'un certain pourcentage.</li>
+        </ul>
+        <p><b>Formule de la rente partielle :</b></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Rente partielle</th><td>=</td><td>rente complète <b>×</b> nombre d'années de cotisations <b>payées</b><br><b>÷</b> nombre d'années de cotisations <b>dues</b></td></tr>
+        </table></div>`
+    },
+    {
+      h: "Les trois moyens de combler une lacune de cotisations",
+      html: `
+        <p>Il existe <b>peu</b> de moyens de combler les lacunes — trois exactement, et
+        chacun a sa condition propre.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Moyen</th><th>Condition</th><th>Portée</th></tr>
+          <tr>
+            <td><b>Années de jeunesse</b></td>
+            <td>Avoir versé des cotisations AVS <b>entre 18 et 20 ans</b> — typiquement les apprentis</td>
+            <td><b>3 années</b> de cotisations au maximum</td>
+          </tr>
+          <tr>
+            <td><b>Mois d'appoint</b></td>
+            <td>Lacune <b>antérieure au 1<sup>er</sup> janvier 1979</b>, et la personne était assurée ou pouvait le devenir à ce moment-là</td>
+            <td>Selon le total des années entières de cotisation :<br>• jusqu'à <b>12 mois</b> pour <b>20 à 26</b> années<br>• jusqu'à <b>24 mois</b> pour <b>27 à 33</b> années<br>• jusqu'à <b>36 mois</b> pour <b>34 et plus</b></td>
+          </tr>
+          <tr>
+            <td><b>Rattrapage</b></td>
+            <td>Des cotisations étaient <b>dues</b> et n'ont pas été versées</td>
+            <td>Les <b>5 dernières années</b>, pas davantage</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Exemple : M. Fric</h4>
+          <p>Né le 11 novembre 1961, 20 ans en 1981, l'année de sa maturité. Études à
+          l'Université de Genève de 1982 à sa licence en 1986 — il paie régulièrement les
+          cotisations des personnes non actives pendant toutes ses années d'études. Une
+          année en entreprise, puis <b>12 mois de tour du monde : les cotisations de 1988
+          ne sont pas payées</b>. Retour en Suisse en 1989, il y travaille jusqu'en 1994.
+          <b>De 1995 à 1997, deuxième formation aux États-Unis.</b> Retour définitif en
+          1998.</p>
+          <p>Lacune : <b>4 années</b> (1988, puis 1995 à 1997), soit environ <b>10 % de la
+          rente complète</b>. Noter que les années d'études en Suisse ne créent aucune
+          lacune — il a cotisé comme personne non active ; ce sont les années <b>à
+          l'étranger</b> qui coûtent.</p>
+        </div>`
+    },
+    {
+      h: "Le revenu annuel moyen déterminant et le compte individuel",
+      html: `
+        <p>Les revenus varient beaucoup sur 43 ou 44 ans. L'AVS en tient compte en prenant
+        le <b>revenu annuel moyen</b> de l'activité lucrative comme base de calcul.</p>
+        <p>La caisse de compensation tient un <b>compte individuel</b> pour chacun de ses
+        affiliés et y inscrit les revenus pour lesquels des cotisations ont été payées. En
+        changeant d'employeur on change souvent de caisse, et la nouvelle ouvre un autre
+        compte : la plupart des gens ont donc <b>plusieurs comptes individuels</b>.</p>
+        <p>Lorsqu'un cas d'assurance survient, <b>la dernière caisse</b> à laquelle l'assuré
+        a adhéré doit rassembler tous les comptes individuels existants. Le registre de la
+        <b>Centrale de compensation AVS</b> l'aide dans cette démarche.</p>
+        <p><b>Formule (personne non mariée) :</b></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Revenu annuel moyen déterminant</th>
+            <td>=</td>
+            <td>Somme de tous les revenus annuels inscrits sur les comptes individuels<br>
+            <b>×</b> le facteur de revalorisation<br>
+            <b>÷</b> nombre d'années de cotisations</td>
+            <td>+</td>
+            <td>Bonifications pour tâches éducatives <b>ou</b> pour tâches d'assistance<br>
+            <b>÷</b> nombre d'années de cotisations</td>
+          </tr>
+        </table></div>
+        <p>Le <b>facteur de revalorisation</b> est un indice par lequel la somme des revenus
+        est revalorisée pour compenser le <b>renchérissement</b> survenu pendant les années
+        de cotisations. L'OFAS le calcule chaque année et le publie dans un tableau à
+        <b>caractère obligatoire</b>.</p>`
+    },
+    {
+      h: "Bonifications pour tâches éducatives et pour tâches d'assistance",
+      html: `
+        <p>Ce ne sont <b>pas des prestations en espèces</b> : ce sont des <b>majorations du
+        revenu</b>, prises en considération lors du calcul de la rente <b>seulement</b>.
+        Personne ne les touche sur son compte en banque.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Bonifications pour tâches éducatives (BTE)</th><th>Bonifications pour tâches d'assistance (BTA)</th></tr>
+          <tr><td><b>Qui</b></td><td>Celui qui a exercé l'<b>autorité parentale</b> sur un ou plusieurs enfants de <b>moins de 16 ans</b>, pour chaque année concernée</td><td>Celui qui prend en charge des <b>parents nécessitant des soins</b></td></tr>
+          <tr><td><b>Montant</b></td><td colspan="2"><b>Le triple de la rente de vieillesse annuelle minimale</b> en vigueur au moment de la naissance du droit à la rente</td></tr>
+          <tr><td><b>Démarche</b></td><td><b>Automatique</b></td><td><b>Demande écrite, renouvelable chaque année</b>, auprès de la caisse cantonale de compensation</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Les trois pièges</h4>
+          <ul>
+            <li><b>BTE et BTA ne sont pas cumulables.</b></li>
+            <li>Pour les BTE, <b>l'année de naissance n'est pas comptée</b>, et l'année où
+            l'enfant atteint 16 ans est comptée <b>en totalité</b>.</li>
+            <li>Pour les personnes mariées, la bonification est <b>répartie par moitié</b>
+            entre les deux conjoints, en fonction de la durée du mariage.</li>
+          </ul>
+        </div>`
+    },
+    {
+      h: "L'échelle 44",
+      html: `
+        <p>Le revenu annuel moyen déterminant permet de lire la <b>rente de vieillesse
+        complète</b> dans une liste publiée par l'OFAS : l'<b>échelle 44</b>. Les rentes
+        étant périodiquement adaptées au renchérissement, il faut <b>toujours utiliser
+        l'échelle la plus récente</b> — www.ahv-iv.ch → Formulaires → Listes diverses →
+        Échelle de rentes 44.</p>
+        <p>L'échelle comporte plusieurs colonnes ; <b>la première est la plus importante</b>
+        pour le calcul de la rente de vieillesse. Quelques repères de l'échelle 2027
+        (montants mensuels en francs) :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Revenu annuel moyen déterminant<br><i>jusqu'à</i></th><th>Rente de vieillesse<br>et d'invalidité</th><th>Rente de veuve / veuf</th><th>Rente d'orphelin<br>ou pour enfant</th></tr>
+          <tr><td>15 360</td><td><b>1 280</b> <i>(minimum)</i></td><td>1 024</td><td>512</td></tr>
+          <tr><td>30 720</td><td>1 613</td><td>1 290</td><td>645</td></tr>
+          <tr><td>46 080</td><td>1 946</td><td>1 556</td><td>778</td></tr>
+          <tr><td>59 904</td><td>2 130</td><td>1 704</td><td>852</td></tr>
+          <tr><td>61 440</td><td>2 150</td><td>1 720</td><td>860</td></tr>
+          <tr><td>76 800</td><td>2 355</td><td>1 884</td><td>942</td></tr>
+          <tr><td>92 160 <i>et plus</i></td><td><b>2 560</b> <i>(maximum)</i></td><td>2 048</td><td>1 024</td></tr>
+        </table></div>
+        <p>À lire dans ce tableau : la rente de veuve ou de veuf vaut <b>80 %</b> de la
+        rente de vieillesse, la rente d'orphelin ou pour enfant <b>40 %</b>. La rente
+        plafonne à 2 560 fr. dès que le revenu déterminant atteint 92 160 fr. — au-delà, un
+        revenu plus élevé n'apporte plus rien.</p>`
+    },
+    {
+      h: "La 13e rente de vieillesse",
+      html: `
+        <p>Depuis <b>2026</b>, une <b>rente mensuelle supplémentaire</b> est versée chaque
+        année <b>en décembre</b> ; le premier versement a eu lieu en décembre 2026. Elle
+        correspond à <b>un douzième de la rente de vieillesse annuelle</b> et est versée
+        <b>automatiquement</b>, en même temps que la rente de décembre, à qui a droit à une
+        rente de vieillesse ce mois-là.</p>
+        <p><b>Ne sont pas pris en compte</b> dans son calcul : les rentes pour enfants, les
+        rentes complémentaires, et les suppléments de rente des femmes de la génération de
+        transition AVS 21.</p>
+        <div class="keybox"><h4>13 fois ou 12 fois ?</h4>
+          <ul>
+            <li><b>Seules les rentes de vieillesse</b> sont versées <b>13 fois</b> par an.</li>
+            <li>Les rentes de <b>survivants</b> et d'<b>invalidité</b> restent à <b>12</b> versements.</li>
+          </ul>
+        </div>
+        <p><b>Montants annuels des rentes AVS dès 2027, 13<sup>e</sup> rente comprise :</b></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><td>Rente minimale annuelle</td><td><b>16 640 fr.</b></td><td><i>1 280 × 13</i></td></tr>
+          <tr><td>Rente maximale annuelle</td><td><b>33 280 fr.</b></td><td><i>2 560 × 13</i></td></tr>
+          <tr><td>Rente maximale annuelle pour un couple marié</td><td><b>49 920 fr.</b></td><td><i>3 840 × 13</i></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Attention au piège des deux « rentes annuelles »</h4>
+          <p>La rente maximale annuelle <b>effectivement versée</b> est de <b>33 280 fr.</b>
+          (13 mois). Mais les charnières de la <b>LPP</b> se calculent toujours sur
+          <b>30 720 fr.</b> (12 mois) : seuil d'entrée = ¾ de 30 720 = 23 040, déduction de
+          coordination = ⅞ de 30 720 = 26 880, limite supérieure = 3 × 30 720 = 92 160. Ne
+          jamais appliquer le chiffre de la 13<sup>e</sup> rente aux calculs LPP.</p>
+        </div>`
+    },
+    {
+      h: "Flexibilisation de la retraite (AVS 21)",
+      html: `
+        <p>Depuis la réforme AVS 21, la rente de vieillesse peut être perçue <b>entre 63 et
+        70 ans</b>, à partir d'un <b>mois librement choisi</b> — alors que jusque-là seuls
+        un ou deux <b>années complètes</b> d'anticipation étaient possibles.</p>
+        <ul>
+          <li>Rente perçue <b>avant</b> l'âge de référence → elle est <b>réduite</b>.</li>
+          <li>Rente perçue <b>après</b> l'âge de référence → l'assuré bénéficie d'un
+          <b>supplément</b>.</li>
+        </ul>
+        <p>Il est en outre possible de demander une <b>retraite anticipée partielle et / ou
+        un report partiel</b> : la retraite peut être anticipée ou reportée <b>entre 20 % et
+        80 %</b>. L'anticipation ou le report à <b>100 %</b> reste également valable.</p>
+        <div class="keybox"><h4>Exemple de combinaison</h4>
+          <p>Perception anticipée de <b>20 %</b> de la rente, puis perception d'un nouveau
+          <b>30 %</b> à l'atteinte de l'âge de référence, et <b>ajournement des 50 %
+          restants</b>.</p>
+        </div>
+        <p><b>Taux de réduction ordinaires</b>, valables pour les hommes comme pour les
+        femmes de la génération transitoire : <b>6,8 % pour un an</b> d'anticipation et
+        <b>13,6 % pour deux ans</b>. En cas de perception anticipée au mois, ces taux sont
+        appliqués <b>proportionnellement</b>.</p>`
+    },
+    {
+      h: "Mesures de compensation pour la génération transitoire",
+      html: `
+        <p>La <b>génération transitoire</b> se compose des femmes <b>nées de 1961 à
+        1969</b>. Elles profitent de <b>deux mesures de compensation</b> :</p>
+        <ul>
+          <li>celles qui perçoivent leur rente <b>à partir de l'âge de référence</b>
+          touchent un <b>supplément à vie</b> sur leur rente de vieillesse ;</li>
+          <li>celles qui la perçoivent <b>de manière anticipée</b> profitent de <b>taux de
+          réduction inférieurs</b>.</li>
+        </ul>
+        <p><b>Le supplément de base</b> dépend du revenu annuel moyen :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><td>Revenu annuel moyen <b>bas</b> (≤ 61 440 fr.)</td><td><b>160 fr.</b></td></tr>
+          <tr><td>Revenu annuel moyen <b>intermédiaire</b> (61 441 à 76 800 fr.)</td><td><b>100 fr.</b></td></tr>
+          <tr><td>Revenu annuel moyen <b>élevé</b> (≥ 76 801 fr.)</td><td><b>50 fr.</b></td></tr>
+        </table></div>
+        <p>Le supplément effectivement versé est un <b>pourcentage de ce supplément de
+        base</b>, qui dépend de l'année de naissance :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Année de naissance</th><th>Âge de référence</th><th>Supplément mensuel<br>(en % du supplément de base)</th></tr>
+          <tr><td>1961</td><td>64 ans + 3 mois</td><td>25 %</td></tr>
+          <tr><td>1962</td><td>64 ans + 6 mois</td><td>50 %</td></tr>
+          <tr><td>1963</td><td>64 ans + 9 mois</td><td>75 %</td></tr>
+          <tr><td>1964</td><td>65 ans</td><td><b>100 %</b></td></tr>
+          <tr><td>1965</td><td>65 ans</td><td><b>100 %</b></td></tr>
+          <tr><td>1966</td><td>65 ans</td><td>81 %</td></tr>
+          <tr><td>1967</td><td>65 ans</td><td>63 %</td></tr>
+          <tr><td>1968</td><td>65 ans</td><td>44 %</td></tr>
+          <tr><td>1969</td><td>65 ans</td><td>25 %</td></tr>
+        </table></div>
+        <p>La courbe monte jusqu'aux cohortes <b>1964 et 1965</b>, qui touchent 100 %, puis
+        redescend : ce sont elles qui subissent le relèvement en entier sans avoir eu le
+        temps de s'y préparer.</p>
+        <p>Les femmes de la génération transitoire peuvent percevoir leur rente <b>dès
+        62 ans</b>, avec des taux de réduction préférentiels :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Perception anticipée à l'âge de</th><th>Revenu annuel moyen bas</th><th>Revenu intermédiaire</th><th>Revenu élevé</th></tr>
+          <tr><td>64 ans</td><td><b>0 %</b></td><td>2,5 %</td><td>3,5 %</td></tr>
+          <tr><td>63 ans</td><td>2 %</td><td>4,5 %</td><td>6,5 %</td></tr>
+          <tr><td>62 ans</td><td>3 %</td><td>6,5 %</td><td>10,5 %</td></tr>
+        </table></div>
+        <p>Les femmes nées en <b>1961 et 1962</b> pouvaient anticiper dès 2023 ou 2024, soit
+        avant l'entrée en vigueur des mesures de compensation : elles ne bénéficient de
+        <b>taux préférentiels qu'à partir de 2025</b>.</p>`
+    },
+    {
+      h: "Activité lucrative après l'âge de référence",
+      html: `
+        <p>Qui exerce une activité lucrative après l'âge de référence et perçoit un salaire
+        soumis à l'AVS bénéficie d'une <b>franchise de 1 400 fr. par mois</b>, soit
+        <b>16 800 fr. par an</b>. Cette franchise était jusqu'ici déduite <b>dans tous les
+        cas</b> ; <b>depuis 2024, il est possible de choisir de la déduire ou non</b>.</p>
+        <p>À la fin de l'activité lucrative, un <b>nouveau calcul de la rente de
+        vieillesse</b> peut être demandé sous certaines conditions, et il peut entraîner une
+        <b>augmentation</b> : les revenus perçus après l'âge de référence et, le cas
+        échéant, la durée de cotisation supplémentaire sont pris en compte. Avec une
+        condition : <b>il ne faut pas déjà percevoir la rente complète maximale</b>
+        (2027 : 2 560 fr.).</p>
+        <div class="keybox"><h4>Pourquoi renoncer à la franchise</h4>
+          <p>Renoncer à la franchise signifie cotiser sur la totalité du salaire — donc
+          payer davantage, mais aussi inscrire davantage sur son compte individuel. Cela
+          n'a d'intérêt que pour qui n'a <b>pas encore atteint la rente maximale</b> ou
+          cherche à <b>combler des lacunes</b>. Pour quelqu'un qui touche déjà 2 560 fr., la
+          renonciation ne rapporte rien.</p>
+        </div>`
+    },
+    {
+      h: "Rente partielle : l'exemple chiffré de M. Fric",
+      html: `
+        <p>M. Fric avait <b>4 années de lacunes</b> après son tour du monde et ses séjours à
+        l'étranger : <b>40 années de cotisations au lieu de 44</b>.</p>
+        <p>Hypothèse : la caisse calcule sa rente sur un revenu annuel moyen de
+        <b>60 000 fr.</b> S'il bénéficiait d'une rente complète, il recevrait <b>2 130 fr.</b>
+        selon l'échelle 44 de 2027. Mais ses lacunes ne lui donnent droit qu'à une rente
+        partielle :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Rente partielle</th><td>=</td><td>2 130 <b>×</b> 40 <b>÷</b> 44</td><td>=</td><td><b>1 936 fr.</b></td></tr>
+        </table></div>
+        <p>Ces 4 années de cotisations manquantes lui coûtent en définitive <b>194 fr. par
+        mois</b> — à vie.</p>`
+    },
+    {
+      h: "La rente de vieillesse pour un couple",
+      html: `
+        <p>Les personnes mariées reçoivent <b>chacune leur propre rente</b>, versée au
+        moment où elles atteignent individuellement l'âge de référence. Les personnes ayant
+        conclu un <b>partenariat enregistré</b> sont assimilées aux couples mariés.</p>
+        <div class="keybox"><h4>Exemple : M. et Mme Verdun</h4>
+          <ul>
+            <li><b>M. Verdun</b> a eu 65 ans le 3 mars 2025 → il reçoit sa rente dès le
+            <b>1<sup>er</sup> avril 2025</b>.</li>
+            <li><b>Mme Verdun</b> aura 64 ans le 10 octobre 2025 → elle recevra sa rente
+            à partir du <b>1<sup>er</sup> février 2026</b>, l'âge de référence des femmes
+            nées en 1961 étant de 64 ans + 3 mois.</li>
+          </ul>
+          <p>À retenir de ces deux dates : la rente commence le <b>mois qui suit</b> celui
+          où l'âge de référence est atteint.</p>
+        </div>
+        <p>Le calcul présente deux particularités :</p>
+        <ul>
+          <li><b>Le plafonnement.</b> Le total des deux rentes d'un couple marié ne peut
+          dépasser <b>150 % du montant maximal de la rente de vieillesse simple</b>. S'il
+          est dépassé, les rentes sont réduites à ce pourcentage. En 2027 : 2 560 × 150 % =
+          <b>3 840 fr. par mois</b>.</li>
+          <li><b>Le splitting</b> (partage) du revenu acquis pendant les années de mariage.
+          Les revenus réalisés durant le mariage sont <b>répartis par moitié</b> entre les
+          deux conjoints : la moitié du revenu moyen du mari est créditée au compte AVS de
+          sa femme, et la moitié de celui de l'épouse au compte AVS du mari. Le partage se
+          fait <b>en même temps pour les bonifications</b> pour tâches éducatives et pour
+          tâches d'assistance.</li>
+        </ul>
+        <div class="keybox"><h4>Ce que fait le splitting</h4>
+          <p>Mme Verdun n'a pas exercé d'activité lucrative pendant son mariage : son revenu
+          annuel moyen est faible. Le splitting lui crédite la moitié du revenu moyen de son
+          mari, <b>ce qui augmente sa rente</b>. Le splitting corrige donc le déséquilibre
+          créé par une répartition inégale du travail rémunéré dans le couple.</p>
+        </div>`
+    },
+    {
+      h: "La rente pour enfant",
+      html: `
+        <p>Le parent qui, à l'âge de la retraite, a encore des enfants <b>mineurs ou en
+        formation</b> a droit à une <b>rente pour enfant</b>, qui <b>s'ajoute</b> à sa rente
+        de vieillesse.</p>
+        <p>Elle est d'une <b>durée limitée</b> : versée jusqu'au <b>18<sup>e</sup>
+        anniversaire</b> de l'enfant, ou jusqu'à la <b>fin de la formation</b>, mais
+        <b>jamais au-delà de ses 25 ans révolus</b>.</p>
+        <p>Son montant se lit dans l'échelle 44 : elle vaut <b>40 %</b> de la rente de
+        vieillesse (colonne « rente d'orphelin ou pour enfant »).</p>`
     }
   ]);
 })();
