@@ -45,7 +45,13 @@
     { id: 'c8', title: 'Fiscalité de la prévoyance',
       resume: "Imposition des piliers 1, 2, 3a, et du pilier 3b et des contrats de capitalisation.", sections: [] },
     { id: 'c9', title: 'Coordination et calcul des rentes',
-      resume: "Calcul des rentes AVS/AI et LPP/LAA, et coordination des prestations entre les régimes.", sections: [] }
+      resume: "Calcul des rentes AVS/AI et LPP/LAA, et coordination des prestations entre les régimes.", sections: [] },
+    { id: 'c10', title: 'Examen oral — déroulement et barème',
+      resume: "Les trois jours de travail préparatoire, les quatre parties de l'entretien, les 62 points et la barre des 60 %.", sections: [] },
+    { id: 'c11', title: 'Examen oral — le cas Imhof-Salamin',
+      resume: "La série 0 pas à pas : données personnelles, certificats de caisse, graphique de prévoyance et calcul des lacunes.", sections: [] },
+    { id: 'c12', title: 'Examen oral — solution, feuille d\'information et droit',
+      resume: "L'offre et l'appel d'offres, la feuille d'information de base, la situation personnelle et les aspects juridiques.", sections: [] }
   ];
 
   const q = (o) => Object.assign({ lvl: 'off' }, o);
