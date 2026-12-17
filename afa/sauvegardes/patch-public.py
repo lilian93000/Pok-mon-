@@ -63,9 +63,18 @@ SHIM = r"""  /* =========================================================
 
   // Le premier caractère du code porte le périmètre et la longueur ;
   // les quatre suivants sont la graine de tirage.
+  /* Nombre de variantes du premier caractère par combinaison périmètre/longueur.
+     Il se déduit de l'alphabet et du nombre de périmètres : avec 32 caractères,
+     deux périmètres laissaient 8 variantes, trois en laissent 5. Le calcul était
+     figé à 8, si bien qu'un troisième périmètre sortait de l'alphabet et
+     produisait un code invalide. */
+  function duelComboSpan() {
+    return Math.max(1, Math.floor(DUEL_CHARS.length / Math.max(1, EXAM_SCOPES.length * 2)));
+  }
   function duelEncodeCode(scopeIdx, len) {
+    const per = duelComboSpan();
     const combo = (scopeIdx * 2) + (len === 20 ? 1 : 0);
-    const first = DUEL_CHARS[(combo * 8) + Math.floor(Math.random() * 8)];
+    const first = DUEL_CHARS[(combo * per) + Math.floor(Math.random() * per)];
     let rest = '';
     for (let i = 0; i < 4; i++) rest += DUEL_CHARS[Math.floor(Math.random() * DUEL_CHARS.length)];
     return first + rest;
@@ -75,7 +84,7 @@ SHIM = r"""  /* =========================================================
     if (!/^[A-Z0-9]{5}$/.test(c)) return null;
     const i = DUEL_CHARS.indexOf(c.charAt(0));
     if (i < 0) return null;
-    const combo = i >> 3;
+    const combo = Math.floor(i / duelComboSpan());
     const scopeIdx = combo >> 1;
     const sc = EXAM_SCOPES[scopeIdx];
     if (!sc) return null;
