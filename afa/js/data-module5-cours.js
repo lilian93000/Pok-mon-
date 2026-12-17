@@ -4389,5 +4389,452 @@
           assurances de risque sont collectives.</p>
         </div>`
     }
+,
+    {
+      h: "L'assurance risque décès : structure de base et variantes",
+      html: `
+        <p>Trois familles de contrats composent cette leçon : l'<b>assurance risque
+        décès</b>, la <b>protection contre l'incapacité de gain</b>, et les <b>assurances
+        de capitaux et rentes de vieillesse</b>.</p>
+        <p>L'assurance risque décès est un produit qui a donné naissance à de nombreux
+        autres, mais toutes les variantes ont la même <b>structure de base</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Événement assuré</th><td>Le <b>décès de la personne assurée pendant la durée du contrat</b> d'assurance.</td></tr>
+          <tr><th>Prestation d'assurance</th><td>Versement de la prestation en espèces <b>définie dans les CGA et concrétisée dans la police</b>.</td></tr>
+          <tr><th>Destinataire</th><td>Le ou les <b>bénéficiaire(s)</b>.</td></tr>
+        </table></div>
+        <p>Les variations se répartissent sur <b>deux axes</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="2">Variantes quant au <b>nombre de personnes assurées</b></th><th colspan="2">Variantes quant à la <b>prestation d'assurance</b></th></tr>
+          <tr><td>Sur une tête</td><td>Sur deux têtes</td><td>Capital décès <b>constant</b></td><td>Capital décès <b>décroissant</b></td></tr>
+        </table></div>`
+    },
+    {
+      h: "Risque décès sur une tête ou sur deux têtes",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Sur une tête</th><th>Sur deux têtes</th></tr>
+          <tr><td><b>Est assuré</b></td><td>Une personne</td><td>Deux personnes</td></tr>
+          <tr><td><b>Événement assuré</b></td><td>Décès de la personne assurée</td><td><b>Décès de l'une d'entre elles</b></td></tr>
+          <tr><td><b>Bénéficiaire</b></td><td>La ou les personnes désignées dans la police</td><td>La ou les personnes désignées dans la police ; <b>en règle générale l'autre personne, qui reste en vie</b></td></tr>
+          <tr><td><b>Prestation</b></td><td colspan="2">La prestation en espèces inscrite dans la police</td></tr>
+          <tr>
+            <td><b>Champ d'application</b></td>
+            <td>Protection des personnes dont <b>l'assuré est le soutien financier</b>.<br>
+            <i>Une personne, soutien de famille, veut protéger les siens — son conjoint et
+            ses enfants non actifs — des conséquences économiques de son décès.</i></td>
+            <td><b>Deux personnes financièrement indépendantes l'une de l'autre</b> désirent
+            se protéger <b>mutuellement</b> des conséquences économiques du décès de l'une
+            d'entre elles.<br>
+            <i>Les personnes mariées ou vivant en union libre s'assurent mutuellement une
+            sécurité économique. Deux <b>associés en affaires</b> assurent la survie
+            financière de l'affaire qu'ils ont créée en commun.</i></td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>La logique de la distinction</h4>
+          <p><b>Une tête = une dépendance</b> : quelqu'un fait vivre d'autres personnes, et
+          on protège ces personnes. <b>Deux têtes = une réciprocité</b> : deux personnes
+          indépendantes se couvrent l'une l'autre, et c'est le survivant qui touche. C'est
+          la forme des couples à deux revenus et des associés.</p>
+        </div>`
+    },
+    {
+      h: "Capital constant ou capital décroissant",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Capital constant</th>
+            <td>La somme d'assurance <b>reste la même pendant toute la durée</b> de
+            l'assurance — d'où le terme. En cas de décès, la prestation est versée sous
+            forme de capital appelé <b>capital décès</b>.</td>
+          </tr>
+          <tr>
+            <th>Capital décroissant</th>
+            <td>Il est convenu à la conclusion du contrat que la somme d'assurance
+            <b>diminuera d'année en année d'un même montant</b>. Le capital décès qui échoit
+            au bénéficiaire se réduit d'autant <b>dès la fin de la première année</b>
+            d'assurance.</td>
+          </tr>
+        </table></div>
+        <p>Dans les <b>deux cas</b>, la participation aux excédents est en règle générale
+        redistribuée selon la <b>méthode de la réduction des primes</b> : la part allouée
+        est déduite de la prime de la période suivante.</p>
+        <div class="keybox"><h4>Laquelle conclure ? La question du besoin</h4>
+          <p>La réponse dépend du but que veut atteindre le preneur d'assurance :</p>
+          <ul>
+            <li>si le <b>besoin de fortune du bénéficiaire reste le même</b> pendant la
+            durée du contrat → <b>capital constant</b> ;</li>
+            <li>si son besoin <b>diminue régulièrement</b> → <b>capital décroissant</b>, ce
+            qui permet en outre d'<b>économiser sur les primes</b>.</li>
+          </ul>
+        </div>
+        <div class="keybox"><h4>Les deux exemples, et pourquoi ils s'opposent</h4>
+          <p><b>Capital constant — les époux Brand.</b> Deux enfants de 5 et 6 ans.
+          M. Brand est indépendant ; sa femme s'occupe du ménage et envisage un retour à la
+          vie professionnelle quand ils auront 12 ans. M. Brand veut protéger les siens
+          jusqu'à ce que ses enfants aient 25 ans. Le besoin de <b>Mme Brand</b> ne sera pas
+          de longue durée puisqu'elle va retravailler, mais celui des <b>enfants ira plutôt
+          croissant</b> selon les statistiques — d'où la nécessité d'un <b>capital
+          constant</b>.</p>
+          <p><b>Capital décroissant — M. et Mme Hess.</b> Tous deux actifs, ils achètent une
+          maison <b>500 000 fr.</b> et contractent une hypothèque de <b>350 000 fr.</b>
+          qu'ils comptent réduire à <b>200 000 fr. en 10 ans</b> — soit un amortissement de
+          <b>15 000 fr. par année</b>. Si l'un d'eux décède entre-temps, la charge risque de
+          devenir trop lourde pour le survivant. Ils optent donc pour une somme d'assurance
+          qui <b>décroîtra de 15 000 fr. par année</b>, exactement au rythme de la dette.</p>
+          <p><i>Vérification : (350 000 − 200 000) ÷ 10 = 15 000.</i> La leçon de méthode :
+          <b>la courbe de l'assurance épouse la courbe du besoin</b>.</p>
+        </div>`
+    },
+    {
+      h: "À qui s'adresse l'assurance risque décès",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Privés et personnes avec famille</th>
+            <td>
+              <ul>
+                <li><b>Salariés</b> : pour compléter la rente du 1<sup>er</sup> et du 2<sup>e</sup> pilier en faveur de la famille (conjoint et enfants).</li>
+                <li><b>Indépendants</b> : ils n'ont l'obligation de s'assurer <b>qu'au premier pilier</b>. L'assurance risque décès leur offre la possibilité d'étendre cette protection insuffisante pour leur famille.</li>
+                <li><b>Personnes non actives</b> : le décès d'un conjoint non actif peut également avoir des conséquences économiques, surtout lorsqu'il laisse des enfants en bas âge — le conjoint survivant doit faire face à des <b>dépenses supplémentaires pour les faire garder</b>.</li>
+                <li><b>Sûreté d'un prêt hypothécaire</b> contracté pour acquérir son propre logement : le capital décès garantit que le partenaire survivant pourra rembourser le prêt <b>sans être obligé de vendre</b> la maison ou l'appartement.</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Couple vivant en union libre</th>
+            <td>L'assurance risque décès est une sécurité pour les personnes vivant en union
+            libre. <b>Dans les assurances de risque pur, la clause bénéficiaire ne s'aligne
+            pas sur l'ordre prescrit par le droit successoral : les héritiers du défunt ne
+            peuvent donc pas contester le droit du partenaire à recevoir le capital
+            décès.</b></td>
+          </tr>
+          <tr>
+            <th>Associés en affaires</th>
+            <td>
+              <ul>
+                <li><b>Sûreté pour d'autres prêts</b> — par exemple un crédit bancaire pour l'entreprise. Le preneur de crédit conclut une assurance vie et la <b>donne en gage</b> à la banque : si le débiteur décède, la créance de la banque est couverte.</li>
+                <li><b>Sûreté pour des relations d'affaires à long terme</b> dans lesquelles le succès de l'affaire <b>repose sur la compétence de la personne assurée</b>. L'assurance compense les charges supplémentaires qu'occasionnerait son décès.</li>
+              </ul>
+            </td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Le point juridique le plus fort de la leçon</h4>
+          <p>Pour un couple en <b>union libre</b>, la clause bénéficiaire d'une assurance de
+          <b>risque pur</b> <b>échappe à l'ordre successoral</b>. Les héritiers légaux —
+          parents, frères et sœurs — <b>ne peuvent pas la contester</b>. C'est le seul
+          instrument qui met le concubin à l'abri de manière incontestable, là où un
+          testament resterait exposé aux réserves héréditaires.</p>
+        </div>`
+    },
+    {
+      h: "L'assurance pour incapacité de gain",
+      html: `
+        <p>Lorsqu'une personne perd sa capacité de gain, elle perd du même coup la
+        possibilité de gagner sa vie par ses propres moyens — et <b>sont également touchées
+        les personnes à l'entretien desquelles elle pourvoyait</b>.</p>
+        <p><b>L'événement assuré</b> est l'incapacité de gain découlant d'une <b>maladie ou
+        d'un accident</b>. Est réputé incapable de gain celui qui, <b>durablement ou pour
+        une durée indéterminée</b>, n'est plus en mesure de gagner sa vie avec l'activité
+        lucrative qu'il exerçait jusque-là <b>ni dans une autre profession</b>.</p>
+        <p><b>Le degré d'invalidité</b> est calculé <b>de la même manière que dans les
+        assurances sociales</b> : pour les personnes actives, on compare le revenu réalisé
+        avant l'invalidité avec celui que l'assuré est encore capable de gagner comme
+        invalide, et la différence constitue le degré ; pour les personnes non actives, on
+        évalue la perte de leur capacité à remplir les tâches qu'elles accomplissaient
+        jusque-là.</p>
+        <div class="keybox"><h4>Un barème différent de celui des assurances sociales</h4>
+          <p>L'échelonnement des rentes est défini dans les <b>CGA</b>, et le schéma est en
+          général le suivant :</p>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th>Degré d'invalidité</th><th>Rente</th></tr>
+            <tr><td>En dessous de <b>25 %</b></td><td>Pas de rente</td></tr>
+            <tr><td>Dès <b>25 %</b></td><td>Rente partielle, échelonnée selon le degré d'invalidité</td></tr>
+            <tr><td>Dès <b>66 %</b></td><td><b>Rente complète</b></td></tr>
+          </table></div>
+          <p><b>Ne pas confondre les trois barèmes</b> — c'est un piège d'examen presque
+          certain :</p>
+          <div class="tbl-wrap"><table class="tbl">
+            <tr><th>Régime</th><th>Seuil d'entrée</th><th>Rente entière dès</th></tr>
+            <tr><td><b>AI et PP</b></td><td>40 %</td><td>70 %</td></tr>
+            <tr><td><b>LAA</b></td><td>10 %</td><td>pas de palier — la rente suit le degré</td></tr>
+            <tr><td><b>Assurance vie privée</b> (CGA)</td><td><b>25 %</b></td><td><b>66 %</b></td></tr>
+          </table></div>
+        </div>
+        <p><b>La prestation</b> est servie sous forme de <b>rentes</b> dont la première
+        n'est versée qu'à la <b>fin du délai d'attente convenu</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Délai d'attente</th><td>Il <b>ne commence à courir qu'au moment où l'invalidité a été reconnue</b>. Il peut être <b>choisi librement</b> et est en général compris entre <b>3 et 24 mois</b>.</td></tr>
+          <tr><th>Durée</th><td>La durée maximale des versements dépend de la durée du contrat, qui s'éteint en général à l'<b>âge ordinaire de la retraite</b>. La rente cesse d'être versée avant lorsque l'assuré <b>retrouve sa capacité de gain</b> ou <b>décède</b>.</td></tr>
+          <tr><th>Paiement</th><td>Les rentes sont en principe versées <b>trimestriellement</b> ; d'autres modalités peuvent être convenues.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Exemple : M. Sali</h4>
+          <p>Il se met à son compte et conclut une assurance pour incapacité de gain afin de
+          compenser celle du <b>2<sup>e</sup> pilier auquel il n'a plus droit</b> dans sa
+          nouvelle situation.</p>
+          <ul>
+            <li>Estimant pouvoir financer par ses propres moyens les 12 premiers mois d'une
+            éventuelle perte de gain, il fixe un <b>délai d'attente de 12 mois</b> — ce qui
+            réduit sa prime.</li>
+            <li>Comme il a également conclu une prévoyance vieillesse, il fait <b>coïncider
+            la durée de l'assurance avec l'ouverture de son droit à la rente AVS</b>.</li>
+          </ul>
+          <p>Deux réglages, deux raisons : le délai d'attente s'ajuste à sa capacité
+          d'auto-financement, la durée à la prise de relais par l'AVS.</p>
+        </div>
+        <p><b>Champ d'application.</b> L'assurance pour incapacité de gain est un
+        <b>instrument très important pour les indépendants</b>, pour qui elle est le plus
+        souvent un complément nécessaire à la protection de base du 1<sup>er</sup> pilier.
+        Elle permet aux <b>salariés</b> de compléter les prestations d'invalidité des
+        1<sup>er</sup> et 2<sup>e</sup> piliers lorsqu'elles sont insuffisantes. Pour les
+        <b>personnes non actives</b>, elle compense les charges supplémentaires résultant de
+        leur invalidité — frais de garde, travaux que la personne doit faire faire contre
+        paiement.</p>
+        <p>Elle est aussi conclue <b>en complément</b> de la plupart des assurances vie
+        (assurance complémentaire ou additionnelle) : c'est l'assurance <b>« libération du
+        paiement des primes en cas d'incapacité de gain »</b>, qui paie les primes de
+        l'assurance vie et décharge ainsi le preneur d'un souci financier en cas
+        d'invalidité.</p>`
+    },
+    {
+      h: "Les assurances de capitaux : survie avec restitution et vie mixte",
+      html: `
+        <p>Les assurances de capitaux, ou <b>constitutives de capital</b>, sont des
+        assurances vie auxquelles est lié un <b>mode d'épargne</b>. Leur but principal est
+        la <b>constitution d'un capital</b> par le biais de l'épargne. Trois types :
+        <b>l'assurance en cas de survie avec restitution</b>, <b>l'assurance vie mixte</b>
+        et <b>l'assurance liée à un fonds</b>.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="2">1. L'assurance en cas de survie avec restitution</th></tr>
+          <tr><td colspan="2">C'est la <b>forme la plus simple</b> des assurances de capitaux : elle vise avant tout la constitution d'un capital. Les primes versées par l'assuré forment le capital, et elles sont calculées de façon à pouvoir financer la prestation convenue <b>avec l'intérêt technique</b>.</td></tr>
+          <tr><td><b>En cas de vie</b></td><td>L'assurance verse la <b>somme d'assurance</b> (capital en cas de vie) <b>et les éventuels excédents</b>.</td></tr>
+          <tr><td><b>En cas de décès</b></td><td>Les bénéficiaires reçoivent <b>au moins les primes d'épargne versées</b>, et en plus, selon les CGA, les <b>excédents et / ou les intérêts</b>.</td></tr>
+        </table></div>
+        <div class="keybox"><h4>Pourquoi la préférer à l'épargne bancaire</h4>
+          <p>Elle convient tout spécialement aux personnes qui <b>poursuivent un certain
+          objectif</b>. À la différence de l'épargne bancaire, les assurés ont ici
+          <b>l'obligation de payer régulièrement leurs primes</b> — une <b>discipline</b>
+          en général appréciée des épargnants, parce qu'elle <b>garantit que leur but sera
+          atteint</b>. C'est l'argument de vente décisif de ce produit : la contrainte est
+          la prestation.</p>
+        </div>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th colspan="2">2. L'assurance vie mixte</th></tr>
+          <tr><td colspan="2">Elle comprend une <b>composante épargne</b> et une <b>composante risque décès</b> — d'où son nom.</td></tr>
+          <tr><td><b>En cas de vie à la fin du contrat</b></td><td>L'assuré reçoit la <b>somme d'assurance convenue</b> (capital en cas de survie) et les <b>éventuelles parts d'excédents</b>.</td></tr>
+          <tr><td><b>En cas de décès avant la fin</b></td><td>Le <b>capital décès inscrit dans la police</b> et les éventuelles parts d'excédents sont versés <b>au bénéficiaire</b>.</td></tr>
+        </table></div>
+        <p>L'assurance vie mixte <b>combine les deux objectifs</b> : la <b>protection
+        financière des survivants</b> et la <b>prévoyance vieillesse</b>. Elle est très
+        prisée des familles, qui l'utilisent comme instrument de prévoyance dans le
+        3<sup>e</sup> pilier.</p>`
+    },
+    {
+      h: "L'assurance vie liée à un fonds",
+      html: `
+        <p>C'est également une <b>assurance mixte</b> : elle contient elle aussi une
+        composante épargne et une composante risque décès. En ce qui concerne la
+        <b>couverture du risque décès</b>, elle fonctionne <b>de la même manière</b> que
+        l'assurance mixte classique :</p>
+        <ul>
+          <li>en cas de décès de l'assuré avant la fin du contrat, le bénéficiaire reçoit
+          <b>en tout cas le capital décès convenu</b> ;</li>
+          <li>si, au décès de l'assuré, la <b>valeur des parts du fonds est supérieure au
+          capital décès</b>, le bénéficiaire reçoit la <b>contre-valeur des parts</b>.</li>
+        </ul>
+        <p><b>La particularité</b> réside dans le fait que la <b>réserve mathématique est
+        placée au profit de l'épargne</b> : le placement est foncièrement différent de celui
+        des assurances de capitaux traditionnelles.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Assurance de capitaux traditionnelle</th><th>Assurance vie liée à un fonds</th></tr>
+          <tr><td><b>Qui décide du placement</b></td><td>L'assureur encaisse la prime et la place <b>à ses risques et périls</b></td><td>Le <b>preneur d'assurance décide lui-même</b> comment sa prime d'épargne doit être placée</td></tr>
+          <tr><td><b>Ce qui est garanti</b></td><td>Un <b>montant minimal rémunéré au taux technique</b>, plus une part des éventuels excédents</td><td><b>Aucune somme garantie</b>, ou tout au plus un <b>faible montant</b></td></tr>
+          <tr><td><b>Qui porte le risque</b></td><td><b>L'assureur seul.</b> Le preneur n'assume aucunement ce risque</td><td><b>Le preneur.</b> Il joue un <b>rôle actif</b> dans le placement</td></tr>
+          <tr><td><b>À l'échéance, en cas de vie</b></td><td>La somme d'assurance et les excédents</td><td>La <b>contrepartie de ses parts de fonds au prix du marché</b></td></tr>
+        </table></div>
+        <p>L'assureur propose au preneur une <b>sélection de fonds de placement</b>
+        représentant différents risques sur le marché des capitaux. Il peut choisir ses
+        parts <b>en fonction du risque qu'il veut encourir</b> : s'il opte pour un fonds à
+        haut risque, son gain en capital sera plus élevé, mais il pourra aussi <b>essuyer
+        de lourdes pertes</b>. En règle générale, l'assuré peut <b>changer de fonds pendant
+        la durée du contrat</b>.</p>
+        <div class="keybox"><h4>Gagnant ou perdant</h4>
+          <p>En compensation de l'absence de garantie, l'assuré peut espérer une
+          intéressante plus-value <b>en cas de bonne tenue des marchés financiers</b>. Si
+          tel est le cas, il sera <b>gagnant</b> : il recevra un capital <b>plus élevé</b>
+          que celui auquel il aurait eu droit avec une assurance de capitaux traditionnelle.
+          <b>Dans le cas contraire, il sera perdant.</b> Le support ne l'édulcore pas —
+          et c'est exactement ce que la <b>feuille d'information de base</b> doit mentionner
+          sous « perte maximale sur le capital investi ».</p>
+        </div>
+        <div class="keybox"><h4>Les excédents : seulement deux sur trois</h4>
+          <p>Dans les assurances mixtes liées à un fonds, <b>il n'y a d'excédents que sur la
+          prime de risque et sur la prime de frais</b> — <b>pas sur la prime
+          d'épargne</b>, puisque celle-ci n'est plus rémunérée au taux technique mais placée
+          en fonds. Ces excédents sont en général <b>investis dans des parts de fonds</b>.
+          La récapitulation va plus loin encore : pour la prestation en cas de vie, « <b>il
+          n'y a pas de participation aux excédents</b> » — l'assuré reçoit la contre-valeur
+          des parts, et rien d'autre.</p>
+        </div>
+        <p><b>Utilisation.</b> Elle convient tout spécialement aux personnes qui désirent
+        assurer la libération du paiement des primes en cas d'incapacité de gain ou protéger
+        les survivants en cas de décès, <b>tout en étant prêtes à encourir plus de
+        risques</b> pour se constituer un capital.</p>`
+    },
+    {
+      h: "Les rentes de vieillesse : le mécanisme et ses quatre axes",
+      html: `
+        <p>Les rentes de vieillesse — plus communément appelées <b>rentes viagères</b> —
+        protègent l'assuré contre la <b>perte de gain au moment de la retraite</b>. Il en
+        existe de nombreuses variantes, mais leur fondement est toujours le même :</p>
+        <ul>
+          <li>le preneur d'assurance <b>achète</b> ses rentes de vieillesse : il doit
+          <b>fournir le capital</b> pour les financer ;</li>
+          <li>l'assureur encaisse ce capital — le <b>prix d'achat</b> — et l'affecte à la
+          <b>réserve mathématique</b> à partir de laquelle les rentes seront payées.</li>
+        </ul>
+        <p>Quatre axes de variation, <b>combinables entre eux</b> :</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>1. Début du versement</th><th>2. Durée du versement</th><th>3. Personnes assurées</th><th>4. Restitution</th></tr>
+          <tr>
+            <td>Rentes <b>immédiates</b><br>Rentes <b>différées</b></td>
+            <td>Rentes <b>viagères</b><br>Rentes <b>temporaires</b></td>
+            <td><b>Une</b> tête<br><b>Deux</b> têtes</td>
+            <td><b>Avec</b> restitution<br><b>Sans</b> restitution</td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>Un produit se décrit par ses quatre coordonnées</h4>
+          <p>« Une rente viagère différée sur deux têtes avec restitution » n'est pas un
+          jargon : c'est une position sur chacun des quatre axes. Pour répondre à une
+          question d'examen, il suffit de reconstruire les quatre réglages à partir du
+          besoin du client.</p>
+        </div>`
+    },
+    {
+      h: "Rentes immédiates et rentes différées",
+      html: `
+        <div class="tbl-wrap"><table class="tbl">
+          <tr>
+            <th>Rente de vieillesse immédiate</th>
+            <td>La rente est versée <b>immédiatement après la conclusion du contrat</b>. Le
+            preneur paie une <b>prime unique</b> : il verse en une seule fois le montant
+            nécessaire au financement. L'assureur l'utilise comme <b>capital de
+            couverture</b> à partir duquel il paiera les rentes <b>annuellement,
+            semestriellement, trimestriellement ou mensuellement</b> selon convention.<br>
+            <i>Le plus souvent conclues par les personnes qui vont <b>bientôt prendre leur
+            retraite légale</b> et qui ont les moyens de verser une prime unique. Ce capital
+            peut avoir été constitué au moyen d'une <b>assurance de capitaux dont l'échéance
+            coïncide avec le début de la retraite</b>.</i></td>
+          </tr>
+          <tr>
+            <th>Rente viagère différée</th>
+            <td>Il est convenu que les rentes ne commenceront à être versées qu'à <b>une
+            certaine date après la conclusion</b> du contrat.
+              <ul>
+                <li><b>Prime unique</b> : payée à la conclusion, l'assureur l'affecte directement à la réserve mathématique qu'il rémunère au taux technique.</li>
+                <li><b>Primes annuelles</b> : le preneur utilise le laps de temps entre le paiement de la prime et le premier versement de la rente — le <b>différé</b> — pour constituer le capital de couverture nécessaire. Ces primes sont également affectées à la réserve mathématique, elle aussi rémunérée au taux technique, et <b>l'assuré participe aux excédents</b>.</li>
+                <li>Les <b>deux modes de paiement peuvent être combinés</b>.</li>
+              </ul>
+              <i>Conclues la plupart du temps par les personnes qui doivent <b>tout d'abord
+              constituer un capital de couverture</b>.</i></td>
+          </tr>
+        </table></div>
+        <div class="keybox"><h4>La charnière entre les deux</h4>
+          <p>La rente <b>immédiate</b> suppose que le capital <b>existe déjà</b> — on
+          l'achète. La rente <b>différée</b> sert à <b>le constituer</b> pendant le différé.
+          Les deux s'enchaînent d'ailleurs naturellement : une assurance de capitaux qui
+          arrive à échéance à la retraite finance la prime unique d'une rente immédiate.</p>
+        </div>`
+    },
+    {
+      h: "Rente viagère ou temporaire, une ou deux têtes, avec ou sans restitution",
+      html: `
+        <p><b>Rente viagère et rente temporaire.</b> Les rentes de vieillesse payées aussi
+        longtemps que l'assuré reste en vie s'appellent <b>rentes viagères</b> : il les
+        reçoit <b>jusqu'à son décès</b>. Mais toutes les rentes de vieillesse ne sont pas
+        versées à vie — il est parfois judicieux d'en limiter la durée, et l'on conclut
+        alors des <b>assurances de rentes temporaires</b>.</p>
+        <ul>
+          <li>C'est le cas notamment lorsqu'en prévision d'une <b>retraite anticipée</b> on
+          veut se constituer un <b>pont financier</b> jusqu'à l'ouverture du droit aux
+          prestations AVS et PP.</li>
+          <li>Autre raison : l'allongement de l'espérance de vie a <b>fortement renchéri le
+          prix des rentes de vieillesse</b> — le capital à verser est bien plus élevé qu'il
+          y a 20 ans. Mais vivre plus longtemps signifie aussi profiter de la vie jusqu'à un
+          âge avancé : nombreuses sont les personnes qui <b>planifient une vie active
+          jusqu'à 80 ans</b>, projets de voyages compris. Encore faut-il pouvoir les
+          financer — et les rentes temporaires conclues pour cette tranche de vie leur
+          assurent un <b>revenu plus élevé</b> que la rente viagère.</li>
+        </ul>
+        <div class="keybox"><h4>Le raisonnement contre-intuitif à retenir</h4>
+          <p>À capital égal, <b>une rente temporaire est plus élevée qu'une rente
+          viagère</b> : le même capital est réparti sur moins d'années. D'où la stratégie
+          moderne — concentrer le revenu sur les années où l'on peut encore en profiter,
+          plutôt que de l'étaler jusqu'à 95 ans.</p>
+        </div>
+        <p><b>Rentes sur une et sur deux têtes.</b></p>
+        <ul>
+          <li>La rente <b>sur une tête</b> est versée jusqu'au <b>décès de la personne
+          assurée</b>.</li>
+          <li>La rente <b>sur deux têtes</b> est versée aussi longtemps qu'<b>une des deux
+          personnes assurées vit</b>. Il est aussi possible de prévoir dans le contrat que
+          la rente sera <b>réduite au premier décès</b>. Ce type de rentes convient bien aux
+          personnes <b>mariées ou vivant en union libre</b>.</li>
+        </ul>
+        <p><b>Rentes de vieillesse avec et sans droit de restitution.</b> La restitution
+        concerne le <b>capital restant</b>, c'est-à-dire la partie qui n'avait pas encore
+        été utilisée au décès de l'assuré.</p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th></th><th>Avec restitution</th><th>Sans restitution</th></tr>
+          <tr><td><b>Au décès</b></td><td>Le capital restant <b>échoit aux bénéficiaires ou aux héritiers</b>. La prestation est <b>d'autant plus faible que l'assuré vit longtemps</b>.</td><td>L'éventuel capital restant <b>n'est pas remboursé</b>.</td></tr>
+          <tr><td><b>Montant de la rente</b></td><td>Plus faible</td><td>Pour un <b>capital de départ identique</b>, la rente sera <b>un peu plus élevée</b></td></tr>
+          <tr><td><b>À qui elle convient</b></td><td>Aux personnes qui <b>ont des proches</b> — elles l'optent le plus souvent, <b>même au prix d'une rente moins élevée</b></td><td>Aux personnes qui <b>ne veulent pas désigner de bénéficiaires</b></td></tr>
+        </table></div>
+        <div class="keybox"><h4>Le prix de la restitution</h4>
+          <p>La restitution n'est pas gratuite : <b>elle se paie en rente plus basse</b>.
+          C'est un arbitrage pur entre « profiter du capital de son vivant » et « en laisser
+          à ses proches », et c'est la question de conseil à poser frontalement au
+          client.</p>
+        </div>`
+    }
+,
+    {
+      h: "Récapitulation des types de contrat",
+      html: `
+        <p>La synthèse reprend les quatre familles. Trois formulations y méritent d'être
+        relevées parce qu'elles précisent — ou nuancent — le corps de la leçon.</p>
+        <div class="keybox"><h4>1. Le délai d'attente de l'incapacité de gain</h4>
+          <p>La récapitulation écrit que la rente ne sera versée qu'à l'expiration du délai
+          d'attente, « <b>normalement 3 à 24 mois après la perte de la capacité de
+          gain</b> ». Le corps du cours disait que le délai <b>commence à courir au moment
+          où l'invalidité a été reconnue</b>. Les deux formulations ne disent pas tout à
+          fait la même chose — <b>retenez celle du corps</b>, qui est la plus précise : le
+          compteur part de la <b>reconnaissance</b> de l'invalidité, pas de la perte de
+          revenu.</p>
+        </div>
+        <div class="keybox"><h4>2. Jusqu'à quand court la rente d'incapacité de gain</h4>
+          <p>« La rente est versée <b>à vie</b> ou jusqu'à ce que l'assuré ait retrouvé sa
+          pleine capacité de gain, <b>mais au plus tard jusqu'à l'échéance du contrat</b>
+          — en général à l'âge de la retraite. » Les trois bornes à citer dans une réponse :
+          <b>guérison, décès, échéance du contrat</b>.</p>
+        </div>
+        <div class="keybox"><h4>3. Pas d'excédents en cas de vie dans l'assurance liée à un fonds</h4>
+          <p>« En cas de vie de l'assuré à la fin du contrat, l'assurance lui verse la
+          contre-valeur des parts de fonds placées selon ses indications. <b>Il n'y a pas de
+          participation aux excédents.</b> » C'est la différence la plus nette avec
+          l'assurance mixte classique, qui verse la somme d'assurance <b>plus</b> les parts
+          d'excédents.</p>
+        </div>
+        <p><b>Le tableau de synthèse des quatre familles :</b></p>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Famille</th><th>En cas de vie à l'échéance</th><th>En cas de décès avant l'échéance</th></tr>
+          <tr><td><b>Risque décès</b></td><td><b>Rien</b></td><td>Le capital décès, au bénéficiaire</td></tr>
+          <tr><td><b>Incapacité de gain</b></td><td>— <i>(rente pendant l'incapacité, après le délai d'attente)</i></td><td>— <i>(la rente cesse au décès)</i></td></tr>
+          <tr><td><b>Survie avec restitution</b></td><td>Somme d'assurance <b>+ excédents</b></td><td><b>Au moins les primes d'épargne versées</b>, plus selon CGA les excédents et / ou intérêts</td></tr>
+          <tr><td><b>Mixte</b></td><td>Somme d'assurance <b>+ excédents</b></td><td>Le <b>capital décès</b> de la police <b>+ excédents</b></td></tr>
+          <tr><td><b>Liée à un fonds</b></td><td>La <b>contre-valeur des parts</b>, <b>sans excédents</b></td><td>Le capital décès convenu <b>en tout cas</b> ; la contre-valeur des parts si elle est supérieure</td></tr>
+          <tr><td><b>Rente de vieillesse</b></td><td>La rente, dès la date convenue</td><td>Le capital restant <b>si</b> restitution convenue</td></tr>
+        </table></div>`
+    }
   ]);
 })();
