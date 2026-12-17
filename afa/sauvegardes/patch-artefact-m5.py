@@ -30,6 +30,113 @@ FICHIERS = [
     'data-module5-oral-questions.js',
 ]
 
+CSS_SECTIONS = '\n/* ——— Cours : sections repliables ———\n   Deux niveaux reposent sur details/summary. Sur la page Cours, les grands\n   thèmes — Industrie, Droit, Compliance, Non-vie, Vie — se déroulent sur\n   leurs thèmes numérotés. Dans un chapitre, chaque section se déroule à son\n   tour : sans cela, quarante sections font une page illisible. */\n.secbar { margin: 0 0 .9rem; }\ndetails.sec { border-top: 1px solid var(--line); }\ndetails.sec:first-of-type { border-top: 0; }\ndetails.sec > summary {\n  list-style: none; cursor: pointer;\n  display: flex; gap: .7rem; align-items: baseline;\n  padding: .85rem 0; font-weight: 640; font-size: 1.05rem; line-height: 1.35;\n}\ndetails.sec > summary::-webkit-details-marker { display: none; }\ndetails.sec > summary::after {\n  content: "›"; margin-left: auto; flex: none;\n  color: var(--ink-3); font-size: 1.3rem; line-height: 1;\n  transform: rotate(90deg); transform-origin: center;\n  transition: transform .15s;\n}\ndetails.sec[open] > summary::after { transform: rotate(-90deg); }\ndetails.sec > summary:hover .sect { color: var(--accent); }\n.secn {\n  flex: none; min-width: 1.75rem; height: 1.75rem; padding: 0 .4rem;\n  border-radius: 7px; background: var(--bg-soft); color: var(--ink-2);\n  font-size: .78rem; font-weight: 700;\n  display: inline-flex; align-items: center; justify-content: center;\n  align-self: flex-start;\n}\n.secbody { padding-bottom: .4rem; }\n.secbody > :first-child { margin-top: 0; }\n.secbody > :last-child { margin-bottom: .8rem; }\n.lesson details.sec h3 { border-top: 0; padding-top: 0; margin-top: 1.2rem; }\n\n/* Les grands thèmes de la page Cours : une carte par thème. */\ndetails.sec.theme {\n  background: var(--card); border: 1px solid var(--line);\n  border-radius: var(--radius); box-shadow: var(--shadow);\n  margin-bottom: .7rem; padding: 0 clamp(.9rem, 2vw, 1.3rem);\n}\ndetails.sec.theme > summary { padding: 1.05rem 0; align-items: center; }\ndetails.sec.theme[open] > summary { border-bottom: 1px solid var(--line); }\n.thicon {\n  flex: none; width: 44px; height: 44px; border-radius: 12px;\n  background: var(--bg-soft); display: grid; place-items: center; font-size: 1.35rem;\n}\n.tht { display: flex; flex-direction: column; gap: .1rem; min-width: 0; }\n.tht .sect { font-size: 1.15rem; font-weight: 700; }\n.thsub { font-weight: 500; }\ndetails.sec.theme .chaplist { padding: .9rem 0 1.1rem; }\n'
+
+GRANDS_THEMES_AVANT = r"""  function viewCoursIndex() {
+    return `
+      <h1>Cours</h1>
+      <p class="muted">Fiches synthétiques par chapitre, avec les points à retenir et les renvois aux articles de loi.</p>
+      ${MODULES.map(m => `
+        <h2 style="margin-top:2rem">${m.icon} ${esc(m.title)}</h2>
+        <div class="chaplist">
+          ${m.chapters.map((c, i) => `
+            <a class="chapitem" href="#/cours/${m.id}/${c.id}">
+              <span class="num">${i + 1}</span>
+              <span>
+                <span class="t">${esc(c.title)} ${Store.isRead(m.id, c.id) ? '<span class="tag green">lu</span>' : ''}</span><br>
+                <span class="d">${esc(c.resume)}</span>
+              </span>
+            </a>`).join('')}
+        </div>
+      `).join('')}
+    `;
+  }"""
+
+GRANDS_THEMES_APRES = r"""  function viewCoursIndex() {
+    // La page s'ouvre sur les grands thèmes — Industrie, Droit, Compliance,
+    // Non-vie, Vie. Chacun se déroule au clic sur ses thèmes numérotés.
+    // Tout afficher d'un bloc donnait une liste de plus de cinquante entrées.
+    return `
+      <h1>Cours</h1>
+      <p class="muted">Fiches synthétiques par chapitre, avec les points à retenir et les renvois aux articles de loi.</p>
+      <div class="row secbar">
+        <span class="muted small">${MODULES.length} grands thèmes</span>
+        <span class="spacer"></span>
+        <button class="btn ghost sm" id="secAll">Tout déplier</button>
+        <button class="btn ghost sm" id="secNone">Tout replier</button>
+      </div>
+      ${MODULES.map((m, k) => {
+        const lus = m.chapters.filter(c => Store.isRead(m.id, c.id)).length;
+        return `
+        <details class="sec theme"${k === 0 ? ' open' : ''}>
+          <summary>
+            <span class="thicon">${m.icon}</span>
+            <span class="tht">
+              <span class="sect">${esc(m.title)}</span>
+              <span class="thsub muted small">${m.chapters.length} thèmes · ${m.questions.length} questions${lus ? ' · ' + lus + ' lu' + (lus > 1 ? 's' : '') : ''}</span>
+            </span>
+          </summary>
+          <div class="chaplist">
+            ${m.chapters.map((c, i) => `
+              <a class="chapitem" href="#/cours/${m.id}/${c.id}">
+                <span class="num">${i + 1}</span>
+                <span>
+                  <span class="t">${esc(c.title)} ${Store.isRead(m.id, c.id) ? '<span class="tag green">lu</span>' : ''}</span><br>
+                  <span class="d">${esc(c.resume)}</span>
+                </span>
+              </a>`).join('')}
+          </div>
+        </details>`;
+      }).join('')}
+    `;
+  }"""
+
+CORPS_AVANT = r"""    // Les tableaux sont enveloppés pour rester lisibles sur mobile
+    const body = c.sections.map(s => `
+      <h3>${esc(s.h)}</h3>
+      ${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
+              .replace(/<\/table>/g, '</table></div>')}
+    `).join('');"""
+
+CORPS_APRES = r"""    // Chaque section est repliée : on voit d'abord la liste des titres, et le
+    // texte se déroule au clic. Un chapitre de quarante sections reste ainsi
+    // lisible d'un coup d'œil. Les tableaux sont enveloppés pour le mobile.
+    const body = c.sections.map((s, k) => `
+      <details class="sec"${k === 0 ? ' open' : ''}>
+        <summary><span class="secn">${k + 1}</span><span class="sect">${esc(s.h)}</span></summary>
+        <div class="secbody">${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
+              .replace(/<\/table>/g, '</table></div>')}</div>
+      </details>
+    `).join('');"""
+
+BARRE_AVANT = r"""      <h1>${esc(c.title)}</h1>
+      <div class="card lesson">
+        ${body}"""
+
+BARRE_APRES = r"""      <h1>${esc(c.title)}</h1>
+      ${c.sections.length > 1 ? `<div class="row secbar">
+        <span class="muted small">${c.sections.length} sections</span>
+        <span class="spacer"></span>
+        <button class="btn ghost sm" id="secAll">Tout déplier</button>
+        <button class="btn ghost sm" id="secNone">Tout replier</button>
+      </div>` : ''}
+      <div class="card lesson">
+        ${body}"""
+
+CABLAGE_AVANT = r"""  function wire(route) {
+    if (route[0] === 'session' && session && !session.done) wireSession();"""
+
+CABLAGE_APRES = r"""  function wire(route) {
+    if (route[0] === 'cours') {
+      const toutesSections = (ouvert) => document.querySelectorAll('details.sec')
+        .forEach(d => { d.open = ouvert; });
+      const bTout = document.getElementById('secAll');
+      if (bTout) bTout.onclick = () => toutesSections(true);
+      const bRien = document.getElementById('secNone');
+      if (bRien) bRien.onclick = () => toutesSections(false);
+    }
+    if (route[0] === 'session' && session && !session.done) wireSession();"""
+
 html = io.open(SRC, encoding='utf-8').read()
 avant = len(html)
 patchs = []
@@ -128,67 +235,41 @@ remplacer(
 )
 
 
-# ------------------------------------------------- 7. cours : sections repliables
-# Un chapitre de quarante sections faisait une page interminable. On replie
-# chaque section : la page s'ouvre sur la liste des titres, le texte se
-# déroule au clic, et deux boutons déplient ou replient tout.
+# ------------------------------------------------- 7. cours : deux niveaux repliables
+# La page Cours alignait les cinquante et quelques chapitres des cinq modules
+# d'un seul tenant, et un chapitre de quarante sections faisait une page
+# interminable. On replie les deux niveaux : la page s'ouvre sur les grands
+# thèmes, qui se déroulent sur leurs thèmes numérotés, et dans un chapitre
+# chaque section se déroule à son tour.
 
 remplacer(
     "feuille de style des sections repliables",
     ".lesson li { margin-bottom: .35em; }\n",
-    ".lesson li { margin-bottom: .35em; }\n" + '\n/* ——— Cours : sections repliables ———\n   Le chapitre s\'ouvre sur la liste de ses titres ; le texte se déroule au\n   clic. Sans cela, un chapitre de quarante sections fait une page illisible. */\n.secbar { margin: 0 0 .9rem; }\n.lesson details.sec { border-top: 1px solid var(--line); }\n.lesson details.sec:first-of-type { border-top: 0; }\n.lesson details.sec > summary {\n  list-style: none; cursor: pointer;\n  display: flex; gap: .7rem; align-items: baseline;\n  padding: .85rem 0; font-weight: 640; font-size: 1.05rem; line-height: 1.35;\n}\n.lesson details.sec > summary::-webkit-details-marker { display: none; }\n.lesson details.sec > summary::after {\n  content: "›"; margin-left: auto; flex: none;\n  color: var(--ink-3); font-size: 1.3rem; line-height: 1;\n  transform: rotate(90deg); transform-origin: center;\n  transition: transform .15s;\n}\n.lesson details.sec[open] > summary::after { transform: rotate(-90deg); }\n.lesson details.sec > summary:hover .sect { color: var(--accent); }\n.lesson .secn {\n  flex: none; min-width: 1.75rem; height: 1.75rem; padding: 0 .4rem;\n  border-radius: 7px; background: var(--bg-soft); color: var(--ink-2);\n  font-size: .78rem; font-weight: 700;\n  display: inline-flex; align-items: center; justify-content: center;\n  align-self: flex-start;\n}\n.lesson .secbody { padding-bottom: .4rem; }\n.lesson .secbody > :first-child { margin-top: 0; }\n.lesson .secbody > :last-child { margin-bottom: .8rem; }\n.lesson details.sec h3 { border-top: 0; padding-top: 0; margin-top: 1.2rem; }\n',
+    ".lesson li { margin-bottom: .35em; }\n" + CSS_SECTIONS,
+)
+
+remplacer(
+    "cours : grands thèmes repliables",
+    GRANDS_THEMES_AVANT,
+    GRANDS_THEMES_APRES,
 )
 
 remplacer(
     "cours : corps en sections repliables",
-    """    // Les tableaux sont enveloppés pour rester lisibles sur mobile
-    const body = c.sections.map(s => `
-      <h3>${esc(s.h)}</h3>
-      ${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
-              .replace(/<\\/table>/g, '</table></div>')}
-    `).join('');""",
-    """    // Chaque section est repliée : on voit d'abord la liste des titres, et le
-    // texte se déroule au clic. Un chapitre de quarante sections reste ainsi
-    // lisible d'un coup d'œil. Les tableaux sont enveloppés pour le mobile.
-    const body = c.sections.map((s, k) => `
-      <details class="sec"${k === 0 ? ' open' : ''}>
-        <summary><span class="secn">${k + 1}</span><span class="sect">${esc(s.h)}</span></summary>
-        <div class="secbody">${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
-              .replace(/<\\/table>/g, '</table></div>')}</div>
-      </details>
-    `).join('');""",
+    CORPS_AVANT,
+    CORPS_APRES,
 )
 
 remplacer(
     "cours : barre tout déplier / tout replier",
-    """      <h1>${esc(c.title)}</h1>
-      <div class="card lesson">
-        ${body}""",
-    """      <h1>${esc(c.title)}</h1>
-      ${c.sections.length > 1 ? `<div class="row secbar">
-        <span class="muted small">${c.sections.length} sections</span>
-        <span class="spacer"></span>
-        <button class="btn ghost sm" id="secAll">Tout déplier</button>
-        <button class="btn ghost sm" id="secNone">Tout replier</button>
-      </div>` : ''}
-      <div class="card lesson">
-        ${body}""",
+    BARRE_AVANT,
+    BARRE_APRES,
 )
 
 remplacer(
     "cours : câblage des deux boutons",
-    """  function wire(route) {
-    if (route[0] === 'session' && session && !session.done) wireSession();""",
-    """  function wire(route) {
-    if (route[0] === 'cours') {
-      const toutesSections = (ouvert) => document.querySelectorAll('.lesson details.sec')
-        .forEach(d => { d.open = ouvert; });
-      const bTout = document.getElementById('secAll');
-      if (bTout) bTout.onclick = () => toutesSections(true);
-      const bRien = document.getElementById('secNone');
-      if (bRien) bRien.onclick = () => toutesSections(false);
-    }
-    if (route[0] === 'session' && session && !session.done) wireSession();""",
+    CABLAGE_AVANT,
+    CABLAGE_APRES,
 )
 
 io.open(DST, 'w', encoding='utf-8').write(html)

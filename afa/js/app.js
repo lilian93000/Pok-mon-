@@ -303,22 +303,41 @@
   }
 
   function viewCoursIndex() {
+    // La page s'ouvre sur les grands thèmes — Industrie, Droit, Compliance,
+    // Non-vie, Vie. Chacun se déroule au clic sur ses thèmes numérotés.
+    // Tout afficher d'un bloc donnait une liste de plus de cinquante entrées.
     return `
       <h1>Cours</h1>
       <p class="muted">Fiches synthétiques par chapitre, avec les points à retenir et les renvois aux articles de loi.</p>
-      ${MODULES.map(m => `
-        <h2 style="margin-top:2rem">${m.icon} ${esc(m.title)}</h2>
-        <div class="chaplist">
-          ${m.chapters.map((c, i) => `
-            <a class="chapitem" href="#/cours/${m.id}/${c.id}">
-              <span class="num">${i + 1}</span>
-              <span>
-                <span class="t">${esc(c.title)} ${Store.isRead(m.id, c.id) ? '<span class="tag green">lu</span>' : ''}</span><br>
-                <span class="d">${esc(c.resume)}</span>
-              </span>
-            </a>`).join('')}
-        </div>
-      `).join('')}
+      <div class="row secbar">
+        <span class="muted small">${MODULES.length} grands thèmes</span>
+        <span class="spacer"></span>
+        <button class="btn ghost sm" id="secAll">Tout déplier</button>
+        <button class="btn ghost sm" id="secNone">Tout replier</button>
+      </div>
+      ${MODULES.map((m, k) => {
+        const lus = m.chapters.filter(c => Store.isRead(m.id, c.id)).length;
+        return `
+        <details class="sec theme"${k === 0 ? ' open' : ''}>
+          <summary>
+            <span class="thicon">${m.icon}</span>
+            <span class="tht">
+              <span class="sect">${esc(m.title)}</span>
+              <span class="thsub muted small">${m.chapters.length} thèmes · ${m.questions.length} questions${lus ? ' · ' + lus + ' lu' + (lus > 1 ? 's' : '') : ''}</span>
+            </span>
+          </summary>
+          <div class="chaplist">
+            ${m.chapters.map((c, i) => `
+              <a class="chapitem" href="#/cours/${m.id}/${c.id}">
+                <span class="num">${i + 1}</span>
+                <span>
+                  <span class="t">${esc(c.title)} ${Store.isRead(m.id, c.id) ? '<span class="tag green">lu</span>' : ''}</span><br>
+                  <span class="d">${esc(c.resume)}</span>
+                </span>
+              </a>`).join('')}
+          </div>
+        </details>`;
+      }).join('')}
     `;
   }
 
@@ -763,7 +782,7 @@
      ========================================================= */
   function wire(route) {
     if (route[0] === 'cours') {
-      const tout = (ouvert) => document.querySelectorAll('.lesson details.sec')
+      const tout = (ouvert) => document.querySelectorAll('details.sec')
         .forEach(d => { d.open = ouvert; });
       const a = document.getElementById('secAll'); if (a) a.onclick = () => tout(true);
       const n = document.getElementById('secNone'); if (n) n.onclick = () => tout(false);
