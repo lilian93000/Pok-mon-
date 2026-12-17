@@ -15,7 +15,17 @@
    choix multiple et tableaux d'attribution.
    ============================================================= */
 (function () {
-  const M = { id: 'm5', title: 'Vie et prévoyance', chapters: [], questions: [] };
+  const M = {
+    id: 'm5',
+    code: 'Module 5',
+    title: 'Vie et prévoyance',
+    subtitle: "Assurances sociales, les trois piliers, LAA et assurance vie individuelle",
+    parcours: 'Profil Vie',
+    icon: '💛',
+    color: 'amber',
+    chapters: [],
+    questions: []
+  };
 
   M.chapters = [
     { id: 'c1', title: 'Bases et réseau des assurances sociales',

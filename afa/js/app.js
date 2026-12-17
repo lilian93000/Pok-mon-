@@ -375,10 +375,10 @@
       <h1>${esc(c.title)}</h1>
       <div class="card lesson">
         ${body}
-        <div class="keybox">
+        ${(c.keypoints || []).length ? `<div class="keybox">
           <h4>À retenir</h4>
           <ul>${c.keypoints.map(k => `<li>${esc(k)}</li>`).join('')}</ul>
-        </div>
+        </div>` : ''}
       </div>
       <div class="row" style="margin-top:1.4rem">
         ${prev ? `<a class="btn" href="#/cours/${m.id}/${prev.id}">← ${esc(prev.title)}</a>` : ''}
