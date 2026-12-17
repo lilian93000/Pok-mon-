@@ -127,6 +127,70 @@ remplacer(
      pr\u00e9voyance&nbsp;; v\u00e9rifiez-les pour l'ann\u00e9e de votre examen. Seuls les textes l\u00e9gaux publi\u00e9s font foi.</p>""",
 )
 
+
+# ------------------------------------------------- 7. cours : sections repliables
+# Un chapitre de quarante sections faisait une page interminable. On replie
+# chaque section : la page s'ouvre sur la liste des titres, le texte se
+# déroule au clic, et deux boutons déplient ou replient tout.
+
+remplacer(
+    "feuille de style des sections repliables",
+    ".lesson li { margin-bottom: .35em; }\n",
+    ".lesson li { margin-bottom: .35em; }\n" + '\n/* ——— Cours : sections repliables ———\n   Le chapitre s\'ouvre sur la liste de ses titres ; le texte se déroule au\n   clic. Sans cela, un chapitre de quarante sections fait une page illisible. */\n.secbar { margin: 0 0 .9rem; }\n.lesson details.sec { border-top: 1px solid var(--line); }\n.lesson details.sec:first-of-type { border-top: 0; }\n.lesson details.sec > summary {\n  list-style: none; cursor: pointer;\n  display: flex; gap: .7rem; align-items: baseline;\n  padding: .85rem 0; font-weight: 640; font-size: 1.05rem; line-height: 1.35;\n}\n.lesson details.sec > summary::-webkit-details-marker { display: none; }\n.lesson details.sec > summary::after {\n  content: "›"; margin-left: auto; flex: none;\n  color: var(--ink-3); font-size: 1.3rem; line-height: 1;\n  transform: rotate(90deg); transform-origin: center;\n  transition: transform .15s;\n}\n.lesson details.sec[open] > summary::after { transform: rotate(-90deg); }\n.lesson details.sec > summary:hover .sect { color: var(--accent); }\n.lesson .secn {\n  flex: none; min-width: 1.75rem; height: 1.75rem; padding: 0 .4rem;\n  border-radius: 7px; background: var(--bg-soft); color: var(--ink-2);\n  font-size: .78rem; font-weight: 700;\n  display: inline-flex; align-items: center; justify-content: center;\n  align-self: flex-start;\n}\n.lesson .secbody { padding-bottom: .4rem; }\n.lesson .secbody > :first-child { margin-top: 0; }\n.lesson .secbody > :last-child { margin-bottom: .8rem; }\n.lesson details.sec h3 { border-top: 0; padding-top: 0; margin-top: 1.2rem; }\n',
+)
+
+remplacer(
+    "cours : corps en sections repliables",
+    """    // Les tableaux sont enveloppés pour rester lisibles sur mobile
+    const body = c.sections.map(s => `
+      <h3>${esc(s.h)}</h3>
+      ${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
+              .replace(/<\\/table>/g, '</table></div>')}
+    `).join('');""",
+    """    // Chaque section est repliée : on voit d'abord la liste des titres, et le
+    // texte se déroule au clic. Un chapitre de quarante sections reste ainsi
+    // lisible d'un coup d'œil. Les tableaux sont enveloppés pour le mobile.
+    const body = c.sections.map((s, k) => `
+      <details class="sec"${k === 0 ? ' open' : ''}>
+        <summary><span class="secn">${k + 1}</span><span class="sect">${esc(s.h)}</span></summary>
+        <div class="secbody">${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
+              .replace(/<\\/table>/g, '</table></div>')}</div>
+      </details>
+    `).join('');""",
+)
+
+remplacer(
+    "cours : barre tout déplier / tout replier",
+    """      <h1>${esc(c.title)}</h1>
+      <div class="card lesson">
+        ${body}""",
+    """      <h1>${esc(c.title)}</h1>
+      ${c.sections.length > 1 ? `<div class="row secbar">
+        <span class="muted small">${c.sections.length} sections</span>
+        <span class="spacer"></span>
+        <button class="btn ghost sm" id="secAll">Tout déplier</button>
+        <button class="btn ghost sm" id="secNone">Tout replier</button>
+      </div>` : ''}
+      <div class="card lesson">
+        ${body}""",
+)
+
+remplacer(
+    "cours : câblage des deux boutons",
+    """  function wire(route) {
+    if (route[0] === 'session' && session && !session.done) wireSession();""",
+    """  function wire(route) {
+    if (route[0] === 'cours') {
+      const toutesSections = (ouvert) => document.querySelectorAll('.lesson details.sec')
+        .forEach(d => { d.open = ouvert; });
+      const bTout = document.getElementById('secAll');
+      if (bTout) bTout.onclick = () => toutesSections(true);
+      const bRien = document.getElementById('secNone');
+      if (bRien) bRien.onclick = () => toutesSections(false);
+    }
+    if (route[0] === 'session' && session && !session.done) wireSession();""",
+)
+
 io.open(DST, 'w', encoding='utf-8').write(html)
 print("%d patch(s) appliqué(s) : %s" % (len(patchs), ", ".join(patchs)))
 print("%d octets → %d octets (+%d)" % (avant, len(html), len(html) - avant))

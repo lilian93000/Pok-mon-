@@ -361,11 +361,15 @@
     const prev = m.chapters[i - 1], next = m.chapters[i + 1];
     const nq = m.questions.filter(q => q.chap === cid).length;
 
-    // Les tableaux sont enveloppés pour rester lisibles sur mobile
-    const body = c.sections.map(s => `
-      <h3>${esc(s.h)}</h3>
-      ${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
-              .replace(/<\/table>/g, '</table></div>')}
+    // Chaque section est repliée : on voit d'abord la liste des titres, et le
+    // texte se déroule au clic. Un chapitre de quarante sections reste ainsi
+    // lisible d'un coup d'œil. Les tableaux sont enveloppés pour le mobile.
+    const body = c.sections.map((s, k) => `
+      <details class="sec"${k === 0 ? ' open' : ''}>
+        <summary><span class="secn">${k + 1}</span><span class="sect">${esc(s.h)}</span></summary>
+        <div class="secbody">${s.html.replace(/<table class="tbl">/g, '<div class="tbl-wrap"><table class="tbl">')
+              .replace(/<\/table>/g, '</table></div>')}</div>
+      </details>
     `).join('');
 
     return `
@@ -373,6 +377,12 @@
         <a href="#/cours">Cours</a> › <a href="#/cours/${m.id}">${esc(m.title)}</a> › chapitre ${i + 1}
       </div>
       <h1>${esc(c.title)}</h1>
+      ${c.sections.length > 1 ? `<div class="row secbar">
+        <span class="muted small">${c.sections.length} sections</span>
+        <span class="spacer"></span>
+        <button class="btn ghost sm" id="secAll">Tout déplier</button>
+        <button class="btn ghost sm" id="secNone">Tout replier</button>
+      </div>` : ''}
       <div class="card lesson">
         ${body}
         ${(c.keypoints || []).length ? `<div class="keybox">
@@ -752,6 +762,12 @@
      Comportements après rendu
      ========================================================= */
   function wire(route) {
+    if (route[0] === 'cours') {
+      const tout = (ouvert) => document.querySelectorAll('.lesson details.sec')
+        .forEach(d => { d.open = ouvert; });
+      const a = document.getElementById('secAll'); if (a) a.onclick = () => tout(true);
+      const n = document.getElementById('secNone'); if (n) n.onclick = () => tout(false);
+    }
     if (route[0] === 'session' && session && !session.done) wireSession();
     else if (route[0] === 'session' && session && session.done) wireResults();
     else if (route[0] === 'examen') {
