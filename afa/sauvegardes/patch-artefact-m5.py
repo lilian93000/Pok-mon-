@@ -86,6 +86,40 @@ remplacer(
     "<small>Entraînement — modules 1 à 5</small>",
 )
 
+# ------------------------------------------- 4. bandeau d'echeance retire
+remplacer(
+    "bandeau d'echeance supprime",
+    """<div class="deadline" id="deadline" role="status">
+  <span>\U0001f3af <b>Examen AFA \u00e0 passer avant le 14 d\u00e9cembre 2026</b></span>
+  <span class="dl-count" id="dlCount"></span>
+</div>
+<script>
+(function(){
+  try {
+    var end = new Date(2026, 11, 14, 0, 0, 0);
+    var now = new Date();
+    var d = Math.ceil((end - now) / 86400000);
+    var el = document.getElementById('dlCount');
+    el.textContent = d > 1 ? 'Plus que ' + d + ' jours' : d === 1 ? 'Dernier jour !' : '\u00c9ch\u00e9ance d\u00e9pass\u00e9e';
+  } catch (e) {}
+})();
+</script>
+
+""",
+    "",
+)
+
+# ----------------------------------------------------- 5. pied de page a jour
+remplacer(
+    "pied de page : annees 2026 et 2027",
+    """  <p>Support d'entra\u00eenement non officiel, \u00e0 but p\u00e9dagogique. Les valeurs chiffr\u00e9es (rentes, seuils, plafonds)
+     correspondent \u00e0 l'ann\u00e9e&nbsp;2026 et doivent \u00eatre v\u00e9rifi\u00e9es pour l'ann\u00e9e de votre examen.
+     Seuls les textes l\u00e9gaux publi\u00e9s font foi.</p>""",
+    """  <p>Support d'entra\u00eenement non officiel, \u00e0 but p\u00e9dagogique. Les valeurs chiffr\u00e9es (rentes, seuils, plafonds)
+     sont celles de&nbsp;<b>2026</b> pour les modules de base et de&nbsp;<b>2027</b> pour le module Vie et
+     pr\u00e9voyance&nbsp;; v\u00e9rifiez-les pour l'ann\u00e9e de votre examen. Seuls les textes l\u00e9gaux publi\u00e9s font foi.</p>""",
+)
+
 io.open(DST, 'w', encoding='utf-8').write(html)
 print("%d patch(s) appliqué(s) : %s" % (len(patchs), ", ".join(patchs)))
 print("%d octets → %d octets (+%d)" % (avant, len(html), len(html) - avant))

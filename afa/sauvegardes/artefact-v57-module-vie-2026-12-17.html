@@ -444,28 +444,12 @@ input:focus, select:focus, .btn:focus-visible, .choice:focus-visible, .chip:focu
   <button id="burger" class="icon-btn burger" aria-label="Menu">☰</button>
 </header>
 
-<div class="deadline" id="deadline" role="status">
-  <span>🎯 <b>Examen AFA à passer avant le 14 décembre 2026</b></span>
-  <span class="dl-count" id="dlCount"></span>
-</div>
-<script>
-(function(){
-  try {
-    var end = new Date(2026, 11, 14, 0, 0, 0);
-    var now = new Date();
-    var d = Math.ceil((end - now) / 86400000);
-    var el = document.getElementById('dlCount');
-    el.textContent = d > 1 ? 'Plus que ' + d + ' jours' : d === 1 ? 'Dernier jour !' : 'Échéance dépassée';
-  } catch (e) {}
-})();
-</script>
-
 <main id="app" class="app"></main>
 
 <footer class="footer">
   <p>Support d'entraînement non officiel, à but pédagogique. Les valeurs chiffrées (rentes, seuils, plafonds)
-     correspondent à l'année&nbsp;2026 et doivent être vérifiées pour l'année de votre examen.
-     Seuls les textes légaux publiés font foi.</p>
+     sont celles de&nbsp;<b>2026</b> pour les modules de base et de&nbsp;<b>2027</b> pour le module Vie et
+     prévoyance&nbsp;; vérifiez-les pour l'année de votre examen. Seuls les textes légaux publiés font foi.</p>
 </footer>
 <!-- Module 3 (profil Non-Vie) mis en veille : le parcours en cours porte sur les
      Circles Lancement et Base. Pour le réactiver, remettre ces cinq lignes —
