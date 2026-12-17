@@ -21,6 +21,7 @@ FICHIERS = [
     'data-module5-cours-risques.js',
     'data-module5-apretenir.js',
     'data-module5-questions2.js',
+    'data-module5-questions3.js',
 ]
 
 html = io.open(SRC, encoding='utf-8').read()

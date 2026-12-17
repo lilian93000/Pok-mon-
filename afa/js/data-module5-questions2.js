@@ -595,7 +595,7 @@
       id: 'v425', chap: 'c4', type: 'single', pts: 2, cx: 'Moyenne',
       ctx: "M. Gross gagne 25 000 fr. par an — plus que le seuil d'entrée, moins que la rente AVS maximale annuelle.",
       theme: 'LPP, salaire coordonné minimal',
-      q: "Quel est son salaire coordonné en 2027 ?",
+      q: "Quel est le salaire coordonné de M. Gross en 2027 ?",
       choices: ["3 840 fr.", "0 fr.", "25 000 fr.", "Il n'est pas assuré"],
       answer: [0],
       explain: "C'est le troisième cas de calcul. Retrancher la déduction de coordination de 26 880 fr. donnerait un résultat négatif ; la LPP fixe donc un plancher égal à 1/8 de la rente maximale annuelle, soit 3 840 fr."
