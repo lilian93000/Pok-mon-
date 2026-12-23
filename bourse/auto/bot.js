@@ -20,7 +20,10 @@ async function quote(sym) {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const m = (await res.json())?.chart?.result?.[0]?.meta;
       if (!(m?.regularMarketPrice > 0)) throw new Error("vide");
-      const prev = m.chartPreviousClose ?? m.previousClose;
+      const per = m.currentTradingPeriod?.regular, sec = Date.now() / 1000;
+      // Hors séance, Yahoo mélange parfois deux jours sur les indices : pas de variation affichée.
+      const mixed = sym.startsWith("^") && !(sec >= per?.start && sec < per?.end);
+      const prev = mixed ? null : m.chartPreviousClose ?? m.previousClose;
       return {
         p: m.regularMarketPrice, chg: prev > 0 ? Math.round((m.regularMarketPrice / prev - 1) * 1e4) / 100 : null,
         t: m.regularMarketTime, start: m.currentTradingPeriod?.regular?.start, end: m.currentTradingPeriod?.regular?.end,
