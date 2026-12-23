@@ -25,7 +25,7 @@ jobs:
           node-version: 20
       - name: Suivi des cours et décisions
         run: node bourse/auto/bot.js
-      - name: Deuxième portefeuille (actions les plus fortes)
+      - name: Portefeuilles à tri mensuel (actions fortes, bonnes surprises)
         if: always()
         run: node bourse/auto/bot-momentum.js
       - name: Enregistrement
@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "oracle-bourse[bot]"
           git config user.email "oracle-bourse[bot]@users.noreply.github.com"
-          git add bourse/data/bot.json bourse/data/bot-momentum.json
+          git add bourse/data/bot*.json
           git diff --cached --quiet && exit 0
           git commit -m "🤖 Bot $(date -u +'%Y-%m-%d %H:%M')"
           for i in 1 2 3; do
