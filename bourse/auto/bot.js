@@ -57,8 +57,20 @@ function candidatesOf(latest) {
     const r = latest.results.find((x) => x.symbol === p.symbol);
     out.push({
       symbol: p.symbol, name: p.name, kind, score: p.score, liq: p.dollarVol, earn: r?.extra?.earningsInDays ?? null,
-      tech: p.technical, mom: p.momentum, fund: p.fundamental, sent: p.sentiment,
+      tech: p.technical, mom: p.momentum, fund: p.fundamental, sent: p.sentiment, rs: r?.rs?.score ?? null,
     });
+  }
+  return out;
+}
+
+/** 24 titres les mieux notés (picks d'abord), pour l'affichage des signaux. */
+function signalsOf(latest, candidates) {
+  const out = candidates.map(({ symbol, score, tech, mom, fund, sent, rs }) => ({ symbol, score, tech, mom, fund, sent, rs }));
+  for (const r of latest.results) {
+    if (out.length >= 24) break;
+    if (out.some((x) => x.symbol === r.symbol)) continue;
+    const v = (k) => (r.pillars?.[k]?.score != null ? Math.round(r.pillars[k].score) : null);
+    out.push({ symbol: r.symbol, score: Math.round(r.score), tech: v("technical"), mom: v("momentum"), fund: v("fundamental"), sent: v("sentiment"), rs: r.rs?.score ?? null });
   }
   return out;
 }
@@ -92,9 +104,9 @@ async function main() {
   fs.writeFileSync(FILE, JSON.stringify({
     generatedAt: now, open, analysisAt: latest.generatedAt, regime: latest.regime, rules: Core.RULES,
     summary: Core.summary(st), quotes: Object.fromEntries(Object.entries(quotes).map(([s, q]) => [s, { p: q.p, chg: q.chg }])),
-    candidates, state: st,
+    candidates, signals: signalsOf(latest, candidates), scanned: latest.scanned, state: st,
   }));
   console.log(open ? "Séance ouverte" : "Séance fermée : aucun ordre", Core.summary(st), `positions ${buys}→${st.positions.length}, ventes +${st.trades.length - sells}`);
 }
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { isOpen, candidatesOf, quote, splits };
+module.exports = { signalsOf, isOpen, candidatesOf, quote, splits };
