@@ -98,7 +98,7 @@ async function run(kind) {
   const S = STRATS[kind], FILE = path.join(__dirname, "..", "data", S.file);
   const old = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, "utf8")) : null, now = new Date().toISOString();
   const bench = await quote("^GSPC"); if (!bench) throw new Error("S&P 500 indisponible — rien n'est modifié.");
-  const st = old?.state || Core.newState(now, bench.p), open = isOpen(bench, Date.now() / 1000), month = now.slice(0, 7);
+  const st = old?.state ? Core.rescale(old.state, old.rules.capital) : Core.newState(now, bench.p), open = isOpen(bench, Date.now() / 1000), month = now.slice(0, 7);
   const quotes = { "^GSPC": bench }, prices = {};
   const fetchQ = async (s) => { const q = await quote(s); if (q) { quotes[s] = q; if (Date.now() / 1000 - q.t < 45 * 60) prices[s] = q.p; } };
   await pool(st.positions.map((p) => p.symbol), 5, fetchQ);
