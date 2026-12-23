@@ -4,6 +4,8 @@
 # GitHub limite un travail à 6 h : après 5 h 30, le bot se relance lui-même si la séance continue.
 set -u
 BRANCH="${GITHUB_REF_NAME:?}"; TICK="${TICK:-300}"; SAVE="${SAVE:-600}"; MAX="${MAX:-19800}"
+# Sécurité : hors GitHub Actions, refuse de tourner sur le vrai dépôt.
+if [ -z "${GITHUB_ACTIONS:-}" ] && ! [ -d "$(git remote get-url origin)" ]; then echo "Essai refusé : ce n'est pas une copie locale."; exit 2; fi
 DIR="$(cd "$(dirname "$0")" && pwd)"; DATA="$DIR/../data"
 
 field() { node -e 'const d=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(process.argv[2]=="open"?d.open:d.state.positions.length+"/"+d.state.trades.length)' "$DATA/$1" "$2" 2>/dev/null; }
