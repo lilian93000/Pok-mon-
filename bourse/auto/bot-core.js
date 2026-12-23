@@ -111,6 +111,8 @@ function mark(st, now, benchPrice) {
   st.maxDD = Math.min(st.maxDD, (eq / st.peak - 1) * 100);
   const by = { vague: 0, moat: 0, explosif: 0 };
   for (const p of st.positions) by[p.kind] = (by[p.kind] || 0) + p.qty * p.last;
+  // Courbe : un point par heure (le dernier relevé de l'heure) ; la pire baisse, elle, compte chaque relevé.
+  if (st.equity.length > 1 && st.equity.at(-1).t.slice(0, 13) === now.slice(0, 13)) st.equity.pop();
   st.equity.push({
     t: now, v: r2(eq), b: st.benchStart ? r2(RULES.capital * st.bench / st.benchStart) : null,
     cash: r2(st.cash),
