@@ -101,7 +101,11 @@ function step(st, { now, prices, candidates, regimeUp, benchPrice }) {
 
 /** Valorise le portefeuille et ajoute un relevé à la courbe. */
 function mark(st, now, benchPrice) {
-  if (benchPrice > 0) { st.bench = benchPrice; st.benchStart ??= benchPrice; }
+  if (benchPrice > 0) {
+    // Départ de la comparaison = premier relevé en séance (hors séance, le cours de l'indice n'est pas fiable).
+    if (!st.equity.length) st.benchStart = benchPrice;
+    st.bench = benchPrice; st.benchStart ??= benchPrice;
+  }
   const eq = equityOf(st);
   st.peak = Math.max(st.peak, eq);
   st.maxDD = Math.min(st.maxDD, (eq / st.peak - 1) * 100);
