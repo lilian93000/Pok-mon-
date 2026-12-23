@@ -1,88 +1,91 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Oracle Bot</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap">
 <style>
-/* Écran unique : gros chiffre, courbe + réseau de signaux, modules, puis positions et journal */
-:root{--bg:#050605;--line:#1d221e;--fg:#e9eee9;--dim:#8a948c;--green:#7df59a;--violet:#8d5cff;--blue:#6cc8ff;--amber:#ffc53d;--red:#ff5a4f;color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.5 'JetBrains Mono',ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
-.w{max-width:1180px;margin:auto;padding:14px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
-.dim{color:var(--dim)}.g{color:var(--green)}.r{color:var(--red)}
-header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
-header b{font-size:15px}.pill{border:1px solid currentColor;border-radius:99px;padding:2px 10px;font-size:11px}
-a{color:var(--dim)}
-.hero{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end;margin:18px 0 14px}
-.eq{border-left:3px solid var(--green);padding-left:12px}.eq strong{display:block;font-size:clamp(38px,9vw,60px);line-height:1.1;font-weight:800;color:var(--green)}
-.eq.neg{border-color:var(--red)}.eq.neg strong{color:var(--red)}
-.kv{display:grid;grid-template-columns:auto auto;gap:2px 24px}.kv span:nth-child(even){text-align:right;font-weight:600}
-.tape{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:7px 0}
-.tape div{display:inline-block;animation:t 60s linear infinite}.tape span{margin-right:26px}@keyframes t{to{transform:translateX(-50%)}}
+/* Panneau unique à la « alpha engine » : hero, bandeau, ligne d'infos, courbe | réseau | compteur, puis 3 blocs */
+:root{--bg:#050605;--line:#191d1a;--fg:#f1f4f1;--dim:#858d86;--green:#86f59f;--violet:#8a4dff;--blue:#6fd0ff;--amber:#ffc42e;--red:#ff4b45;--sky:#79b4ff;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:#000;color:var(--fg);font:14px/1.5 'JetBrains Mono',ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+#app{max-width:1500px;margin:auto;padding:14px max(12px,env(safe-area-inset-right)) 40px max(12px,env(safe-area-inset-left))}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:26px 30px 30px;overflow:hidden}
+.d{color:var(--dim)}.g{color:var(--green)}.r{color:var(--red)}b{font-weight:700}
+.lab{font-size:12px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap}
+h1{font-size:19px;margin:0;font-weight:800;display:flex;gap:10px;align-items:center;flex-wrap:wrap}h1 span{font-weight:400;color:var(--dim)}
+.pill{font-size:12px;font-weight:700;letter-spacing:.05em;border:1px solid;border-radius:99px;padding:3px 13px;white-space:nowrap;margin-left:12px}.pill.g{background:#0c2614}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:22px 40px;flex-wrap:wrap;margin:34px 0 26px}
+.eq{border-left:4px solid var(--c);padding-left:20px}.eq strong{display:block;font-size:clamp(44px,5.6vw,70px);font-weight:800;line-height:1.12;color:var(--c);text-shadow:0 0 26px color-mix(in srgb,var(--c) 35%,transparent)}
+.bench{width:min(560px,100%)}.bench p,.tel p{margin:0;display:flex;justify-content:space-between;gap:16px}.bench p{font-size:17px}
+.tape{overflow:hidden;white-space:nowrap;margin:0 -30px;padding:8px 0;color:var(--dim)}.tape div{display:inline-block;animation:t 70s linear infinite}.tape span{margin-right:44px}@keyframes t{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.tape{overflow-x:auto}.tape div{animation:none}}
-.row{display:grid;gap:26px 34px;margin-top:22px}.c2{grid-template-columns:1.25fr 1fr}.c3{grid-template-columns:1fr 1.25fr 1fr}
-.row>section{min-width:0}@media(max-width:820px){.c2,.c3{grid-template-columns:1fr}}
-h2{font-size:13px;margin:0 0 2px;font-weight:600}h2+p{margin:0 0 10px;color:var(--dim);font-size:12px}
-svg{display:block;width:100%;height:auto}svg text{font-family:inherit;fill:var(--dim)}
-button{font:inherit;font-size:12px;background:none;color:var(--dim);border:1px solid var(--line);border-radius:6px;padding:5px 10px;margin-right:6px;cursor:pointer}
-button[aria-pressed=true]{color:var(--fg);border-color:var(--dim)}button:focus-visible,a:focus-visible{outline:2px solid var(--blue)}
-.mod{margin-bottom:11px}.mod div{display:flex;justify-content:space-between}.mod i{display:block;height:3px;margin-top:3px;background:var(--line)}.mod i u{display:block;height:100%}
-.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11px;margin-top:6px}.leg i{display:inline-block;width:9px;height:9px;margin-right:5px}
-.x{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:7px 12px 7px 0;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-td:first-child,th:first-child,td.l,th.l{text-align:left}th{color:var(--dim);font-weight:400;font-size:11px}
-@media(max-width:520px){.sm{display:none}td,th{padding-right:8px}button{padding:5px 7px}}
-</style></head><body><div class="w" id="app"><p>Chargement du bot…</p></div>
+.stats{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;margin:18px 0 26px}
+.mid{display:grid;grid-template-columns:1.18fr 1.2fr auto;gap:30px;align-items:center}.mid>*,.low>*{min-width:0}
+.ch{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.cnt{text-align:right}.cnt strong{display:block;font-size:26px;line-height:1.2}.cnt .lab+strong{margin-top:0}
+.low{display:grid;grid-template-columns:1fr 1.25fr 1.05fr;gap:44px;margin-top:34px;align-items:start}
+.mod{margin-top:9px}.mod div{display:flex;justify-content:space-between;font-weight:700;text-transform:uppercase;font-size:13px}.mod i{display:block;height:3px;border-radius:3px;margin-top:3px;background:#161a17}.mod u{display:block;height:3px;border-radius:3px;box-shadow:0 0 9px currentColor;background:currentColor}
+.tel p{padding:5px 0}.tel b{text-align:right}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{font-family:inherit}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+button{font:inherit;font-size:13px;background:var(--bg);color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:7px 15px;cursor:pointer}button[aria-pressed=true]{color:var(--fg);border-color:var(--dim)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--blue)}
+.more{margin:30px 6px 0}.more h2{font-size:15px;margin:30px 0 4px}.more p{margin:0 0 8px;color:var(--dim);max-width:90ch}
+.x{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:8px 14px 8px 0;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}td:first-child,th:first-child,.l{text-align:left!important}th{color:var(--dim);font-weight:400;font-size:12px}a{color:var(--dim)}
+@media(max-width:860px){.panel{padding:18px 16px 22px;border-radius:18px}.tape{margin:0 -16px}.hero{margin:22px 0 16px}.bench p{font-size:15px}.mid,.low{grid-template-columns:1fr;gap:26px}.cnt{display:flex;justify-content:space-around;text-align:center}.cnt div{display:flex;flex-direction:column-reverse}.pill{margin-left:8px}h1{font-size:16px}.stats{display:grid;grid-template-columns:1fr 1fr}.stats span:nth-child(even){text-align:right}td,th{padding-right:10px}td:first-child{white-space:normal}.mid section:first-child text{font-size:23px}.mid section:nth-child(2) text{font-size:18px}.stats{font-size:11px;letter-spacing:.02em}nav{gap:6px}button{padding:7px 10px;font-size:12px}}
+</style></head><body><div id="app"><p>Chargement du bot…</p></div>
 <script>
 const $=(s)=>document.querySelector(s),E=(s)=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const n=(x,d=2)=>x==null?"–":Number(x).toLocaleString("fr-FR",{minimumFractionDigits:d,maximumFractionDigits:d});
-const sg=(x,d=2,u=" %")=>x==null?"–":(x>0?"+":x<0?"−":"")+n(Math.abs(x),d)+u,cl=(x)=>x>0?"g":x<0?"r":"dim";
+const sg=(x,d=2,u=" %")=>x==null?"–":(x>0?"+":x<0?"−":"")+n(Math.abs(x),d)+u,cl=(x)=>x>0?"g":x<0?"r":"",ar=(x)=>x>0?" ▲":x<0?" ▼":"";
 const dt=(t,h)=>new Date(t).toLocaleString("fr-FR",h?{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}:{day:"numeric",month:"short"});
-const KIND={surprise:"Bonne surprise",momentum:"Forte sur 12 mois",vague:"Avant la vague",moat:"Moat",explosif:"Explosif"},SIG=[["tech","Technique","--green"],["mom","Momentum","--violet"],["fund","Fondamental","--blue"],["sent","Actualité","--amber"]];
-const NM={"^GSPC":"S&P 500","^VIX":"VIX","^TNX":"Taux 10 ans"};
-let B,B1,B2,B3,R,view=null,who=1;
-function curve(pts,cap){
-  const W=600,H=250,L=8,T=14,bt=26,rg=54;if(pts.length<2)return `<svg viewBox="0 0 600 120"><text x="300" y="62" text-anchor="middle" font-size="14">La courbe apparaîtra après deux relevés en séance.</text></svg>`;
-  const all=pts.flatMap(p=>[p.v,p.b]).filter(x=>x!=null).concat(cap);let lo=Math.min(...all),hi=Math.max(...all);const pad=(hi-lo||cap*.02)*.1;lo-=pad;hi+=pad;
-  const t0=+new Date(pts[0].t),t1=+new Date(pts.at(-1).t),X=p=>L+(new Date(p.t)-t0)/(t1-t0)*(W-L-rg),Y=v=>T+(hi-v)/(hi-lo)*(H-T-bt);
-  const ln=k=>pts.filter(p=>p[k]!=null).map((p,i)=>(i?"L":"M")+X(p).toFixed(1)+" "+Y(p[k]).toFixed(1)).join("");
-  const z=pts.at(-1),c=z.v>=cap?"var(--green)":"var(--red)";let ly=Y(z.v)+4,by=z.b!=null?Y(z.b)+4:null;if(by!=null&&Math.abs(ly-by)<14){by=ly+(by>ly?14:-14)}
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Valeur du portefeuille"><defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${c}" stop-opacity=".32"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs>
-  <path d="M${L} ${Y(cap)}H${W-rg}" stroke="var(--dim)" stroke-dasharray="2 5" fill="none"/><path d="${ln("v")}L${X(z)} ${H-bt}L${L} ${H-bt}Z" fill="url(#f)"/>
-  <path d="${ln("b")}" fill="none" stroke="var(--dim)" stroke-width="1.5"/><path d="${ln("v")}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="${X(z)}" cy="${Y(z.v)}" r="4" fill="var(--fg)"/>
-  <text x="${W-rg+8}" y="${ly}" font-size="12" style="fill:${c}">${n(z.v,0)} $</text>${by!=null?`<text x="${W-rg+8}" y="${by}" font-size="11">S&amp;P ${n(z.b,0)}</text>`:""}
-  <text x="${L}" y="${H-6}" font-size="11">${dt(pts[0].t)}</text><text x="${W-rg}" y="${H-6}" font-size="11" text-anchor="end">${dt(z.t)}</text></svg>`}
-const avg=(k)=>{const a=B.candidates.map(c=>c[k]).filter(x=>x!=null);return a.length?Math.round(a.reduce((s,x)=>s+x,0)/a.length):null};
-function net(){
-  const up=B.regime?.up,ex=B.summary.exposurePct,N=[[210,30,avg("tech"),"Technique","--green"],[345,92,avg("mom"),"Momentum","--violet"],[75,92,avg("sent"),"Actualité","--amber"],[95,212,avg("fund"),"Fondamental","--blue"],[325,212,up?"OK":"!","Marché","--red"]];
-  return `<svg viewBox="0 0 420 270" role="img" aria-label="Signaux lus par le bot">${N.map(([x,y,,,c])=>`<path d="M210 145L${x} ${y}" stroke="var(${c})" stroke-dasharray="3 5" opacity=".6"/>`).join("")}
-  <circle cx="210" cy="145" r="40" fill="var(--bg)" stroke="var(--fg)" stroke-width="2"/><text x="210" y="143" text-anchor="middle" font-size="13" style="fill:var(--fg)">BOT</text><text x="210" y="158" text-anchor="middle" font-size="10">${ex} %</text><text x="210" y="171" text-anchor="middle" font-size="9">investi</text>
-  ${N.map(([x,y,v,l,c])=>{if(l=="Marché"&&up)c="--green";return `<circle cx="${x}" cy="${y}" r="23" fill="var(--bg)" stroke="var(${c})" stroke-width="2"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" style="fill:var(${c})">${v??"–"}</text><text x="${x}" y="${y+38}" text-anchor="middle" font-size="11" style="fill:var(--fg);stroke:var(--bg);stroke-width:5;paint-order:stroke">${l}</text>`}).join("")}</svg>`}
-function bars(){
-  const c=[...B.candidates].sort((a,b)=>b.score-a.score),W=480,H=190,w=W/c.length;
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Signaux par action">${c.map((d,i)=>{let y=145;return SIG.map(([k,,col])=>{const h=(d[k]||0)/400*138;y-=h;return `<rect x="${i*w+2}" y="${y}" width="${w-4}" height="${Math.max(0,h-1.5)}" fill="var(${col})"/>`}).join("")+`<text transform="translate(${i*w+w/2+4} 185)rotate(-90)" font-size="10">${E(d.symbol)}</text>`}).join("")}</svg>`}
-const pickB=()=>[,B1,B2,B3][who];
-function strong(){const p=[...B.state.positions].sort((a,b)=>who==3?a.rank-b.rank:b.mom-a.mom).slice(0,10);if(!p.length)return `<span class="dim">Premier tri à la prochaine séance.</span>`;const m=Math.max(...p.map(x=>x.mom));return p.map(x=>`<div class="mod"><div><span>${E(x.symbol)}</span><b>${sg(x.mom,0)}</b></div><i><u style="width:${Math.max(0,x.mom/m*100)}%;background:var(--violet)"></u></i></div>`).join("")}
+const NAME=[,"Bot picks","Actions fortes","Bonnes surprises"],NM={"^GSPC":"S&P 500","^VIX":"VIX","^TNX":"Taux 10 ans"};
+const SIG=[["tech","Technique","--green"],["mom","Momentum","--violet"],["fund","Fondamental","--blue"],["sent","Actualité","--amber"],["rs","Force relative","--red"]],COL=SIG.map(s=>s[2]);
+const POS=[[260,40,34],[470,112,36],[122,330,39],[42,152,39],[450,322,35]]; // même disposition que la maquette
+let B,B1,B2,B3,R,view="live",who=1;
+const pickB=()=>[,B1,B2,B3][who],rk=(a,b)=>who==3?a.rank-b.rank:b.mom-a.mom;
+function curve(pts,cap,pct){
+  const W=640,H=400,Y0=370,all=pts.map(p=>p.v).concat(cap);let lo=Math.min(...all),hi=Math.max(...all);const flat=hi-lo<cap*.002;if(flat){lo-=cap*.01;hi+=cap*.03}
+  const t0=+new Date(pts[0].t),t1=Math.max(+new Date(pts.at(-1).t),t0+1),X=p=>2+(new Date(p.t)-t0)/(t1-t0)*630,Y=v=>52+(hi-v)/(hi-lo)*(Y0-60),c=pct>=0?"var(--green)":"var(--red)",z=pts.at(-1);
+  const l=pts.map((p,i)=>(i?"L":"M")+X(p).toFixed(1)+" "+Y(p.v).toFixed(1)).join(""),ey=Y(z.v),ty=ey<80?26:ey-20;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Évolution du portefeuille ${sg(pct)}"><defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="0"><stop stop-color="${c}" stop-opacity="0"/><stop offset="1" stop-color="${c}" stop-opacity=".34"/></linearGradient></defs>
+  <path d="${l}V${Y0}H${X(pts[0])}Z" fill="url(#f)"/><path d="${l}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/><circle cx="${X(z)}" cy="${ey}" r="6" fill="#fff"/>
+  <text x="636" y="${ty}" text-anchor="end" font-size="17" font-weight="700" fill="${c}">${sg(pct)} DEPUIS LE DÉBUT${ar(pct)}</text><text x="2" y="396" font-size="13" fill="var(--dim)">${dt(pts[0].t)}</text><text x="636" y="396" text-anchor="end" font-size="13" fill="var(--dim)">${dt(z.t,1)}</text></svg>`}
+function net(N){
+  return `<svg viewBox="-20 0 560 420" role="img" aria-label="Réseau de signaux"><g fill="none" stroke-width="2.5" stroke-dasharray="6 6">${POS.map(([x,y],i)=>`<path d="M260 208L${x} ${y}" stroke="var(${COL[i]})" opacity=".75"/>`).join("")}</g>
+  <circle cx="260" cy="208" r="53" fill="var(--bg)" stroke="var(--green)" stroke-width="4"/><text x="260" y="214" text-anchor="middle" font-size="17" font-weight="700" fill="var(--green)">CORE</text><text x="260" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="var(--fg)">ROUTEUR</text>
+  ${POS.map(([x,y,r],i)=>{const [l,v]=N[i]||["–","–"];return `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--bg)" stroke="var(${COL[i]})" stroke-width="4"/><text x="${x}" y="${y+6}" text-anchor="middle" font-size="17" font-weight="700" fill="var(${COL[i]})">${E(v)}</text><text x="${x}" y="${y+r+20}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--fg)" stroke="var(--bg)" stroke-width="6" paint-order="stroke">${E(l).toUpperCase()}</text>`}).join("")}</svg>`}
+function volume(c){ // empilement rouge, jaune, bleu, violet, vert
+  const o=[...SIG].reverse().map(s=>s),ord=[o[0],o[1],o[2],o[3],o[4]],tot=c.map(d=>SIG.reduce((s,[k])=>s+(d[k]||0),0)),mx=Math.max(...tot),W=520,w=W/c.length;
+  return `<svg viewBox="0 0 ${W} 250" role="img" aria-label="Signaux des ${c.length} actions les mieux notées">${c.map((d,i)=>{let y=212;return ord.map(([k,,col])=>{const h=(d[k]||0)/mx*200;y-=h;return `<rect x="${(i*w+1.5).toFixed(1)}" y="${y.toFixed(1)}" width="${(w-4).toFixed(1)}" height="${Math.max(0,h-3).toFixed(1)}" fill="var(${col})"/>`}).join("")+`<text transform="translate(${(i*w+w/2+3).toFixed(1)} 220)rotate(90)" font-size="9.5" fill="var(--dim)">${E(d.symbol)}</text>`}).join("")}</svg>`}
+function lines(p){const m=Math.max(1,...p.map(x=>x.qty*x.last)),W=520,w=W/p.length;return `<svg viewBox="0 0 ${W} 250" role="img" aria-label="Valeur de chaque ligne">${p.map((x,i)=>{const h=x.qty*x.last/m*195;return `<rect x="${i*w+1.5}" y="${212-h}" width="${w-4}" height="${h}" fill="var(${COL[i%5]})"/><text transform="translate(${i*w+w/2+3} 220)rotate(90)" font-size="9.5" fill="var(--dim)">${E(x.symbol)}</text>`}).join("")}</svg>`}
 function draw(){
-  const s=B.summary,st=B.state,Q=B.quotes,live=st.equity;if(who>1)view="live";view??=live.length>2?"live":"replay";
-  const tape=Object.entries(Q).map(([k,q])=>`<span>${E(NM[k]||k)} <b>${n(q.p)}</b> <em style="font-style:normal" class="${cl(q.chg)}">${sg(q.chg)}</em></span>`).join("");
-  const two=who>1,rows=[[1,"Bot picks",B1],[2,"Actions fortes",B2],[3,"Bonnes surprises",B3]].filter(x=>x[2]);
-  const vs=s.benchPct==null?null:s.pct-s.benchPct;
-  $("#app").innerHTML=`<header><b>ORACLE BOT <span class="dim">// argent fictif</span></b><span><span class="dim">relevé ${dt(B.generatedAt,1)}</span> <span class="pill ${B.open?"g":"dim"}">${B.open?"séance ouverte":"séance fermée"}</span></span></header>
-  <div class="hero"><div class="eq ${s.pnl<0?"neg":""}"><span class="dim">Valeur du portefeuille</span><strong>${n(s.equity)} $</strong><span class="${cl(s.pnl)}">${sg(s.pnl,2," $")} (${sg(s.pct)})</span></div>
-  <div class="kv"><span class="dim">Capital de départ</span><span>${n(B.rules.capital,0)} $</span><span class="dim">S&P 500 sur la même période</span><span class="${cl(s.benchPct)}">${sg(s.benchPct)}</span><span class="dim">Écart avec le marché</span><span class="${cl(vs)}">${sg(vs,2," pts")}</span><span class="dim">Démarré le</span><span>${dt(st.startedAt)}</span></div></div>
-  <section style="margin-bottom:16px"><h2>Qui gagne ?</h2><p>500 $ fictifs par méthode, comparés au S&P 500 depuis leur démarrage. Touche un nom pour voir son détail.</p><div class="x"><table><tr><th>Méthode</th><th class="sm">Valeur</th><th>Résultat</th><th>S&P 500</th><th>Écart</th></tr>${rows.map(([k,l,d])=>{const z=d.summary,g=z.benchPct==null?null:z.pct-z.benchPct;return `<tr><td><button data-w="${k}" aria-pressed="${who==k}">${l}</button></td><td class="sm">${n(z.equity)} $</td><td class="${cl(z.pct)}">${sg(z.pct)}</td><td class="${cl(z.benchPct)}">${sg(z.benchPct)}</td><td class="${cl(g)}">${sg(g,2," pts")}</td></tr>`}).join("")}</table></div></section>
+  const s=B.summary,st=B.state,cap=B.rules.capital,two=who>1,p=[...st.positions].sort(two?rk:(a,b)=>b.score-a.score),sig=B1.signals||B1.candidates;
+  const avg=(k)=>{const a=sig.map(c=>c[k]).filter(x=>x!=null);return a.length?Math.round(a.reduce((q,x)=>q+x,0)/a.length):null};
+  const mods=two?p.slice(0,5).map((x,i)=>[x.symbol,sg(x.mom,0),Math.max(2,Math.min(100,x.mom/Math.max(...p.slice(0,5).map(q=>q.mom))*100)),COL[i]]):SIG.map(([k,l,c])=>[l,(avg(k)??"–")+"/100",avg(k)||0,c]);
+  const nodes=two?p.slice(0,5).map(x=>[x.symbol,sg(x.mom,0,"%")]):SIG.map(([k,l])=>[l,avg(k)??"–"]);
+  const day=B.generatedAt.slice(0,10),be=st.equity.filter(e=>e.t.slice(0,10)<day).at(-1),ses=st.equity.length?s.equity-(be?be.v:cap):0,lose=s.closed-s.wins,vs=s.benchPct==null?null:s.pct-s.benchPct,c=s.pnl<0?"var(--red)":"var(--green)";
+  const tape=Object.entries({...B1.quotes,...B.quotes}).map(([k,q])=>`<span>▲ ${E(NM[k]||k)} ${n(q.p)} <b class="${cl(q.chg)}">${q.chg==null?"":sg(q.chg)}</b></span>`.replace("▲ ",q=>"● ")).join("");
+  const rep=view=="replay"&&R&&!two,pts=rep?R.equity:[{t:st.startedAt,v:cap},...st.equity,{t:B.generatedAt,v:s.equity}];
+  $("#app").innerHTML=`<nav aria-label="Méthode">${[1,2,3].filter(k=>[,B1,B2,B3][k]).map(k=>`<button data-w="${k}" aria-pressed="${who==k}">${NAME[k]}</button>`).join("")}</nav>
+  <main class="panel"><header><h1><svg style="width:22px" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#ff8a3c"/></svg>Oracle Bot <span>// ALPHA ENGINE</span></h1><div><span class="d">${dt(B.generatedAt,1)}</span><span class="pill ${B.open?"g":"d"}">● ${B.open?"EXÉCUTION ACTIVE":"SÉANCE FERMÉE"}</span></div></header>
+  <div class="hero"><div class="eq" style="--c:${c}"><span class="lab">Valeur du portefeuille fictif</span><strong>${n(s.equity)} $</strong></div>
+  <div class="bench"><span class="lab">Performance</span><p><span class="d">Capital de départ</span><span class="d">${n(cap,0)} $</span></p><p><b>Profit net</b><b class="${cl(s.pnl)}">${sg(s.pnl,2," $")}</b></p><p><span class="d">S&P 500, même période</span><b class="${cl(s.benchPct)}">${sg(s.benchPct)}</b></p></div></div>
   <div class="tape"><div>${tape}${tape}</div></div>
-  <div class="row c2"><section><h2>${view=="live"?"Évolution en direct":"Relecture du passé (pas du direct)"}</h2><p>${view=="live"?"Vert ou rouge : le bot. Gris : le S&P 500.":R?`Mêmes règles rejouées du ${dt(R.from)} au ${dt(R.to)} : ${sg(R.pct,1)} contre ${sg(R.benchPct,1)} pour le S&P 500.`:"Relecture indisponible."}</p>${curve(view=="live"?live:R?.equity||[],B.rules.capital)}
-  <div style="margin-top:8px"${two?" hidden":""}><button data-v="live" aria-pressed="${view=="live"}">En direct</button><button data-v="replay" aria-pressed="${view!="live"}">Relecture</button></div></section>
-  ${two?`<section><h2>Comment il choisit</h2><p>${who==3?`Une fois par mois, il garde les ${B.rules.lines} entreprises dont le dernier bénéfice a le plus dépassé les prévisions, par rapport au cours. Le chiffre est l'écart avec la prévision. Choix parmi`:`Une fois par mois, il garde les ${B.rules.lines} actions qui ont le plus monté sur 12 mois, sans compter le dernier mois, parmi`} ${B.rules.universe} grandes entreprises. Montant égal sur chacune, pas de stop.</p>${strong()}</section></div>`:`<section><h2>Ce que le bot regarde</h2><p>Note moyenne sur 100 des actions surveillées. Marché « ! » : S&P 500 sous sa moyenne 200 jours, le bot investit moitié moins.</p>${net()}</section></div>
-  <div class="row c3"><section><h2>Force des signaux</h2><p>Moyenne des actions surveillées, sur 100</p>${SIG.map(([k,l,c])=>`<div class="mod"><div><span style="color:var(${c})">${l}</span><b>${avg(k)??"–"}</b></div><i><u style="width:${avg(k)||0}%;background:var(${c})"></u></i></div>`).join("")}</section>
-  <section><h2>Signaux par action</h2><p>Plus la barre est haute, plus l'action est bien notée</p>${bars()}<div class="leg">${SIG.map(([,l,c])=>`<span><i style="background:var(${c})"></i>${l}</span>`).join("")}</div></section>`}
-  ${two?`<div class="row">`:""}  <section><h2>Tableau de marche</h2><p>Depuis le démarrage en direct</p><div class="kv" style="grid-template-columns:1fr auto">${[["Ventes gagnantes",s.closed?`${s.wins} sur ${s.closed}`:"aucune vente"],["Positions ouvertes",st.positions.length+" / "+(B.rules.maxPositions||B.rules.lines)],["Part investie",s.exposurePct+" %"],["Pire baisse",sg(s.maxDD)],["Frais simulés",n(s.fees)+" $"],["Argent disponible",n(st.cash)+" $"]].map(([a,b])=>`<span class="dim">${a}</span><span>${b}</span>`).join("")}</div></section></div>
-  <div class="row"><section><h2>Positions ouvertes</h2><p>${two?`Prochain tri : première séance de ${E(B.nextLabel)}`:`Vente automatique à −${B.rules.stopPct} %, ou après un repli de ${B.rules.trailPct} % depuis le plus haut`}</p><div class="x">${st.positions.length?`<table><tr><th>Action</th><th class="l">Type</th><th>Achat</th><th>Cours</th><th>Valeur</th><th>Résultat</th></tr>${st.positions.map(p=>{const v=p.qty*p.last,g=(v/p.cost-1)*100;return `<tr><td><b>${E(p.symbol)}</b></td><td class="l dim">${KIND[p.kind]}</td><td>${n(p.entry)} $</td><td>${n(p.last)} $</td><td>${n(v)} $</td><td class="${cl(g)}">${sg(g)}${p.frozen?" (gelé)":""}</td></tr>`}).join("")}</table>`:`<span class="dim">Aucune. Le bot achète pendant la séance de Wall Street.</span>`}</div></section>
-  <section><h2>Journal des ventes</h2><p>Gains et pertes, rien n'est effacé</p><div class="x">${st.trades.length?`<table><tr><th>Date</th><th class="l">Action</th><th>Achat</th><th>Vente</th><th>Résultat</th><th class="l">Raison</th></tr>${[...st.trades].reverse().map(t=>`<tr><td>${dt(t.closedAt)}</td><td class="l"><b>${E(t.symbol)}</b></td><td>${n(t.entry)} $</td><td>${n(t.exit)} $</td><td class="${cl(t.pnl)}">${sg(t.pnl,2," $")} (${sg(t.pct,1)})</td><td class="l dim">${E(t.reason)}</td></tr>`).join("")}</table>`:`<span class="dim">Aucune vente pour l'instant.</span>`}</div></section></div>
-  <p class="dim" style="margin-top:26px">Portefeuille fictif, aucun ordre réel. Cours Yahoo relevés environ une fois par heure en séance. Ceci n'est pas un conseil financier. <a href="index.html">Oracle Bourse</a></p>`;
-  document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{view=b.dataset.v;draw()});
-  document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{who=+b.dataset.w;view=null;B=pickB();draw()});
+  <div class="stats lab"><span><b style="color:var(--fg)">5</b> signaux → <b style="color:var(--fg)">1</b> routeur</span><span>Actions scannées <b style="color:var(--fg)">${two?B.rules.universe:n(B1.scanned,0)}</b></span><span>Séance <b class="${cl(ses)}">${sg(ses,2," $")}</b></span><span>Mode <b class="g">argent fictif</b></span></div>
+  <div class="mid"><section><div class="ch"><span class="lab">${rep?"Relecture du passé, pas du direct":"Croissance du portefeuille"}</span></div>${curve(pts,cap,rep?R.pct:s.pct)}</section>
+  <section>${net(nodes)}</section>
+  <div class="cnt"><div><span class="lab">Gagnantes</span><strong class="g">${s.wins}</strong></div><div><span class="lab">Perdantes</span><strong>${lose}</strong></div><div><span class="lab">Ouvertes</span><strong>${st.positions.length}</strong></div></div></div>
+  <div class="low"><section><span class="lab">${two?"Les 5 premières du classement":"Modules · moyenne sur 100"}</span>${mods.map(([l,v,w,k])=>`<div class="mod" style="color:var(${k})"><div><span>● ${E(l)}</span><span style="color:var(--fg)">${v}</span></div><i><u style="width:${w}%"></u></i></div>`).join("")||`<p class="d">Premier tri à la prochaine séance.</p>`}<div class="mod" style="color:var(--sky)"><div><span>● Investi</span><span style="color:var(--fg)">${s.exposurePct} %</span></div><i><u style="width:${s.exposurePct}%"></u></i></div></section>
+  <section><span class="lab">${two?"Valeur de chaque ligne":"Volume de signaux par action"}</span><div style="margin-top:12px">${two?(p.length?lines(p):`<p class="d">Premiers achats à la prochaine séance.</p>`):volume(sig)}</div></section>
+  <section class="tel"><span class="lab">Télémétrie</span>${[["ventes gagnantes",s.winPct==null?"–":s.winPct+" %"],["écart avec le marché",`<span class="${cl(vs)}">${sg(vs,2," pts")}${ar(vs)}</span>`],["pire baisse",sg(s.maxDD)],["ordres passés",st.positions.length+2*s.closed],["argent disponible",n(st.cash)+" $"],["marché",B1.regime?.up?`<span class="g">porteur</span>`:`<span class="r">sous sa moyenne</span>`],["frais simulés",n(s.fees)+" $"]].map(([a,b])=>`<p><span class="d">${a}</span><b>${b}</b></p>`).join("")}</section></div></main>
+  <div class="more"><h2>Qui gagne ?</h2><p>500 $ fictifs par méthode, comparés au S&P 500 depuis leur démarrage.</p><div class="x"><table><tr><th>Méthode</th><th>Résultat</th><th>S&P 500</th><th>Écart</th></tr>${[B1,B2,B3].map((d,i)=>{if(!d)return"";const z=d.summary,g=z.benchPct==null?null:z.pct-z.benchPct;return `<tr><td>${NAME[i+1]}</td><td class="${cl(z.pct)}">${sg(z.pct)}</td><td class="${cl(z.benchPct)}">${sg(z.benchPct)}</td><td class="${cl(g)}">${sg(g,2," pts")}</td></tr>`}).join("")}${R?`<tr><td class="d">Bot picks, relecture ${dt(R.from)} – ${dt(R.to)}</td><td class="r">${sg(R.pct)}</td><td class="r">${sg(R.benchPct)}</td><td class="${cl(R.pct-R.benchPct)}">${sg(R.pct-R.benchPct,2," pts")}</td></tr>`:""}</table></div>
+  ${R&&!two?`<div style="margin-top:12px"><button data-v="live" aria-pressed="${!rep}">Courbe en direct</button> <button data-v="replay" aria-pressed="${rep}">Courbe de la relecture</button></div>`:""}
+  <h2>Positions ouvertes</h2><p>${two?`${who==3?"Les entreprises dont le dernier bénéfice a le plus dépassé les prévisions, par rapport au cours.":"Les actions qui ont le plus monté sur 12 mois, sans compter le dernier."} ${B.rules.lines} lignes égales, triées une fois par mois. Prochain tri : première séance de ${E(B.nextLabel)}.`:`Vente automatique à −${B.rules.stopPct} %, après un repli de ${B.rules.trailPct} % depuis le plus haut, ou au bout de ${B.rules.maxDays} jours.`}</p><div class="x">${p.length?`<table><tr><th>Action</th><th>Achat</th><th>Cours</th><th>Valeur</th><th>Résultat</th></tr>${p.map(x=>{const v=x.qty*x.last,g=(v/x.cost-1)*100;return `<tr><td><b>${E(x.symbol)}</b></td><td>${n(x.entry)} $</td><td>${n(x.last)} $</td><td>${n(v)} $</td><td class="${cl(g)}">${sg(g)}${x.frozen?" (gelé)":""}</td></tr>`}).join("")}</table>`:`<span class="d">Aucune. Le bot achète pendant la séance de Wall Street, à partir de 15h30 (heure de Paris).</span>`}</div>
+  <h2>Journal des ventes</h2><p>Gains et pertes, rien n'est effacé.</p><div class="x">${st.trades.length?`<table><tr><th>Date</th><th class="l">Action</th><th>Achat</th><th>Vente</th><th>Résultat</th><th class="l">Raison</th></tr>${[...st.trades].reverse().map(t=>`<tr><td>${dt(t.closedAt)}</td><td class="l"><b>${E(t.symbol)}</b></td><td>${n(t.entry)} $</td><td>${n(t.exit)} $</td><td class="${cl(t.pnl)}">${sg(t.pnl,2," $")} (${sg(t.pct,1)})</td><td class="l d">${E(t.reason)}</td></tr>`).join("")}</table>`:`<span class="d">Aucune vente pour l'instant.</span>`}</div>
+  <p style="margin-top:30px">Portefeuille fictif, aucun ordre réel. Cours Yahoo relevés environ une fois par heure en séance. Ceci n'est pas un conseil financier. <a href="index.html">Oracle Bourse</a></p></div>`;
+  document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{view=b.dataset.v;draw();scrollTo(0,0)});
+  document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{who=+b.dataset.w;view="live";B=pickB();draw()});
 }
 const get=(u)=>fetch(u+"?t="+Date.now()).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
-async function load(){try{B1=await get("data/bot.json");B2=await get("data/bot-momentum.json").catch(()=>B2);B3=await get("data/bot-surprise.json").catch(()=>B3);if(!pickB())who=1;B=pickB();R??=await get("data/bot-replay.json").catch(()=>null);draw()}catch(e){if(!B)$("#app").innerHTML="<p>Les données du bot ne sont pas encore disponibles. Réessaie dans quelques minutes.</p>"}}
+async function load(){try{B1=await get("data/bot.json");B2=await get("data/bot-momentum.json").catch(()=>B2);B3=await get("data/bot-surprise.json").catch(()=>B3);if(!pickB())who=1;B=pickB();R??=await get("data/bot-replay.json").catch(()=>null);draw()}catch(e){console.error(e);if(!B)$("#app").innerHTML="<p>Les données du bot ne sont pas encore disponibles. Réessaie dans quelques minutes.</p>"}}
 load();setInterval(load,3e5);
 </script></body></html>
