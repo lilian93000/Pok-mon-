@@ -38,17 +38,26 @@ async function strength(sym) {
 
 /** Dernier résultat publié. { symbol, none:true } = rien de récent ; null = échec. */
 async function surprise(sym, session, nowMs = Date.now()) {
-  const H = { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36", Cookie: session.cookie };
+  if (session.fails > 12 && !session.ok) return null; // source en panne : inutile d'insister
   for (let t = 0; t < 3; t++) try {
-    const r = await fetch(`https://query1.finance.yahoo.com/v10/finance/quoteSummary/${encodeURIComponent(sym)}?modules=earnings,price&crumb=${encodeURIComponent(session.crumb)}`, { headers: H, signal: AbortSignal.timeout(20000) });
-    if (!r.ok) throw new Error(r.status);
+    const H = { "User-Agent": Fund.YUA, Cookie: session.cookie };
+    const r = await fetch(`https://query${t % 2 + 1}.finance.yahoo.com/v10/finance/quoteSummary/${encodeURIComponent(sym)}?modules=earnings,price&crumb=${encodeURIComponent(session.crumb)}`, { headers: H, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) {
+      if (r.status === 401 || r.status === 403) await (session.renew ??= Fund.initSession().then((n) => Object.assign(session, n)).catch(() => {}));
+      throw new Error("HTTP " + r.status);
+    }
+    session.ok = true;
     const z = (await r.json()).quoteSummary.result[0], q = z.earnings?.earningsChart?.quarterly || [], px = z.price?.regularMarketPrice?.raw;
     const ok = q.filter((x) => { const d = (x.reportedDate?.raw || 0) * 1000, age = (nowMs - d) / 864e5; return d && age >= 1.5 && age <= 92 && x.actual?.raw != null && x.estimate?.raw; });
     const l = ok.sort((a, b) => b.reportedDate.raw - a.reportedDate.raw)[0];
     if (!l || !(px > 0)) return { symbol: sym, none: true };
     const diff = l.actual.raw - l.estimate.raw;
     return { symbol: sym, name: z.price.shortName || sym, key: diff / px, mom: r2(diff / Math.abs(l.estimate.raw) * 100) };
-  } catch { await new Promise((z) => setTimeout(z, 700 * (t + 1))); }
+  } catch (e) {
+    if (!session.logged) { session.logged = true; console.error(`  ✗ résultats ${sym} : ${e.message}`); }
+    await new Promise((z) => setTimeout(z, 1200 * (t + 1)));
+  }
+  session.fails = (session.fails || 0) + 1;
   return null;
 }
 
