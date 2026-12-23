@@ -96,15 +96,21 @@ function step(st, { now, prices, candidates, regimeUp, benchPrice }) {
   }
 
   // 3) Valorisation
+  return mark(st, now, benchPrice);
+}
+
+/** Valorise le portefeuille et ajoute un relevé à la courbe. */
+function mark(st, now, benchPrice) {
   if (benchPrice > 0) { st.bench = benchPrice; st.benchStart ??= benchPrice; }
   const eq = equityOf(st);
   st.peak = Math.max(st.peak, eq);
   st.maxDD = Math.min(st.maxDD, (eq / st.peak - 1) * 100);
   const by = { vague: 0, moat: 0, explosif: 0 };
-  for (const p of st.positions) by[p.kind] += p.qty * p.last;
+  for (const p of st.positions) by[p.kind] = (by[p.kind] || 0) + p.qty * p.last;
   st.equity.push({
     t: now, v: r2(eq), b: st.benchStart ? r2(RULES.capital * st.bench / st.benchStart) : null,
-    cash: r2(st.cash), vague: r2(by.vague), moat: r2(by.moat), explosif: r2(by.explosif),
+    cash: r2(st.cash),
+    ...Object.fromEntries(Object.entries(by).map(([k, v]) => [k, r2(v)])),
   });
   st.updatedAt = now;
   return st;
@@ -120,4 +126,14 @@ function summary(st) {
   };
 }
 
-module.exports = { RULES, newState, step, summary, equityOf, invested };
+/** Divisions d'actions (2 pour 1…) : on corrige quantité et prix, la valeur ne bouge pas. */
+function applySplits(p, splits, now) {
+  const t = new Date(now).getTime(), since = new Date(p.splitCheckedAt || p.openedAt).getTime();
+  for (const s of splits) {
+    if (!(s.ratio > 0) || s.t <= since || s.t > t) continue;
+    p.qty *= s.ratio; p.entry /= s.ratio; p.last /= s.ratio; p.high /= s.ratio;
+  }
+  p.splitCheckedAt = now;
+}
+
+module.exports = { RULES, newState, step, mark, applySplits, summary, equityOf, invested };

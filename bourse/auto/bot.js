@@ -29,6 +29,19 @@ async function quote(sym) {
   }
 }
 
+/** Divisions récentes d'un titre. null = information indisponible. */
+async function splits(sym) {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=3mo&interval=1d&events=split`,
+        { headers: UA, signal: AbortSignal.timeout(20000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const ev = (await res.json()).chart.result[0].events?.splits || {};
+      return Object.values(ev).map((s) => ({ t: s.date * 1000, ratio: s.numerator / s.denominator }));
+    } catch (e) { if (i === 2) return null; await sleep(800 * (i + 1)); }
+  }
+}
+
 // Séance ouverte = dernier échange du S&P 500 récent ET dans les horaires officiels du jour.
 function isOpen(q, nowSec) {
   return !!q && nowSec >= q.start && nowSec < q.end && nowSec - q.t < 30 * 60;
@@ -66,6 +79,10 @@ async function main() {
   if (open) {
     // Un titre dont le dernier échange date (suspendu, radié) n'a pas de cours exploitable.
     const prices = {}; for (const [s, q] of Object.entries(quotes)) if (nowSec - q.t < 45 * 60) prices[s] = q.p;
+    for (const p of st.positions) {
+      const sp = await splits(p.symbol);
+      if (sp) Core.applySplits(p, sp, now); else delete prices[p.symbol]; // dans le doute, on ne touche à rien
+    }
     // Analyse de plus de 4 jours : on gère les ventes, on n'achète plus.
     Core.step(st, { now, prices, candidates: ageDays <= 4 ? candidates : [], regimeUp: !!latest.regime?.up, benchPrice: bench.p });
   }
@@ -77,4 +94,4 @@ async function main() {
   console.log(open ? "Séance ouverte" : "Séance fermée : aucun ordre", Core.summary(st), `positions ${buys}→${st.positions.length}, ventes +${st.trades.length - sells}`);
 }
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { isOpen, candidatesOf };
+module.exports = { isOpen, candidatesOf, quote, splits };
