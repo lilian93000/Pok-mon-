@@ -1,0 +1,151 @@
+{
+ "generatedAt": "2026-12-23T08:06:40.518Z",
+ "events": 55847,
+ "last": "2025-07-01T20:05:00.000Z",
+ "rows": [
+  {
+   "list": "1000 au hasard",
+   "name": "Surprise vs analystes",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 13.3,
+    "bench": 12.5,
+    "diff": 0.8,
+    "t": 0.9,
+    "maxDD": -62.3
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2025-08",
+    "cagr": 14.7,
+    "bench": 10.5,
+    "diff": 4.3,
+    "t": 1.3,
+    "maxDD": -39.3
+   },
+   "trainGross": 2.4,
+   "testGross": 6.2
+  },
+  {
+   "list": "1000 au hasard",
+   "name": "Réaction du cours à l'annonce",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 11.6,
+    "bench": 12.5,
+    "diff": -0.9,
+    "t": -0.1,
+    "maxDD": -51.6
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2025-08",
+    "cagr": 8.3,
+    "bench": 10.5,
+    "diff": -2.2,
+    "t": -0.3,
+    "maxDD": -51.8
+   },
+   "trainGross": 0.9,
+   "testGross": -0.2
+  },
+  {
+   "list": "1000 au hasard",
+   "name": "Les deux combinés",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 13.3,
+    "bench": 12.5,
+    "diff": 0.8,
+    "t": 0.7,
+    "maxDD": -53.1
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2025-08",
+    "cagr": 13.8,
+    "bench": 10.5,
+    "diff": 3.3,
+    "t": 1.2,
+    "maxDD": -35.7
+   },
+   "trainGross": 2.7,
+   "testGross": 5.4
+  },
+  {
+   "list": "234 grandes",
+   "name": "Surprise vs analystes",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 15.7,
+    "bench": 14.4,
+    "diff": 1.2,
+    "t": 1.1,
+    "maxDD": -52
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2025-08",
+    "cagr": 24.7,
+    "bench": 17.8,
+    "diff": 6.9,
+    "t": 2.6,
+    "maxDD": -27.3
+   },
+   "trainGross": 2.6,
+   "testGross": 8.3
+  },
+  {
+   "list": "234 grandes",
+   "name": "Réaction du cours à l'annonce",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 14.8,
+    "bench": 14.4,
+    "diff": 0.4,
+    "t": 0.4,
+    "maxDD": -44.8
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2025-08",
+    "cagr": 18.5,
+    "bench": 17.8,
+    "diff": 0.6,
+    "t": 0.5,
+    "maxDD": -32.2
+   },
+   "trainGross": 2.2,
+   "testGross": 2.6
+  },
+  {
+   "list": "234 grandes",
+   "name": "Les deux combinés",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 16.1,
+    "bench": 14.4,
+    "diff": 1.7,
+    "t": 1.1,
+    "maxDD": -43.5
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2025-08",
+    "cagr": 22.3,
+    "bench": 17.8,
+    "diff": 4.4,
+    "t": 2.2,
+    "maxDD": -27.2
+   },
+   "trainGross": 3.5,
+   "testGross": 6.3
+  }
+ ]
+}
