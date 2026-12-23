@@ -9,7 +9,7 @@
 "use strict";
 
 const RULES = {
-  capital: 500,            // $ fictifs
+  capital: 2000,            // $ fictifs
   maxPositions: 6,
   sizePct: { vague: 16, moat: 16, explosif: 8 }, // % du portefeuille par ligne
   maxExposurePct: { up: 90, down: 45 },          // investi au maximum, selon le régime
@@ -34,6 +34,17 @@ function newState(now, benchPrice) {
     peak: RULES.capital, maxDD: 0,
     positions: [], trades: [], equity: [], lastBuyDay: null, buysToday: 0,
   };
+}
+
+/** Changement de budget : tout est multiplié par le même facteur, les pourcentages ne bougent pas. */
+function rescale(st, oldCapital) {
+  const k = RULES.capital / oldCapital;
+  if (!(k > 0) || k === 1) return st;
+  for (const f of ["cash", "fees", "peak"]) st[f] *= k;
+  for (const p of st.positions) { p.qty *= k; p.cost *= k; }
+  for (const t of st.trades) t.pnl = r2(t.pnl * k);
+  for (const e of st.equity) for (const f in e) if (typeof e[f] === "number") e[f] = r2(e[f] * k);
+  return st;
 }
 
 const invested = (st) => st.positions.reduce((s, p) => s + p.qty * p.last, 0);
@@ -142,4 +153,4 @@ function applySplits(p, splits, now) {
   p.splitCheckedAt = now;
 }
 
-module.exports = { RULES, newState, step, mark, applySplits, summary, equityOf, invested };
+module.exports = { rescale, RULES, newState, step, mark, applySplits, summary, equityOf, invested };

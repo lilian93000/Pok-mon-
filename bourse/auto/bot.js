@@ -94,7 +94,7 @@ async function main() {
   const bench = await quote("^GSPC");
   if (!bench) { console.error("S&P 500 indisponible — rien n'est modifié."); process.exit(1); }
 
-  const st = old?.state || Core.newState(now, bench.p);
+  const st = old?.state ? Core.rescale(old.state, old.rules.capital) : Core.newState(now, bench.p);
   const quotes = { "^GSPC": bench };
   for (const s of new Set(["^VIX", "^TNX", ...st.positions.map((p) => p.symbol), ...candidates.map((c) => c.symbol)])) {
     const q = await quote(s); if (q) quotes[s] = q; await sleep(120);
