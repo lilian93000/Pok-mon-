@@ -1,0 +1,123 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Oracle Bot — auto/bot-core.js
+   Règles d'achat/vente du portefeuille FICTIF. Module pur (aucun réseau) :
+   le bot en direct (bot.js) et la relecture historique (bot-replay.js)
+   exécutent exactement les mêmes décisions.
+   Les règles ont été fixées AVANT de voir le résultat de la relecture. Ne pas
+   les retoucher pour embellir le passé (surapprentissage).
+   ═══════════════════════════════════════════════════════════════════ */
+"use strict";
+
+const RULES = {
+  capital: 500,            // $ fictifs
+  maxPositions: 6,
+  sizePct: { vague: 16, moat: 16, explosif: 8 }, // % du portefeuille par ligne
+  maxExposurePct: { up: 90, down: 45 },          // investi au maximum, selon le régime
+  minScore: 65,
+  minDollarVol: 1e6,       // $ échangés par jour
+  earningsGuardDays: 2,    // pas d'achat juste avant des résultats
+  maxBuysPerDay: 2,
+  stopPct: 8,              // vente si −8 % sous le prix d'achat
+  trailPct: 12,            // … ou −12 % sous le plus haut atteint
+  maxDays: 45,             // … ou au bout de 45 jours
+  cooldownDays: 10,        // pas de rachat du même titre pendant 10 jours
+  costPct: 0.2,            // frais + écart de cours, à l'achat ET à la vente
+};
+
+const DAY = 864e5;
+const r2 = (x) => Math.round(x * 100) / 100;
+
+function newState(now, benchPrice) {
+  return {
+    startedAt: now, updatedAt: now, cash: RULES.capital, fees: 0,
+    benchStart: benchPrice ?? null, bench: benchPrice ?? null,
+    peak: RULES.capital, maxDD: 0,
+    positions: [], trades: [], equity: [], lastBuyDay: null, buysToday: 0,
+  };
+}
+
+const invested = (st) => st.positions.reduce((s, p) => s + p.qty * p.last, 0);
+const equityOf = (st) => st.cash + invested(st);
+
+function sell(st, p, price, now, reason) {
+  const gross = p.qty * price, fee = gross * RULES.costPct / 100;
+  st.cash += gross - fee; st.fees += fee;
+  const pnl = gross - fee - p.cost;
+  st.trades.push({
+    symbol: p.symbol, name: p.name, kind: p.kind, openedAt: p.openedAt, closedAt: now,
+    entry: p.entry, exit: price, pnl: r2(pnl), pct: r2(pnl / p.cost * 100), reason,
+  });
+  st.positions = st.positions.filter((x) => x !== p);
+}
+
+/**
+ * Un pas de temps.
+ * prices : { SYM: cours } — uniquement des cours réels ; un cours absent = on ne touche à rien.
+ * candidates : [{symbol,name,kind,score,liq,earn}] issus de l'analyse précédente.
+ */
+function step(st, { now, prices, candidates, regimeUp, benchPrice }) {
+  const t = new Date(now).getTime(), day = now.slice(0, 10);
+
+  // 1) Mise à jour + sorties
+  for (const p of [...st.positions]) {
+    const px = prices[p.symbol];
+    if (!(px > 0)) continue;
+    const jump = px / p.last;
+    // Écart impossible à interpréter (split probable) : gelé, signalé, jamais compté en gain.
+    if (jump > 2.5 || jump < 0.3) { p.frozen = true; continue; }
+    p.frozen = false;
+    p.last = px; p.high = Math.max(p.high, px);
+    if (px <= p.entry * (1 - RULES.stopPct / 100)) sell(st, p, px, now, "Stop −8 %");
+    else if (px <= p.high * (1 - RULES.trailPct / 100)) sell(st, p, px, now, "Repli de 12 % depuis le plus haut");
+    else if ((t - new Date(p.openedAt).getTime()) / DAY >= RULES.maxDays) sell(st, p, px, now, "45 jours atteints");
+  }
+
+  // 2) Entrées
+  if (st.lastBuyDay !== day) { st.lastBuyDay = day; st.buysToday = 0; }
+  const cap = regimeUp ? RULES.maxExposurePct.up : RULES.maxExposurePct.down;
+  const seen = new Set();
+  const list = [...candidates].sort((a, b) => b.score - a.score).filter((c) => !seen.has(c.symbol) && seen.add(c.symbol));
+  for (const c of list) {
+    if (st.buysToday >= RULES.maxBuysPerDay || st.positions.length >= RULES.maxPositions) break;
+    if (!(c.score >= RULES.minScore) || !(c.liq >= RULES.minDollarVol)) continue;
+    if (c.earn != null && c.earn >= 0 && c.earn <= RULES.earningsGuardDays) continue;
+    if (st.positions.some((p) => p.symbol === c.symbol)) continue;
+    if (st.trades.some((x) => x.symbol === c.symbol && t - new Date(x.closedAt).getTime() < RULES.cooldownDays * DAY)) continue;
+    const px = prices[c.symbol];
+    if (!(px > 0)) continue;
+    const eq = equityOf(st), amount = eq * RULES.sizePct[c.kind] / 100;
+    if (invested(st) + amount > eq * cap / 100 || amount > st.cash) continue;
+    const fee = amount * RULES.costPct / 100;
+    st.cash -= amount; st.fees += fee; st.buysToday++;
+    st.positions.push({
+      symbol: c.symbol, name: c.name, kind: c.kind, score: c.score, openedAt: now,
+      entry: px, last: px, high: px, qty: (amount - fee) / px, cost: amount,
+    });
+  }
+
+  // 3) Valorisation
+  if (benchPrice > 0) { st.bench = benchPrice; st.benchStart ??= benchPrice; }
+  const eq = equityOf(st);
+  st.peak = Math.max(st.peak, eq);
+  st.maxDD = Math.min(st.maxDD, (eq / st.peak - 1) * 100);
+  const by = { vague: 0, moat: 0, explosif: 0 };
+  for (const p of st.positions) by[p.kind] += p.qty * p.last;
+  st.equity.push({
+    t: now, v: r2(eq), b: st.benchStart ? r2(RULES.capital * st.bench / st.benchStart) : null,
+    cash: r2(st.cash), vague: r2(by.vague), moat: r2(by.moat), explosif: r2(by.explosif),
+  });
+  st.updatedAt = now;
+  return st;
+}
+
+function summary(st) {
+  const eq = equityOf(st), w = st.trades.filter((x) => x.pnl > 0).length;
+  return {
+    equity: r2(eq), pnl: r2(eq - RULES.capital), pct: r2((eq / RULES.capital - 1) * 100),
+    benchPct: st.benchStart ? r2((st.bench / st.benchStart - 1) * 100) : null,
+    closed: st.trades.length, wins: w, winPct: st.trades.length ? Math.round(w / st.trades.length * 100) : null,
+    maxDD: r2(st.maxDD), fees: r2(st.fees), exposurePct: Math.round(invested(st) / eq * 100),
+  };
+}
+
+module.exports = { RULES, newState, step, summary, equityOf, invested };
