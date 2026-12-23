@@ -45,7 +45,7 @@ function sell(st, p, price, now, reason) {
   const pnl = gross - fee - p.cost;
   st.trades.push({
     symbol: p.symbol, name: p.name, kind: p.kind, openedAt: p.openedAt, closedAt: now,
-    entry: p.entry, exit: price, pnl: r2(pnl), pct: r2(pnl / p.cost * 100), reason,
+    entry: p.entry, exit: price, pnl: r2(pnl), pct: r2(pnl / p.cost * 100), reason, score: p.score, why: p.why,
   });
   st.positions = st.positions.filter((x) => x !== p);
 }
@@ -91,7 +91,7 @@ function step(st, { now, prices, candidates, regimeUp, benchPrice }) {
     st.cash -= amount; st.fees += fee; st.buysToday++;
     st.positions.push({
       symbol: c.symbol, name: c.name, kind: c.kind, score: c.score, openedAt: now,
-      entry: px, last: px, high: px, qty: (amount - fee) / px, cost: amount,
+      entry: px, last: px, high: px, qty: (amount - fee) / px, cost: amount, why: c.why,
     });
   }
 

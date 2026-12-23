@@ -50,6 +50,17 @@ function isOpen(q, nowSec) {
   return !!q && nowSec >= q.start && nowSec < q.end && nowSec - q.t < 30 * 60;
 }
 
+/** Raisons de l'achat, telles que l'analyse les donnait ce jour-là (conservées avec la position). */
+function whyOf(p, r, latest) {
+  return {
+    at: latest.generatedAt, cat: p.category, note: p.note, plain: p.plain,
+    forces: (p.forces || []).slice(0, 4).map((f) => f.lead), signals: (p.why || []).slice(0, 4).map((w) => [w.label, w.detail]),
+    flags: (p.redFlags || []).map((f) => (typeof f === "string" ? f : f.label || f.lead || f.detail)).filter(Boolean),
+    scores: { tech: p.technical, mom: p.momentum, fund: p.fundamental, sent: p.sentiment, rs: r?.rs?.score ?? null },
+    vol: p.volatility ?? null, sector: r?.profile?.sector ?? null, about: r?.profile?.summary?.slice(0, 260) ?? null,
+  };
+}
+
 function candidatesOf(latest) {
   const byKind = [["top5", "vague"], ["moats", "moat"], ["explosifs", "explosif"]], out = [];
   for (const [k, kind] of byKind) for (const p of latest.picks?.[k] || []) {
@@ -58,6 +69,7 @@ function candidatesOf(latest) {
     out.push({
       symbol: p.symbol, name: p.name, kind, score: p.score, liq: p.dollarVol, earn: r?.extra?.earningsInDays ?? null,
       tech: p.technical, mom: p.momentum, fund: p.fundamental, sent: p.sentiment, rs: r?.rs?.score ?? null,
+      why: whyOf(p, r, latest),
     });
   }
   return out;
@@ -90,6 +102,8 @@ async function main() {
 
   const nowSec = Date.now() / 1000, open = isOpen(bench, nowSec);
   const ageDays = (Date.now() - new Date(latest.generatedAt)) / 864e5;
+  // Achats faits avant l'ajout des raisons : complétés seulement si l'analyse d'origine est encore la dernière.
+  for (const p of st.positions) if (!p.why && latest.generatedAt < p.openedAt) p.why = candidates.find((c) => c.symbol === p.symbol && c.score === p.score)?.why;
   const buys = st.positions.length, sells = st.trades.length;
   if (open) {
     // Un titre dont le dernier échange date (suspendu, radié) n'a pas de cours exploitable.
@@ -104,7 +118,7 @@ async function main() {
   fs.writeFileSync(FILE, JSON.stringify({
     generatedAt: now, open, analysisAt: latest.generatedAt, regime: latest.regime, rules: Core.RULES,
     summary: Core.summary(st), quotes: Object.fromEntries(Object.entries(quotes).map(([s, q]) => [s, { p: q.p, chg: q.chg }])),
-    candidates, signals: signalsOf(latest, candidates), scanned: latest.scanned, state: st,
+    candidates: candidates.map(({ why, ...c }) => c), signals: signalsOf(latest, candidates), scanned: latest.scanned, state: st,
   }));
   console.log(open ? "Séance ouverte" : "Séance fermée : aucun ordre", Core.summary(st), `positions ${buys}→${st.positions.length}, ventes +${st.trades.length - sells}`);
 }
