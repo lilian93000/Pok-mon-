@@ -1,0 +1,271 @@
+{
+ "generatedAt": "2026-12-23T07:56:40.290Z",
+ "split": "2016-01",
+ "stocks": 234,
+ "rows": [
+  {
+   "name": "= S&P 500 (ETF, dividendes compris)",
+   "g": "etf",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 4.5,
+    "bench": 4.5,
+    "diff": 0,
+    "maxDD": -52.9,
+    "retVol": 0.35,
+    "t": 0
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 13.9,
+    "bench": 13.9,
+    "diff": 0,
+    "maxDD": -23.8,
+    "retVol": 0.92,
+    "t": 0
+   }
+  },
+  {
+   "name": "= Moyenne du même panier d'actions",
+   "g": "stk",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 15.7,
+    "bench": 15.7,
+    "diff": 0,
+    "maxDD": -48.4,
+    "retVol": 0.89,
+    "t": 0
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 18,
+    "bench": 18,
+    "diff": 0,
+    "maxDD": -25.9,
+    "retVol": 1.1,
+    "t": 0
+   }
+  },
+  {
+   "name": "Tendance S&P (moyenne 200 j)",
+   "g": "etf",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 8.4,
+    "bench": 4.5,
+    "diff": 4,
+    "maxDD": -10.9,
+    "retVol": 0.89,
+    "t": 0.83
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 8.1,
+    "bench": 13.9,
+    "diff": -5.8,
+    "maxDD": -24.9,
+    "retVol": 0.75,
+    "t": -1.77
+   }
+  },
+  {
+   "name": "Secteurs les plus forts (12-1 mois, top 3)",
+   "g": "etf",
+   "train": {
+    "from": "2000-02",
+    "to": "2015-12",
+    "cagr": 6.8,
+    "bench": 4.2,
+    "diff": 2.6,
+    "maxDD": -42.3,
+    "retVol": 0.51,
+    "t": 1.04
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 12.8,
+    "bench": 13.9,
+    "diff": -1.1,
+    "maxDD": -20.4,
+    "retVol": 0.9,
+    "t": -0.5
+   }
+  },
+  {
+   "name": "Secteurs les plus calmes (top 3)",
+   "g": "etf",
+   "train": {
+    "from": "2000-02",
+    "to": "2015-12",
+    "cagr": 6.4,
+    "bench": 4.2,
+    "diff": 2.2,
+    "maxDD": -36.7,
+    "retVol": 0.57,
+    "t": 0.62
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 11.8,
+    "bench": 13.9,
+    "diff": -2.2,
+    "maxDD": -17.8,
+    "retVol": 0.9,
+    "t": -0.72
+   }
+  },
+  {
+   "name": "Double momentum (US / monde / obligations)",
+   "g": "etf",
+   "train": {
+    "from": "2002-11",
+    "to": "2015-12",
+    "cagr": 10.1,
+    "bench": 9.2,
+    "diff": 0.9,
+    "maxDD": -20.9,
+    "retVol": 0.85,
+    "t": 0.07
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 7.5,
+    "bench": 13.9,
+    "diff": -6.5,
+    "maxDD": -23.9,
+    "retVol": 0.59,
+    "t": -2.49
+   }
+  },
+  {
+   "name": "Multi-actifs en tendance (6 mois, top 3)",
+   "g": "etf",
+   "train": {
+    "from": "2003-03",
+    "to": "2015-12",
+    "cagr": 12.6,
+    "bench": 9.3,
+    "diff": 3.2,
+    "maxDD": -16.7,
+    "retVol": 1.08,
+    "t": 0.5
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 9.9,
+    "bench": 13.9,
+    "diff": -4,
+    "maxDD": -13.6,
+    "retVol": 0.95,
+    "t": -1.11
+   }
+  },
+  {
+   "name": "Actions momentum (12-1 mois, top 10)",
+   "g": "stk",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 23.4,
+    "bench": 15.7,
+    "diff": 7.7,
+    "maxDD": -55.8,
+    "retVol": 0.89,
+    "t": 1.59
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 33.3,
+    "bench": 18,
+    "diff": 15.3,
+    "maxDD": -35.2,
+    "retVol": 1.08,
+    "t": 2.1
+   }
+  },
+  {
+   "name": "Actions survendues (1 mois, top 10)",
+   "g": "stk",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 11.6,
+    "bench": 15.7,
+    "diff": -4.1,
+    "maxDD": -75.3,
+    "retVol": 0.46,
+    "t": 0.39
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 16.9,
+    "bench": 18,
+    "diff": -1.1,
+    "maxDD": -43.7,
+    "retVol": 0.69,
+    "t": 0.34
+   }
+  },
+  {
+   "name": "Actions calmes (volatilité 1 an, top 10)",
+   "g": "stk",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 12.1,
+    "bench": 15.7,
+    "diff": -3.6,
+    "maxDD": -29,
+    "retVol": 1.08,
+    "t": -1.13
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 10,
+    "bench": 18,
+    "diff": -8,
+    "maxDD": -19.9,
+    "retVol": 0.77,
+    "t": -1.88
+   }
+  },
+  {
+   "name": "Actions près du plus-haut 1 an (top 10)",
+   "g": "stk",
+   "train": {
+    "from": "2000-01",
+    "to": "2015-12",
+    "cagr": 1,
+    "bench": 15.7,
+    "diff": -14.7,
+    "maxDD": -49,
+    "retVol": 0.14,
+    "t": -4.2
+   },
+   "test": {
+    "from": "2016-01",
+    "to": "2026-12",
+    "cagr": 8.2,
+    "bench": 18,
+    "diff": -9.8,
+    "maxDD": -20.9,
+    "retVol": 0.61,
+    "t": -2.25
+   }
+  }
+ ]
+}
