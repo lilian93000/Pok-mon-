@@ -52,7 +52,7 @@ async function surprise(sym, session, nowMs = Date.now()) {
     const l = ok.sort((a, b) => b.reportedDate.raw - a.reportedDate.raw)[0];
     if (!l || !(px > 0)) return { symbol: sym, none: true };
     const diff = l.actual.raw - l.estimate.raw;
-    return { symbol: sym, name: z.price.shortName || sym, key: diff / px, mom: r2(diff / Math.abs(l.estimate.raw) * 100) };
+    return { symbol: sym, name: z.price.shortName || sym, key: diff / px, mom: r2(diff / Math.abs(l.estimate.raw) * 100), act: l.actual.raw, est: l.estimate.raw, date: new Date(l.reportedDate.raw * 1000).toISOString().slice(0, 10) };
   } catch (e) {
     if (!session.logged) { session.logged = true; console.error(`  ✗ résultats ${sym} : ${e.message}`); }
     await new Promise((z) => setTimeout(z, 1200 * (t + 1)));
@@ -74,7 +74,7 @@ function rebalance(st, target, prices, now, kind = "momentum") {
     if (want.has(p.symbol) || !(prices[p.symbol] > 0)) continue;
     const gross = p.qty * p.last, fee = gross * COST, pnl = gross - fee - p.cost;
     st.cash += gross - fee; st.fees += fee; st.positions = st.positions.filter((x) => x !== p);
-    st.trades.push({ symbol: p.symbol, name: p.name, kind: p.kind, openedAt: p.openedAt, closedAt: now, entry: p.entry, exit: p.last, pnl: r2(pnl), pct: r2(pnl / p.cost * 100), reason: "Sortie du classement" });
+    st.trades.push({ symbol: p.symbol, name: p.name, kind: p.kind, openedAt: p.openedAt, closedAt: now, entry: p.entry, exit: p.last, pnl: r2(pnl), pct: r2(pnl / p.cost * 100), reason: "Sortie du classement", why: p.why });
   }
   const each = Core.equityOf(st) / LINES, buys = [];
   for (const x of want.values()) {
@@ -89,7 +89,7 @@ function rebalance(st, target, prices, now, kind = "momentum") {
   for (const [x, p, amt] of buys) {
     const a = amt * k, fee = a * COST, px = prices[x.symbol], q = (a - fee) / px; st.cash -= a; st.fees += fee;
     if (p) { p.entry = (p.entry * p.qty + px * q) / (p.qty + q); p.qty += q; p.cost += a; }
-    else st.positions.push({ symbol: x.symbol, name: x.name, kind, rank: x.rank, mom: x.mom, openedAt: now, entry: px, last: px, high: px, qty: q, cost: a });
+    else st.positions.push({ symbol: x.symbol, name: x.name, kind, rank: x.rank, mom: x.mom, openedAt: now, entry: px, last: px, high: px, qty: q, cost: a, why: { rank: x.rank, mom: x.mom, act: x.act, est: x.est, date: x.date } });
   }
   st.cash = Math.max(0, st.cash);
 }
@@ -113,6 +113,12 @@ async function run(kind) {
       } else console.error(`Classement incomplet (${rank.length}/${LIST.length}), tri reporté.`);
     }
     for (const p of st.positions) if (prices[p.symbol] > 0) { p.last = prices[p.symbol]; p.high = Math.max(p.high, p.last); }
+    // Achats faits avant l'ajout des raisons : complétés avec le même résultat publié, sinon laissés tels quels.
+    const bare = st.positions.filter((p) => !p.why);
+    if (bare.length) {
+      const f = kind === "surprise" ? await S.score() : null;
+      await pool(bare, 6, async (p) => { const x = f ? await f(p.symbol) : p; if (x && !x.none && x.mom === p.mom) p.why = { rank: p.rank, mom: p.mom, act: x.act, est: x.est, date: x.date }; });
+    }
     Core.mark(st, now, bench.p);
   }
   const d = new Date(now), nx = st.lastMonth === month ? new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1)) : d;
