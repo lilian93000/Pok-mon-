@@ -3,7 +3,7 @@
 # Un contrôle toutes les 5 minutes ; enregistrement à chaque achat ou vente, sinon toutes les 10 minutes.
 # GitHub limite un travail à 6 h : après 5 h 30, le bot se relance lui-même si la séance continue.
 set -u
-BRANCH="${GITHUB_REF_NAME:?}"; TICK="${TICK:-300}"; SAVE="${SAVE:-600}"; MAX="${MAX:-19800}"
+BRANCH="${GITHUB_REF_NAME:?}"; TICK="${TICK:-300}"; SAVE="${SAVE:-540}"; MAX="${MAX:-19800}"
 # Sécurité : hors GitHub Actions, refuse de tourner sur le vrai dépôt.
 if [ -z "${GITHUB_ACTIONS:-}" ] && ! [ -d "$(git remote get-url origin)" ]; then echo "Essai refusé : ce n'est pas une copie locale."; exit 2; fi
 DIR="$(cd "$(dirname "$0")" && pwd)"; DATA="$DIR/../data"
