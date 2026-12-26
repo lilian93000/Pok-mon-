@@ -1,30 +1,5 @@
 [
  {
-  "date": "2026-07-04",
-  "top": [
-   {
-    "symbol": "NRC",
-    "score": 87
-   },
-   {
-    "symbol": "ACRS",
-    "score": 85
-   },
-   {
-    "symbol": "ARWR",
-    "score": 84
-   },
-   {
-    "symbol": "NSA",
-    "score": 84
-   },
-   {
-    "symbol": "PNTG",
-    "score": 84
-   }
-  ]
- },
- {
   "date": "2026-07-07",
   "top": [
    {
@@ -2995,6 +2970,31 @@
    },
    {
     "symbol": "CRCT",
+    "score": 79
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "top": [
+   {
+    "symbol": "HNGE",
+    "score": 81
+   },
+   {
+    "symbol": "CKX",
+    "score": 79
+   },
+   {
+    "symbol": "MGNI",
+    "score": 79
+   },
+   {
+    "symbol": "FIGS",
+    "score": 79
+   },
+   {
+    "symbol": "CLMB",
     "score": 79
    }
   ]
