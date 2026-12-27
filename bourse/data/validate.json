@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:24:20.164Z",
+ "generatedAt": "2026-12-27T12:22:34.781Z",
  "method": "Validation hors-échantillon : re-test du trend template sur des périodes distinctes (1re/2e moitié) et sur un panier d'actions entièrement différent (univers B).",
  "universeA": 74,
  "universeB": 103,
@@ -11,20 +11,20 @@
    "trend": {
     "periods": 59,
     "years": 5,
-    "annStrat": 12.1,
-    "annMkt": 8.1,
-    "vsMarket": 4,
-    "hitPct": 53,
-    "spread": 0.09
+    "annStrat": 16.6,
+    "annMkt": 8.4,
+    "vsMarket": 8.2,
+    "hitPct": 61,
+    "spread": 0.22
    },
    "composite": {
     "periods": 59,
     "years": 5,
-    "annStrat": 11.6,
-    "annMkt": 8.1,
-    "vsMarket": 3.6,
-    "hitPct": 49,
-    "spread": -0.39
+    "annStrat": 11.7,
+    "annMkt": 8.4,
+    "vsMarket": 3.3,
+    "hitPct": 54,
+    "spread": -0.21
    }
   },
   {
@@ -34,20 +34,20 @@
    "trend": {
     "periods": 29,
     "years": 2.5,
-    "annStrat": 11.9,
-    "annMkt": 4.5,
-    "vsMarket": 7.4,
-    "hitPct": 59,
-    "spread": 0.06
+    "annStrat": 16.6,
+    "annMkt": 6.1,
+    "vsMarket": 10.5,
+    "hitPct": 66,
+    "spread": 0.23
    },
    "composite": {
     "periods": 29,
     "years": 2.5,
-    "annStrat": 5.4,
-    "annMkt": 4.5,
-    "vsMarket": 0.9,
-    "hitPct": 45,
-    "spread": -0.59
+    "annStrat": 16.1,
+    "annMkt": 6.1,
+    "vsMarket": 10,
+    "hitPct": 62,
+    "spread": 0.6
    }
   },
   {
@@ -57,20 +57,20 @@
    "trend": {
     "periods": 29,
     "years": 2.5,
-    "annStrat": 10.9,
-    "annMkt": 12.6,
-    "vsMarket": -1.6,
-    "hitPct": 52,
-    "spread": -0.18
+    "annStrat": 5.8,
+    "annMkt": 12,
+    "vsMarket": -6.2,
+    "hitPct": 62,
+    "spread": -0.39
    },
    "composite": {
     "periods": 29,
     "years": 2.5,
-    "annStrat": 13.3,
-    "annMkt": 12.6,
-    "vsMarket": 0.8,
-    "hitPct": 52,
-    "spread": -0.07
+    "annStrat": 5.2,
+    "annMkt": 12,
+    "vsMarket": -6.8,
+    "hitPct": 45,
+    "spread": -0.83
    }
   },
   {
@@ -80,20 +80,20 @@
    "trend": {
     "periods": 59,
     "years": 5,
-    "annStrat": 3.5,
-    "annMkt": 8.1,
-    "vsMarket": -4.5,
-    "hitPct": 44,
-    "spread": -0.04
+    "annStrat": 3.4,
+    "annMkt": 8.4,
+    "vsMarket": -5,
+    "hitPct": 42,
+    "spread": -0.47
    },
    "composite": {
     "periods": 59,
     "years": 5,
-    "annStrat": 0.1,
-    "annMkt": 8.1,
-    "vsMarket": -7.9,
-    "hitPct": 41,
-    "spread": -0.85
+    "annStrat": 8.8,
+    "annMkt": 8.4,
+    "vsMarket": 0.5,
+    "hitPct": 46,
+    "spread": -0.15
    }
   },
   {
@@ -103,20 +103,20 @@
    "trend": {
     "periods": 29,
     "years": 2.5,
-    "annStrat": 6.6,
-    "annMkt": 12.6,
-    "vsMarket": -6,
-    "hitPct": 41,
-    "spread": 0.13
+    "annStrat": 14.2,
+    "annMkt": 12,
+    "vsMarket": 2.2,
+    "hitPct": 45,
+    "spread": 0.74
    },
    "composite": {
     "periods": 29,
     "years": 2.5,
-    "annStrat": 17.1,
-    "annMkt": 12.6,
-    "vsMarket": 4.6,
-    "hitPct": 45,
-    "spread": 0.79
+    "annStrat": 12.4,
+    "annMkt": 12,
+    "vsMarket": 0.4,
+    "hitPct": 38,
+    "spread": 0.35
    }
   }
  ],
