@@ -92,8 +92,10 @@ function step(st, { now, prices, candidates, regimeUp, benchPrice }) {
     if (st.buysToday >= RULES.maxBuysPerDay || st.positions.length >= RULES.maxPositions) break;
     if (!(c.score >= RULES.minScore) || !(c.liq >= RULES.minDollarVol)) continue;
     if (c.earn != null && c.earn >= 0 && c.earn <= RULES.earningsGuardDays) continue;
-    if (st.positions.some((p) => p.symbol === c.symbol)) continue;
-    if (st.trades.some((x) => x.symbol === c.symbol && t - new Date(x.closedAt).getTime() < RULES.cooldownDays * DAY)) continue;
+    // Une seule ligne par entreprise : FOX et FOXA, par exemple, sont la même société.
+    const same = (x) => x.symbol === c.symbol || (!!c.name && x.name === c.name);
+    if (st.positions.some(same)) continue;
+    if (st.trades.some((x) => same(x) && t - new Date(x.closedAt).getTime() < RULES.cooldownDays * DAY)) continue;
     const px = prices[c.symbol];
     if (!(px > 0)) continue;
     const eq = equityOf(st), amount = eq * RULES.sizePct[c.kind] / 100;
