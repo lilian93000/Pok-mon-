@@ -143,4 +143,4 @@ async function fetchQuoteSummary(symbol, session, tries = 2) {
   throw lastErr;
 }
 
-module.exports = { initSession, fetchQuoteSummary };
+module.exports = { YUA, initSession, fetchQuoteSummary };

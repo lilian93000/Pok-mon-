@@ -1,0 +1,33 @@
+name: Oracle Bot — portefeuille fictif
+
+on:
+  schedule:
+    # Le bot attend lui-même l'ouverture puis reste actif jusqu'à la fermeture.
+    # Plusieurs départs prévus, car GitHub démarre souvent en retard : un seul tourne à la fois.
+    - cron: "7,37 11-20 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write # pour prendre le relais avant la limite de 6 h
+
+concurrency:
+  group: oracle-bot
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Bot actif pendant la séance
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "oracle-bourse[bot]"
+          git config user.email "oracle-bourse[bot]@users.noreply.github.com"
+          bash bourse/auto/bot-loop.sh
