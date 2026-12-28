@@ -390,6 +390,8 @@ const DEFAULTS = {
 /* ---------- stockage ---------- */
 const store={get(k,d){try{const v=localStorage.getItem('mb2.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('mb2.'+k,JSON.stringify(v))}catch(e){toast('Stockage plein ou bloqué : les données ne sont pas enregistrées')}}};
 let S = Object.assign({}, DEFAULTS, store.get('settings',{}));
+// la box (Free) est maintenant prélevée sur Revolut : on la reconnaît comme charge fixe
+(S.fixed||[]).forEach(f=>{ if(/^Box/i.test(f.n) && !f.kw){ f.kw='Free'; f.day=f.day||17; store.set('settings',S); } });
 S.goals = Object.assign({}, DEFAULTS.goals, S.goals||{});
 let TXS = store.get('tx',[]);          // toutes les opérations importées
 let OVR = store.get('overrides',{});   // catégorie choisie à la main, par commerçant
