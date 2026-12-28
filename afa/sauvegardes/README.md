@@ -19,6 +19,8 @@ Ces copies sont donc la seule façon de revenir en arrière hors plateforme.
 | `github-pages-avant-correctif-2026-12-02.html` | Idem pour GitHub Pages — contenait une version intermédiaire du correctif, depuis remplacée. |
 | `afa-public-2026-12-02-selection-corrigee.html` | La version déployée : duel sans compte + sélection des questions corrigée. |
 | `patch-public.py` | Le script qui fabrique la version publique à partir de l'originale. Reproductible : il échoue plutôt que d'appliquer un correctif à moitié. |
+| `patch-public-v61.py` | À passer **après** `patch-public-v58.py` : seuil de l'examen à 60 % et plafond d'erreurs dans les quiz « difficiles » et « officiels ». |
+| `afa-public-v61-seuil-60-selection-2026-12-28.html` | La version publique qui en résulte, servie par GitHub Pages depuis le 28/12/2026. |
 | `test-logique.js` | Vérifie la sélection des questions hors navigateur, sur des cas contrôlés. |
 
 ## Ce que fabrique `patch-public.py`
