@@ -1,30 +1,5 @@
 [
  {
-  "date": "2026-07-08",
-  "top": [
-   {
-    "symbol": "RLAY",
-    "score": 87
-   },
-   {
-    "symbol": "NSA",
-    "score": 83
-   },
-   {
-    "symbol": "KOP",
-    "score": 83
-   },
-   {
-    "symbol": "EWTX",
-    "score": 83
-   },
-   {
-    "symbol": "PNTG",
-    "score": 82
-   }
-  ]
- },
- {
   "date": "2026-07-09",
   "top": [
    {
@@ -2992,6 +2967,31 @@
    {
     "symbol": "ANET",
     "score": 79
+   },
+   {
+    "symbol": "EXLS",
+    "score": 78
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "top": [
+   {
+    "symbol": "CKX",
+    "score": 80
+   },
+   {
+    "symbol": "HNGE",
+    "score": 79
+   },
+   {
+    "symbol": "ANET",
+    "score": 78
+   },
+   {
+    "symbol": "ANF",
+    "score": 78
    },
    {
     "symbol": "EXLS",
