@@ -1,594 +1,580 @@
 # ◆ Oracle Bourse — screener quotidien du marché US
 
-Généré le **2026-12-31 01:57 UTC**
+Généré le **2027-01-01 02:08 UTC**
 
-**5352** actions cotées répertoriées → **5266** scannées (technique + momentum) → **513** analysées en profondeur (+ fondamentaux/news) · 2 en échec
+**5353** actions cotées répertoriées → **5270** scannées (technique + momentum) → **515** analysées en profondeur (+ fondamentaux/news) · 2 en échec
 
 > ⚠️ Analyse statistique automatique — **pas un conseil financier**. Aucune garantie.
 
 ## 🌊 5 « avant la vague » du jour
 
-### 🌊 Avant la vague — ZIM (ZIM Integrated Shipping Services Ltd.) · 76/100
-**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+53 %/an), ses bénéfices sont en forte hausse (+575 %/an). Elle a déjà pris +18 % en 3 mois, elle est au plus haut de l'année.
+### 🌊 Avant la vague — ZIM (ZIM Integrated Shipping Services Ltd.) · 77/100
+**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+53 %/an), ses bénéfices sont en forte hausse (+575 %/an). Elle a déjà pris +15 % en 3 mois, elle est au plus haut de l'année.
 
 *Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 26%, confiance 100%.
-- ▲ RSI 14 j : 70 — dynamique haussière saine
+- ▲ RSI 14 j : 67 — dynamique haussière saine
 - ▲ MACD : positif, en baisse — haussier mais s'essouffle
 - ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +5.1 %/mois — tendance haussière
+- ▲ Tendance 60 j : +5.3 %/mois — tendance haussière
 
-### 🌊 Avant la vague — FOXA (Fox Corporation) · 75/100
-**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+22 %/an), ses bénéfices sont en forte hausse (+67 %/an). Elle a déjà pris +19 % en 3 mois, elle est au plus haut de l'année.
-
-*Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 33%, confiance 100%.
-- ▲ RSI 14 j : 69 — dynamique haussière saine
-- ▲ MACD : positif, en hausse — accélération haussière
-- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +4.8 %/mois — tendance haussière
-
-### 🌊 Avant la vague — FOX (Fox Corporation) · 75/100
-**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+22 %/an), ses bénéfices sont en forte hausse (+67 %/an). Elle a déjà pris +19 % en 3 mois, elle est au plus haut de l'année.
+### 🌊 Avant la vague — FOX (Fox Corporation) · 74/100
+**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+22 %/an), ses bénéfices sont en forte hausse (+67 %/an). Elle a déjà pris +18 % en 3 mois, elle est au plus haut de l'année.
 
 *Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 32%, confiance 100%.
 - ▲ RSI 14 j : 68 — dynamique haussière saine
-- ▲ MACD : positif, en hausse — accélération haussière
-- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +4.8 %/mois — tendance haussière
-
-### 🌊 Avant la vague — ENSG (The Ensign Group, Inc.) · 70/100
-**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+15 %/an), ses bénéfices sont en forte hausse (+24 %/an). Elle a déjà pris +14 % en 3 mois, sa tendance de fond est haussière.
-
-*Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 31%, confiance 100%.
-- ▲ RSI 14 j : 64 — dynamique haussière saine
 - ▲ MACD : positif, en baisse — haussier mais s'essouffle
 - ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +5.2 %/mois — tendance haussière
+- ▲ Tendance 60 j : +5.0 %/mois — tendance haussière
+
+### 🌊 Avant la vague — FOXA (Fox Corporation) · 73/100
+**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+22 %/an), ses bénéfices sont en forte hausse (+67 %/an). Elle a déjà pris +18 % en 3 mois, elle est au plus haut de l'année.
+
+*Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 32%, confiance 100%.
+- ▲ RSI 14 j : 68 — dynamique haussière saine
+- ▲ MACD : positif, en baisse — haussier mais s'essouffle
+- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
+- ▲ Tendance 60 j : +4.9 %/mois — tendance haussière
+
+### 🌊 Avant la vague — WELL (Welltower Inc.) · 70/100
+**Pourquoi cette action :** Son chiffre d'affaires progresse vite (+38 %/an), ses bénéfices sont en forte hausse (+30 %/an). Elle a déjà pris +14 % en 3 mois, elle est au plus haut de l'année.
+
+*Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 22%, confiance 100%.
+- ▲ RSI 14 j : 63 — dynamique haussière saine
+- ▲ MACD : positif, en baisse — haussier mais s'essouffle
+- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
+- ▲ Tendance 60 j : +4.9 %/mois — tendance haussière
 
 ### 🌊 Avant la vague — CHEF (The Chefs' Warehouse, Inc.) · 71/100
-**Pourquoi cette action :** Ses bénéfices sont en forte hausse (+50 %/an), et sa croissance n'est pas encore payée au prix fort. Elle a déjà pris +6 % en 3 mois, elle est au plus haut de l'année.
+**Pourquoi cette action :** Ses bénéfices sont en forte hausse (+50 %/an), et sa croissance n'est pas encore payée au prix fort. Elle a déjà pris +5 % en 3 mois, elle est au plus haut de l'année.
 
-*Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 35%, confiance 100%.
-- ▲ RSI 14 j : 69 — dynamique haussière saine
+*Ressort comprimé : base resserrée, proche d'une cassure, cours pas encore envolé.* — volatilité 34%, confiance 100%.
+- ▲ RSI 14 j : 67 — dynamique haussière saine
 - ▲ MACD : positif, en baisse — haussier mais s'essouffle
 - ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +1.3 %/mois — tendance haussière
+- ▲ Tendance 60 j : +1.7 %/mois — tendance haussière
 
 
 ## Classement complet
 
 | # | Titre | Score | Verdict | Tech. | Mom. | Fond. | Sent. | Conf. | Origine |
 |---|-------|------:|---------|------:|-----:|------:|------:|------:|---------|
-| 1 | **CKX** (CKX Lands, Inc.) | **80** | 🚀 Explosif (risqué) | 80 | 91 | 82 | 70 | 100 % | 🔍 scan marché |
-| 2 | **AVPT** (AvePoint, Inc.) | **80** | 🚀 Fort potentiel | 86 | 82 | 73 | 78 | 100 % | 🔍 scan marché |
-| 3 | **HNGE** (Hinge Health, Inc.) | **79** | 🚀 Fort potentiel | 81 | 92 | 81 | 62 | 100 % | 🔍 scan marché |
-| 4 | **ANET** (Arista Networks, Inc.) | **79** | 🚀 Explosif (risqué) | 79 | 83 | 82 | 71 | 100 % | ⭐ favori |
-| 5 | **V** (Visa Inc.) | **78** | 🚀 Fort potentiel | 83 | 82 | 75 | 73 | 100 % | ⭐ favori |
-| 6 | **QLYS** (Qualys, Inc.) | **78** | 🚀 Explosif (risqué) | 84 | 90 | 77 | 60 | 100 % | 🔍 scan marché |
-| 7 | **EXLS** (ExlService Holdings, Inc.) | **77** | 🚀 Fort potentiel | 85 | 69 | 75 | 74 | 100 % | 🔍 scan marché |
-| 8 | **PLMR** (Palomar Holdings, Inc.) | **77** | 🚀 Fort potentiel | 84 | 79 | 77 | 64 | 100 % | 🔍 scan marché |
-| 9 | **CLMB** (Climb Global Solutions, Inc.) | **77** | 🚀 Explosif (risqué) | 86 | 77 | 69 | 72 | 100 % | 🔍 scan marché |
-| 10 | **ZIM** (ZIM Integrated Shipping Services Ltd.) | **76** | 🚀 Fort potentiel | 78 | 91 | 79 | 59 | 100 % | 🔍 scan marché |
-| 11 | **TRGP** (Targa Resources Corp.) | **76** | 🚀 Fort potentiel | 81 | 87 | 71 | 68 | 100 % | 🔍 scan marché |
-| 12 | **MGNI** (Magnite, Inc.) | **76** | 🚀 Explosif (risqué) | 82 | 92 | 77 | 52 | 100 % | 🔍 scan marché |
-| 13 | **PLTR** (Palantir Technologies Inc.) | **76** | 🚀 Explosif (risqué) | 73 | 87 | 83 | 64 | 100 % | ⭐ favori |
-| 14 | **YOU** (Clear Secure, Inc.) | **76** | 🚀 Explosif (risqué) | 83 | 67 | 82 | 61 | 100 % | 🔍 scan marché |
-| 15 | **ECO** (Okeanis Eco Tankers Corp.) | **76** | 🚀 Explosif (risqué) | 70 | 90 | 83 | 64 | 100 % | 🔍 scan marché |
-| 16 | **BB** (BlackBerry Limited) | **76** | 🚀 Explosif (risqué) | 78 | 84 | 73 | 69 | 100 % | 🔍 scan marché |
-| 17 | **PBA** (Pembina Pipeline Corporation) | **76** | 🚀 Fort potentiel | 81 | 83 | 72 | 66 | 100 % | 🔍 scan marché |
-| 18 | **CMBT** (Cmb.Tech NV) | **76** | 🚀 Fort potentiel | 75 | 89 | 77 | 64 | 100 % | 🔍 scan marché |
-| 19 | **FTNT** (Fortinet, Inc.) | **75** | 🚀 Explosif (risqué) | 70 | 85 | 79 | 72 | 100 % | 🔍 scan marché |
-| 20 | **DCBO** (Docebo Inc.) | **75** | 🚀 Fort potentiel | 84 | 82 | 78 | 51 | 100 % | 🔍 scan marché |
-| 21 | **ANF** (Abercrombie & Fitch Co.) | **75** | 🚀 Explosif (risqué) | 81 | 72 | 78 | 64 | 100 % | 🔍 scan marché |
-| 22 | **FOX** (Fox Corporation) | **75** | 🚀 Fort potentiel | 81 | 92 | 77 | 50 | 100 % | 🔍 scan marché |
-| 23 | **MA** (Mastercard Incorporated) | **75** | 🚀 Fort potentiel | 83 | 78 | 73 | 63 | 100 % | ⭐ favori |
-| 24 | **NYT** (The New York Times Company) | **75** | 🚀 Fort potentiel | 75 | 83 | 72 | 75 | 100 % | 🔍 scan marché |
-| 25 | **CRCT** (Cricut, Inc.) | **75** | 🚀 Explosif (risqué) | 74 | 80 | 76 | 73 | 100 % | 🔍 scan marché |
-| 26 | **TP** (Ticketplus Ltd.) | **75** | 🚀 Fort potentiel | 75 | 90 | 85 | 50 | 100 % | 🔍 scan marché |
-| 27 | **OSPN** (OneSpan Inc.) | **75** | 🚀 Explosif (risqué) | 86 | 80 | 76 | 51 | 100 % | 🔍 scan marché |
-| 28 | **APP** (AppLovin Corporation) | **75** | 🚀 Explosif (risqué) | 73 | 78 | 86 | 59 | 100 % | 🔍 scan marché |
-| 29 | **PGNY** (Progyny, Inc.) | **75** | 📈 Configuration haussière | 86 | 75 | 67 | 66 | 100 % | 🔍 scan marché |
-| 30 | **FLOC** (Flowco Holdings Inc.) | **75** | 📈 Configuration haussière | 78 | 73 | 79 | 64 | 100 % | 🔍 scan marché |
-| 31 | **INSW** (International Seaways, Inc.) | **75** | 📈 Configuration haussière | 70 | 83 | 84 | 62 | 100 % | 🔍 scan marché |
-| 32 | **FOXA** (Fox Corporation) | **75** | 📈 Configuration haussière | 81 | 92 | 76 | 49 | 100 % | 🔍 scan marché |
-| 33 | **NDAQ** (Nasdaq, Inc.) | **75** | 📈 Configuration haussière | 85 | 83 | 71 | 55 | 100 % | 🔍 scan marché |
-| 34 | **RSVR** (Reservoir Media, Inc.) | **75** | 📈 Configuration haussière | 81 | 89 | 60 | 74 | 100 % | 🔍 scan marché |
-| 35 | **DIS** (The Walt Disney Company) | **75** | 📈 Configuration haussière | 85 | 83 | 71 | 55 | 100 % | 🔍 scan marché |
-| 36 | **ALEC** (Alector, Inc.) | **75** | 📈 Configuration haussière | 70 | 78 | 77 | 77 | 100 % | 🔍 scan marché |
-| 37 | **MSCI** (MSCI Inc.) | **74** | 📈 Configuration haussière | 81 | 75 | 72 | 66 | 100 % | 🔍 scan marché |
-| 38 | **NUE** (Nucor Corporation) | **74** | 📈 Configuration haussière | 80 | 86 | 69 | 64 | 100 % | 🔍 scan marché |
-| 39 | **PAYS** (Paysign, Inc.) | **74** | 📈 Configuration haussière | 67 | 87 | 74 | 79 | 100 % | 🔍 scan marché |
-| 40 | **AVGO** (Broadcom Inc.) | **74** | 📈 Configuration haussière | 71 | 76 | 85 | 63 | 100 % | ⭐ favori |
-| 41 | **TKO** (TKO Group Holdings, Inc.) | **74** | 📈 Configuration haussière | 81 | 86 | 73 | 56 | 100 % | 🔍 scan marché |
-| 42 | **SBGI** (Sinclair, Inc.) | **74** | 📈 Configuration haussière | 83 | 85 | 69 | 60 | 100 % | 🔍 scan marché |
-| 43 | **RELY** (Remitly Global, Inc.) | **74** | 📈 Configuration haussière | 76 | 84 | 82 | 52 | 100 % | 🔍 scan marché |
-| 44 | **IRWD** (Ironwood Pharmaceuticals, Inc.) | **74** | 📈 Configuration haussière | 71 | 85 | 84 | 56 | 100 % | 🔍 scan marché |
-| 45 | **PANL** (Pangaea Logistics Solutions Ltd.) | **74** | 📈 Configuration haussière | 83 | 90 | 71 | 51 | 100 % | 🔍 scan marché |
-| 46 | **OOMA** (Ooma, Inc.) | **74** | 📈 Configuration haussière | 77 | 89 | 72 | 61 | 100 % | 🔍 scan marché |
-| 47 | **GEN** (Gen Digital Inc.) | **74** | 📈 Configuration haussière | 86 | 77 | 71 | 54 | 100 % | 🔍 scan marché |
-| 48 | **ZS** (Zscaler, Inc.) | **74** | 📈 Configuration haussière | 84 | 92 | 55 | 71 | 100 % | 🔍 scan marché |
-| 49 | **FEIM** (Frequency Electronics, Inc.) | **74** | 📈 Configuration haussière | 78 | 82 | 67 | 70 | 100 % | 🔍 scan marché |
-| 50 | **CON** (Concentra Group Holdings Parent, Inc.) | **74** | 📈 Configuration haussière | 84 | 81 | 71 | 55 | 100 % | 🔍 scan marché |
-| 51 | **OKTA** (Okta, Inc.) | **74** | 📈 Configuration haussière | 80 | 87 | 70 | 59 | 100 % | 🔍 scan marché |
-| 52 | **CBOE** (Cboe Global Markets, Inc.) | **74** | 📈 Configuration haussière | 78 | 80 | 80 | 52 | 100 % | 🔍 scan marché |
-| 53 | **EXPD** (Expeditors International of Washington, ) | **74** | 📈 Configuration haussière | 79 | 77 | 70 | 66 | 100 % | 🔍 scan marché |
-| 54 | **IA** (Innovative Solutions and Support, Inc.) | **74** | 📈 Configuration haussière | 74 | 86 | 66 | 76 | 100 % | 🔍 scan marché |
-| 55 | **THC** (Tenet Healthcare Corporation) | **73** | 📈 Configuration haussière | 79 | 86 | 74 | 54 | 100 % | 🔍 scan marché |
-| 56 | **TENB** (Tenable Holdings, Inc.) | **73** | 📈 Configuration haussière | 86 | 87 | 62 | 59 | 100 % | 🔍 scan marché |
-| 57 | **DHT** (DHT Holdings, Inc.) | **73** | 📈 Configuration haussière | 71 | 88 | 84 | 51 | 100 % | 🔍 scan marché |
-| 58 | **CVLT** (Commvault Systems, Inc.) | **73** | 📈 Configuration haussière | 83 | 88 | 65 | 57 | 100 % | 🔍 scan marché |
-| 59 | **LSCC** (Lattice Semiconductor Corporation) | **73** | 📈 Configuration haussière | 78 | 84 | 67 | 67 | 100 % | 🔍 scan marché |
-| 60 | **SIF** (SIFCO Industries, Inc.) | **73** | 📈 Configuration haussière | 72 | 83 | 65 | 81 | 100 % | 🔍 scan marché |
-| 61 | **AII** (American Integrity Insurance Group, Inc.) | **73** | 📈 Configuration haussière | 79 | 73 | 80 | 53 | 100 % | 🔍 scan marché |
-| 62 | **NEXN** (Nexxen International Ltd.) | **73** | 📈 Configuration haussière | 77 | 84 | 70 | 64 | 100 % | 🔍 scan marché |
-| 63 | **TPC** (Tutor Perini Corporation) | **73** | 📈 Configuration haussière | 86 | 87 | 63 | 57 | 100 % | 🔍 scan marché |
-| 64 | **CARS** (Cars.com Inc.) | **73** | 📈 Configuration haussière | 75 | 92 | 70 | 62 | 100 % | 🔍 scan marché |
-| 65 | **CBNA** (Chain Bridge Bancorp, Inc.) | **73** | 📈 Configuration haussière | 80 | 75 | 81 | 49 | 100 % | 🔍 scan marché |
-| 66 | **SLDE** (Slide Insurance Holdings, Inc.) | **73** | 📈 Configuration haussière | 69 | 87 | 86 | 51 | 100 % | 🔍 scan marché |
-| 67 | **GENC** (Gencor Industries, Inc.) | **73** | 📈 Configuration haussière | 75 | 87 | 79 | 50 | 100 % | 🔍 scan marché |
-| 68 | **BAM** (Brookfield Asset Management Ltd.) | **73** | 📈 Configuration haussière | 79 | 60 | 85 | 54 | 100 % | 🔍 scan marché |
-| 69 | **AMC** (AMC Entertainment Holdings, Inc.) | **73** | 📈 Configuration haussière | 80 | 90 | 56 | 73 | 100 % | 🔍 scan marché |
-| 70 | **ICCC** (ImmuCell Corporation) | **73** | 📈 Configuration haussière | 73 | 90 | 73 | 59 | 100 % | 🔍 scan marché |
-| 71 | **ZETA** (Zeta Global Holdings Corp.) | **73** | 📈 Configuration haussière | 75 | 82 | 66 | 73 | 100 % | 🔍 scan marché |
-| 72 | **SHOP** (Shopify Inc.) | **73** | 📈 Configuration haussière | 71 | 89 | 72 | 64 | 100 % | ⭐ favori |
-| 73 | **APT** (Alpha Pro Tech, Ltd.) | **73** | 📈 Configuration haussière | 82 | 80 | 74 | 51 | 100 % | 🔍 scan marché |
-| 74 | **ASC** (Ardmore Shipping Corporation) | **73** | 📈 Configuration haussière | 75 | 89 | 77 | 51 | 100 % | 🔍 scan marché |
-| 75 | **WOR** (Worthington Enterprises, Inc.) | **73** | 📈 Configuration haussière | 73 | 82 | 68 | 72 | 100 % | 🔍 scan marché |
-| 76 | **IDXX** (IDEXX Laboratories, Inc.) | **73** | 📈 Configuration haussière | 80 | 68 | 70 | 68 | 100 % | 🔍 scan marché |
-| 77 | **UFPT** (UFP Technologies, Inc.) | **73** | 📈 Configuration haussière | 77 | 65 | 71 | 73 | 100 % | 🔍 scan marché |
-| 78 | **TRMD** (TORM plc) | **73** | 📈 Configuration haussière | 70 | 88 | 83 | 50 | 100 % | 🔍 scan marché |
-| 79 | **NATL** (NCR Atleos Corporation) | **73** | 📈 Configuration haussière | 81 | 84 | 68 | 57 | 100 % | 🔍 scan marché |
-| 80 | **CPAY** (Corpay, Inc.) | **73** | 📈 Configuration haussière | 80 | 77 | 74 | 54 | 100 % | 🔍 scan marché |
-| 81 | **SHIP** (Seanergy Maritime Holdings Corp) | **73** | 📈 Configuration haussière | 72 | 81 | 84 | 51 | 100 % | 🔍 scan marché |
-| 82 | **ADP** (Automatic Data Processing, Inc.) | **73** | 📈 Configuration haussière | 84 | 71 | 68 | 61 | 100 % | 🔍 scan marché |
-| 83 | **FWONK** (Formula One Group) | **73** | 📈 Configuration haussière | 79 | 79 | 61 | 73 | 100 % | 🔍 scan marché |
-| 84 | **PLX** (Protalix BioTherapeutics, Inc.) | **72** | 📈 Configuration haussière | 73 | 78 | 84 | 50 | 100 % | 🔍 scan marché |
-| 85 | **BNED** (Barnes & Noble Education, Inc.) | **72** | 📈 Configuration haussière | 82 | 92 | 63 | 55 | 100 % | 🔍 scan marché |
-| 86 | **MPWR** (Monolithic Power Systems, Inc.) | **72** | 📈 Configuration haussière | 71 | 67 | 78 | 71 | 100 % | ⭐ favori |
-| 87 | **CSCO** (Cisco Systems, Inc.) | **72** | 📈 Configuration haussière | 73 | 87 | 72 | 61 | 100 % | 🔍 scan marché |
-| 88 | **WTW** (Willis Towers Watson Public Limited Comp) | **72** | 📈 Configuration haussière | 84 | 67 | 61 | 73 | 100 % | 🔍 scan marché |
-| 89 | **SONO** (Sonos, Inc.) | **72** | 📈 Configuration haussière | 78 | 85 | 68 | 59 | 100 % | 🔍 scan marché |
-| 90 | **ZIP** (ZipRecruiter, Inc.) | **72** | 📈 Configuration haussière | 85 | 76 | 62 | 62 | 100 % | 🔍 scan marché |
-| 91 | **EXTR** (Extreme Networks, Inc.) | **72** | 📈 Configuration haussière | 82 | 85 | 60 | 63 | 100 % | 🔍 scan marché |
-| 92 | **ATEN** (A10 Networks, Inc.) | **72** | 📈 Configuration haussière | 75 | 90 | 70 | 57 | 100 % | 🔍 scan marché |
-| 93 | **BIIB** (Biogen Inc.) | **72** | 📈 Configuration haussière | 78 | 89 | 61 | 65 | 100 % | 🔍 scan marché |
-| 94 | **AER** (AerCap Holdings N.V.) | **72** | 📈 Configuration haussière | 85 | 78 | 59 | 64 | 100 % | 🔍 scan marché |
-| 95 | **TNK** (Teekay Tankers Ltd.) | **72** | 📈 Configuration haussière | 69 | 80 | 86 | 50 | 100 % | 🔍 scan marché |
-| 96 | **CME** (CME Group Inc.) | **72** | 📈 Configuration haussière | 83 | 80 | 70 | 50 | 100 % | 🔍 scan marché |
-| 97 | **TDG** (TransDigm Group Incorporated) | **72** | 📈 Configuration haussière | 75 | 79 | 79 | 51 | 100 % | 🔍 scan marché |
-| 98 | **UI** (Ubiquiti Inc.) | **72** | 📈 Configuration haussière | 69 | 92 | 79 | 51 | 100 % | 🔍 scan marché |
-| 99 | **VRSN** (VeriSign, Inc.) | **72** | 📈 Configuration haussière | 81 | 86 | 63 | 59 | 100 % | 🔍 scan marché |
-| 100 | **RBRK** (Rubrik, Inc.) | **72** | 📈 Configuration haussière | 78 | 89 | 52 | 77 | 100 % | 🔍 scan marché |
-| 101 | **MO** (Altria Group, Inc.) | **72** | 📈 Configuration haussière | 80 | 68 | 72 | 61 | 100 % | 🔍 scan marché |
-| 102 | **OKE** (ONEOK, Inc.) | **72** | 📈 Configuration haussière | 76 | 82 | 70 | 59 | 100 % | 🔍 scan marché |
-| 103 | **MRSH** (Marsh & McLennan Companies, Inc.) | **72** | 📈 Configuration haussière | 84 | 66 | 65 | 64 | 100 % | 🔍 scan marché |
-| 104 | **PMTS** (CPI Card Group Inc.) | **72** | 📈 Configuration haussière | 78 | 83 | 73 | 50 | 100 % | 🔍 scan marché |
-| 105 | **EROK** (EagleRock Land LLC) | **72** | 📈 Configuration haussière | 79 | 70 | 70 | 63 | 100 % | 🔍 scan marché |
-| 106 | **VAI** (Valor Energy Inc.) | **72** | 📈 Configuration haussière | 88 | 91 | 33 | 87 | 100 % | 🔍 scan marché |
-| 107 | **VAC** (Marriott Vacations Worldwide Corporation) | **72** | 📈 Configuration haussière | 84 | 89 | 55 | 62 | 100 % | 🔍 scan marché |
-| 108 | **APPN** (Appian Corporation) | **72** | 📈 Configuration haussière | 80 | 73 | 68 | 61 | 100 % | 🔍 scan marché |
-| 109 | **FRO** (Frontline plc) | **72** | 📈 Configuration haussière | 69 | 84 | 83 | 50 | 100 % | 🔍 scan marché |
-| 110 | **HAE** (Haemonetics Corporation) | **72** | 📈 Configuration haussière | 79 | 90 | 68 | 52 | 100 % | 🔍 scan marché |
-| 111 | **GIB** (CGI Inc.) | **72** | 📈 Configuration haussière | 79 | 79 | 69 | 57 | 100 % | 🔍 scan marché |
-| 112 | **QSR** (Restaurant Brands International Inc.) | **72** | 📈 Configuration haussière | 82 | 80 | 70 | 50 | 100 % | 🔍 scan marché |
-| 113 | **SMC** (Summit Midstream Corporation) | **72** | 📈 Configuration haussière | 82 | 90 | 57 | 62 | 100 % | 🔍 scan marché |
-| 114 | **PTGX** (Protagonist Therapeutics, Inc.) | **71** | 📈 Configuration haussière | 75 | 80 | 82 | 44 | 100 % | 🔍 scan marché |
-| 115 | **IOT** (Samsara Inc.) | **71** | 📈 Configuration haussière | 73 | 84 | 69 | 62 | 100 % | 🔍 scan marché |
-| 116 | **IBM** (International Business Machines Corporat) | **71** | 📈 Configuration haussière | 75 | 81 | 70 | 61 | 100 % | 🔍 scan marché |
-| 117 | **REGN** (Regeneron Pharmaceuticals, Inc.) | **71** | 📈 Configuration haussière | 79 | 78 | 74 | 50 | 100 % | 🔍 scan marché |
-| 118 | **CVNA** (Carvana Co.) | **71** | 📈 Configuration haussière | 75 | 83 | 74 | 51 | 100 % | 🔍 scan marché |
-| 119 | **META** (Meta Platforms, Inc.) | **71** | 📈 Configuration haussière | 69 | 74 | 80 | 61 | 100 % | ⭐ favori |
-| 120 | **ETON** (Eton Pharmaceuticals, Inc.) | **71** | 📈 Configuration haussière | 67 | 61 | 82 | 71 | 100 % | ⭐ favori |
-| 121 | **NRP** (Natural Resource Partners L.P.) | **71** | 📈 Configuration haussière | 80 | 85 | 69 | 50 | 100 % | 🔍 scan marché |
-| 122 | **RNW** (ReNew Energy Global Plc) | **71** | 📈 Configuration haussière | 76 | 67 | 66 | 74 | 100 % | 🔍 scan marché |
-| 123 | **XRN** (Chiron Real Estate Inc.) | **71** | 📈 Configuration haussière | 79 | 75 | 74 | 50 | 100 % | 🔍 scan marché |
-| 124 | **KMDA** (Kamada Ltd.) | **71** | 📈 Configuration haussière | 82 | 77 | 69 | 50 | 100 % | 🔍 scan marché |
-| 125 | **ICE** (Intercontinental Exchange, Inc.) | **71** | 📈 Configuration haussière | 84 | 78 | 63 | 56 | 100 % | 🔍 scan marché |
-| 126 | **TASK** (TaskUs, Inc.) | **71** | 📈 Configuration haussière | 73 | 84 | 61 | 73 | 100 % | 🔍 scan marché |
-| 127 | **GENVR** (Gen Digital Inc.) | **71** | 📈 Configuration haussière | 76 | 74 | 75 | 54 | 100 % | 🔍 scan marché |
-| 128 | **FWONA** (Formula One Group) | **71** | 📈 Configuration haussière | 78 | 78 | 61 | 68 | 100 % | 🔍 scan marché |
-| 129 | **LFTO** (Liftoff Mobile, Inc.) | **71** | 📈 Configuration haussière | 76 | 75 | 76 | 51 | 100 % | 🔍 scan marché |
-| 130 | **PANW** (Palo Alto Networks, Inc.) | **71** | 📈 Configuration haussière | 78 | 90 | 58 | 64 | 100 % | ⭐ favori |
-| 131 | **LOAR** (Loar Holdings Inc.) | **71** | 📈 Configuration haussière | 80 | 81 | 62 | 62 | 100 % | 🔍 scan marché |
-| 132 | **CHEF** (The Chefs' Warehouse, Inc.) | **71** | 📈 Configuration haussière | 75 | 83 | 67 | 59 | 100 % | 🔍 scan marché |
-| 133 | **IBN** (ICICI Bank Limited) | **71** | 📈 Configuration haussière | 77 | 76 | 72 | 54 | 100 % | 🔍 scan marché |
-| 134 | **MCK** (McKesson Corporation) | **71** | 📈 Configuration haussière | 83 | 77 | 58 | 63 | 100 % | 🔍 scan marché |
-| 135 | **CTAS** (Cintas Corporation) | **71** | 📈 Configuration haussière | 81 | 76 | 68 | 53 | 100 % | 🔍 scan marché |
-| 136 | **PNRG** (PrimeEnergy Resources Corporation) | **71** | 📈 Configuration haussière | 80 | 76 | 58 | 71 | 100 % | 🔍 scan marché |
-| 137 | **VLTO** (Veralto Corporation) | **71** | 📈 Configuration haussière | 77 | 65 | 64 | 74 | 100 % | 🔍 scan marché |
-| 138 | **GTN** (Gray Media, Inc.) | **71** | 📈 Configuration haussière | 79 | 92 | 59 | 58 | 100 % | 🔍 scan marché |
-| 139 | **LTC** (LTC Properties, Inc.) | **71** | 📈 Configuration haussière | 74 | 74 | 79 | 50 | 100 % | 🔍 scan marché |
-| 140 | **PSX** (Phillips 66) | **71** | 📈 Configuration haussière | 68 | 80 | 77 | 60 | 100 % | 🔍 scan marché |
-| 141 | **ALLT** (Allot Ltd.) | **71** | 📈 Configuration haussière | 75 | 83 | 67 | 60 | 100 % | 🔍 scan marché |
-| 142 | **U** (Unity Software Inc.) | **71** | 📈 Configuration haussière | 85 | 76 | 55 | 64 | 100 % | 🔍 scan marché |
-| 143 | **DRI** (Darden Restaurants, Inc.) | **71** | 📈 Configuration haussière | 85 | 71 | 57 | 66 | 100 % | 🔍 scan marché |
-| 144 | **LNG** (Cheniere Energy, Inc.) | **71** | 📈 Configuration haussière | 74 | 77 | 73 | 56 | 100 % | 🔍 scan marché |
-| 145 | **TMO** (Thermo Fisher Scientific Inc.) | **70** | 📈 Configuration haussière | 77 | 85 | 61 | 62 | 100 % | 🔍 scan marché |
-| 146 | **DGX** (Quest Diagnostics Incorporated) | **70** | 📈 Configuration haussière | 78 | 83 | 64 | 58 | 100 % | 🔍 scan marché |
-| 147 | **ARDT** (Ardent Health, Inc.) | **70** | 📈 Configuration haussière | 80 | 77 | 65 | 56 | 100 % | 🔍 scan marché |
-| 148 | **EPD** (Enterprise Products Partners L.P.) | **70** | 📈 Configuration haussière | 77 | 77 | 68 | 58 | 100 % | 🔍 scan marché |
-| 149 | **GD** (General Dynamics Corporation) | **70** | 📈 Configuration haussière | 77 | 79 | 65 | 61 | 100 % | 🔍 scan marché |
-| 150 | **AMGN** (Amgen Inc.) | **70** | 📈 Configuration haussière | 75 | 70 | 70 | 63 | 100 % | 🔍 scan marché |
-| 151 | **FROG** (JFrog Ltd.) | **70** | 📈 Configuration haussière | 86 | 67 | 57 | 66 | 100 % | 🔍 scan marché |
-| 152 | **NXST** (Nexstar Media Group, Inc.) | **70** | 📈 Configuration haussière | 80 | 71 | 72 | 52 | 100 % | 🔍 scan marché |
-| 153 | **MEDP** (Medpace Holdings, Inc.) | **70** | 📈 Configuration haussière | 71 | 78 | 75 | 56 | 100 % | 🔍 scan marché |
-| 154 | **PUBM** (PubMatic, Inc.) | **70** | 📈 Configuration haussière | 81 | 92 | 58 | 54 | 100 % | 🔍 scan marché |
-| 155 | **KNTK** (Kinetik Holdings Inc.) | **70** | 📈 Configuration haussière | 82 | 64 | 70 | 55 | 100 % | 🔍 scan marché |
-| 156 | **COR** (Cencora, Inc.) | **70** | 📈 Configuration haussière | 82 | 81 | 54 | 67 | 100 % | 🔍 scan marché |
-| 157 | **SPGI** (S&P Global Inc.) | **70** | 📈 Configuration haussière | 78 | 76 | 66 | 59 | 100 % | 🔍 scan marché |
-| 158 | **ATI** (ATI Inc.) | **70** | 📈 Configuration haussière | 78 | 82 | 67 | 51 | 100 % | 🔍 scan marché |
-| 159 | **KMI** (Kinder Morgan, Inc.) | **70** | 📈 Configuration haussière | 77 | 78 | 66 | 58 | 100 % | 🔍 scan marché |
-| 160 | **CHWY** (Chewy, Inc.) | **70** | 📈 Configuration haussière | 74 | 89 | 65 | 58 | 100 % | 🔍 scan marché |
-| 161 | **SB** (Safe Bulkers, Inc.) | **70** | 📈 Configuration haussière | 76 | 85 | 70 | 50 | 100 % | 🔍 scan marché |
-| 162 | **AJG** (Arthur J. Gallagher & Co.) | **70** | 📈 Configuration haussière | 84 | 64 | 65 | 58 | 100 % | 🔍 scan marché |
-| 163 | **RTX** (RTX Corporation) | **70** | 📈 Configuration haussière | 75 | 80 | 67 | 60 | 100 % | 🔍 scan marché |
-| 164 | **ABBV** (AbbVie Inc.) | **70** | 📈 Configuration haussière | 79 | 73 | 69 | 54 | 100 % | 🔍 scan marché |
-| 165 | **WELL** (Welltower Inc.) | **70** | 📈 Configuration haussière | 79 | 83 | 62 | 56 | 100 % | 🔍 scan marché |
-| 166 | **VRSK** (Verisk Analytics, Inc.) | **70** | 📈 Configuration haussière | 82 | 77 | 66 | 51 | 100 % | 🔍 scan marché |
-| 167 | **RPD** (Rapid7, Inc.) | **70** | 📈 Configuration haussière | 84 | 87 | 42 | 74 | 100 % | 🔍 scan marché |
-| 168 | **FENC** (Fennec Pharmaceuticals Inc.) | **70** | 📈 Configuration haussière | 74 | 93 | 67 | 50 | 100 % | 🔍 scan marché |
-| 169 | **ENSG** (The Ensign Group, Inc.) | **70** | 📈 Configuration haussière | 76 | 85 | 64 | 57 | 100 % | 🔍 scan marché |
-| 170 | **OMSE** (OMS Energy Technologies Inc.) | **70** | 📈 Configuration haussière | 77 | 89 | 63 | 54 | 100 % | 🔍 scan marché |
-| 171 | **AVAH** (Aveanna Healthcare Holdings Inc.) | **70** | 📈 Configuration haussière | 75 | 83 | 71 | 50 | 100 % | 🔍 scan marché |
-| 172 | **DHR** (Danaher Corporation) | **70** | 📈 Configuration haussière | 76 | 79 | 66 | 58 | 100 % | 🔍 scan marché |
-| 173 | **DPZ** (Domino's Pizza, Inc.) | **70** | 📈 Configuration haussière | 77 | 83 | 61 | 60 | 100 % | 🔍 scan marché |
-| 174 | **CRT** (Cross Timbers Royalty Trust) | **70** | 📈 Configuration haussière | 76 | 64 | 79 | 50 | 100 % | 🔍 scan marché |
-| 175 | **COKE** (Coca-Cola Consolidated, Inc.) | **70** | 📈 Configuration haussière | 83 | 79 | 72 | 38 | 100 % | 🔍 scan marché |
-| 176 | **SOBO** (South Bow Corporation) | **70** | 📈 Configuration haussière | 77 | 81 | 69 | 50 | 100 % | 🔍 scan marché |
-| 177 | **OLLI** (Ollie's Bargain Outlet Holdings, Inc.) | **70** | 📈 Configuration haussière | 76 | 85 | 62 | 58 | 100 % | 🔍 scan marché |
-| 178 | **LMT** (Lockheed Martin Corporation) | **70** | 📈 Configuration haussière | 79 | 76 | 61 | 62 | 100 % | 🔍 scan marché |
-| 179 | **CHT** (Chunghwa Telecom Co., Ltd.) | **70** | 📈 Configuration haussière | 76 | 84 | 68 | 50 | 100 % | 🔍 scan marché |
-| 180 | **TRP** (TC Energy Corporation) | **70** | 📈 Configuration haussière | 77 | 80 | 65 | 56 | 100 % | 🔍 scan marché |
-| 181 | **BOOM** (DMC Global Inc.) | **70** | 📈 Configuration haussière | 82 | 89 | 54 | 56 | 100 % | 🔍 scan marché |
-| 182 | **SN** (SharkNinja, Inc.) | **70** | 📈 Configuration haussière | 75 | 76 | 72 | 53 | 100 % | 🔍 scan marché |
-| 183 | **GNE** (Genie Energy Ltd.) | **70** | 📈 Configuration haussière | 77 | 83 | 66 | 51 | 100 % | 🔍 scan marché |
-| 184 | **ESLT** (Elbit Systems Ltd.) | **70** | 📈 Configuration haussière | 73 | 84 | 61 | 66 | 100 % | 🔍 scan marché |
-| 185 | **OUT** (OUTFRONT Media Inc.) | **70** | 📈 Configuration haussière | 79 | 76 | 68 | 50 | 100 % | 🔍 scan marché |
-| 186 | **CRL** (Charles River Laboratories International) | **70** | 📈 Configuration haussière | 80 | 79 | 60 | 58 | 100 % | 🔍 scan marché |
-| 187 | **CR** (Crane Company) | **69** | 📈 Configuration haussière | 80 | 72 | 65 | 57 | 100 % | 🔍 scan marché |
-| 188 | **WMG** (Warner Music Group Corp.) | **69** | 📈 Configuration haussière | 79 | 80 | 65 | 51 | 100 % | 🔍 scan marché |
-| 189 | **SAIL** (SailPoint, Inc.) | **69** | 📈 Configuration haussière | 82 | 90 | 51 | 60 | 100 % | 🔍 scan marché |
-| 190 | **ARQT** (Arcutis Biotherapeutics, Inc.) | **69** | 📈 Configuration haussière | 78 | 74 | 65 | 56 | 100 % | 🔍 scan marché |
-| 191 | **DUOL** (Duolingo, Inc.) | **69** | 📈 Configuration haussière | 76 | 78 | 65 | 57 | 100 % | 🔍 scan marché |
-| 192 | **ARXS** (Arxis, Inc.) | **69** | 📈 Configuration haussière | 75 | 75 | 72 | 52 | 100 % | 🔍 scan marché |
-| 193 | **MGRT** (Mega Fortune Company Limited) | **69** | 📈 Configuration haussière | 85 | 78 | 35 | 88 | 100 % | 🔍 scan marché |
-| 194 | **MSI** (Motorola Solutions, Inc.) | **69** | 📈 Configuration haussière | 84 | 82 | 58 | 50 | 100 % | 🔍 scan marché |
-| 195 | **GIC** (Global Industrial Company) | **69** | 📈 Configuration haussière | 78 | 77 | 68 | 50 | 100 % | 🔍 scan marché |
-| 196 | **RAL** (Ralliant Corporation) | **69** | 📈 Configuration haussière | 78 | 80 | 65 | 51 | 100 % | 🔍 scan marché |
-| 197 | **PACS** (PACS Group, Inc.) | **69** | 📈 Configuration haussière | 79 | 85 | 56 | 60 | 100 % | 🔍 scan marché |
-| 198 | **NET** (Cloudflare, Inc.) | **69** | 📈 Configuration haussière | 81 | 82 | 50 | 68 | 100 % | 🔍 scan marché |
-| 199 | **SGHT** (Sight Sciences, Inc.) | **69** | 📈 Configuration haussière | 77 | 94 | 46 | 71 | 100 % | 🔍 scan marché |
-| 200 | **RGR** (Sturm, Ruger & Company, Inc.) | **69** | 📈 Configuration haussière | 78 | 75 | 69 | 50 | 100 % | 🔍 scan marché |
-| 201 | **CHKP** (Check Point Software Technologies Ltd.) | **69** | 📈 Configuration haussière | 81 | 82 | 60 | 53 | 100 % | 🔍 scan marché |
-| 202 | **AMZN** (Amazon.com, Inc.) | **69** | 📈 Configuration haussière | 74 | 81 | 62 | 62 | 100 % | ⭐ favori |
-| 203 | **CDW** (CDW Corporation) | **69** | 📈 Configuration haussière | 82 | 73 | 58 | 60 | 100 % | 🔍 scan marché |
-| 204 | **S** (SentinelOne, Inc.) | **69** | 📈 Configuration haussière | 79 | 94 | 49 | 62 | 100 % | 🔍 scan marché |
-| 205 | **MSA** (MSA Safety Incorporated) | **69** | 📈 Configuration haussière | 76 | 77 | 69 | 50 | 100 % | 🔍 scan marché |
-| 206 | **CPA** (Copa Holdings, S.A.) | **69** | 📈 Configuration haussière | 81 | 66 | 67 | 53 | 100 % | 🔍 scan marché |
-| 207 | **CRAI** (CRA International, Inc.) | **69** | 📈 Configuration haussière | 79 | 74 | 64 | 55 | 100 % | 🔍 scan marché |
-| 208 | **PI** (Impinj, Inc.) | **69** | 📈 Configuration haussière | 74 | 84 | 54 | 70 | 100 % | 🔍 scan marché |
-| 209 | **PLUS** (ePlus inc.) | **69** | 📈 Configuration haussière | 82 | 84 | 58 | 50 | 100 % | 🔍 scan marché |
-| 210 | **NRG** (NRG Energy, Inc.) | **69** | 📈 Configuration haussière | 63 | 70 | 69 | 78 | 100 % | ⭐ favori |
-| 211 | **AMPH** (Amphastar Pharmaceuticals, Inc.) | **69** | 📈 Configuration haussière | 79 | 65 | 71 | 50 | 100 % | 🔍 scan marché |
-| 212 | **DG** (Dollar General Corporation) | **69** | 📈 Configuration haussière | 78 | 75 | 64 | 56 | 100 % | 🔍 scan marché |
-| 213 | **RDWR** (Radware Ltd.) | **69** | 📈 Configuration haussière | 77 | 93 | 49 | 67 | 100 % | 🔍 scan marché |
-| 214 | **GDYN** (Grid Dynamics Holdings, Inc.) | **69** | 📈 Configuration haussière | 79 | 75 | 58 | 61 | 100 % | 🔍 scan marché |
-| 215 | **VHI** (Valhi, Inc.) | **69** | 📈 Configuration haussière | 80 | 85 | 52 | 61 | 100 % | 🔍 scan marché |
-| 216 | **SBRA** (Sabra Health Care REIT, Inc.) | **69** | 📈 Configuration haussière | 79 | 80 | 63 | 50 | 100 % | 🔍 scan marché |
-| 217 | **VSNT** (Versant Media Group, Inc.) | **69** | 📈 Configuration haussière | 76 | 89 | 57 | 57 | 100 % | 🔍 scan marché |
-| 218 | **LYNX** (Lyntris Inc.) | **69** | 📈 Configuration haussière | 79 | 88 | 59 | 50 | 100 % | 🔍 scan marché |
-| 219 | **AHR** (American Healthcare REIT, Inc.) | **68** | 📈 Configuration haussière | 78 | 84 | 54 | 61 | 100 % | 🔍 scan marché |
-| 220 | **BR** (Broadridge Financial Solutions, Inc.) | **68** | 📈 Configuration haussière | 74 | 84 | 61 | 58 | 100 % | 🔍 scan marché |
-| 221 | **WSBK** (Winchester Bancorp, Inc.) | **68** | 📈 Configuration haussière | 71 | 85 | 70 | 50 | 100 % | 🔍 scan marché |
-| 222 | **NOC** (Northrop Grumman Corporation) | **68** | 📈 Configuration haussière | 76 | 77 | 57 | 67 | 100 % | 🔍 scan marché |
-| 223 | **GE** (GE Aerospace) | **68** | 📈 Configuration haussière | 76 | 75 | 66 | 53 | 100 % | 🔍 scan marché |
-| 224 | **CMTV** (Community Bancorp) | **68** | 📈 Configuration haussière | 83 | 81 | 58 | 50 | 100 % | 🔍 scan marché |
-| 225 | **CACI** (CACI International Inc) | **68** | 📈 Configuration haussière | 69 | 90 | 56 | 69 | 100 % | 🔍 scan marché |
-| 226 | **SIRI** (Sirius XM Holdings Inc.) | **68** | 📈 Configuration haussière | 86 | 69 | 60 | 50 | 100 % | 🔍 scan marché |
-| 227 | **MMM** (3M Company) | **68** | 📈 Configuration haussière | 82 | 64 | 64 | 53 | 100 % | 🔍 scan marché |
-| 228 | **STN** (Stantec Inc.) | **68** | 📈 Configuration haussière | 74 | 75 | 70 | 50 | 100 % | 🔍 scan marché |
-| 229 | **SOR** (Source Capital) | **68** | 📈 Configuration haussière | 80 | 80 | 61 | 50 | 100 % | 🔍 scan marché |
-| 230 | **BCO** (The Brink's Company) | **68** | 📈 Configuration haussière | 83 | 82 | 53 | 54 | 100 % | 🔍 scan marché |
-| 231 | **OIG** (Orion180 Insurance Group Inc.) | **68** | 📈 Configuration haussière | 74 | 52 | 80 | 52 | 100 % | 🔍 scan marché |
-| 232 | **EAT** (Brinker International, Inc.) | **68** | 📈 Configuration haussière | 77 | 73 | 66 | 52 | 100 % | 🔍 scan marché |
-| 233 | **DAC** (Danaos Corporation) | **68** | 📈 Configuration haussière | 69 | 77 | 74 | 51 | 100 % | 🔍 scan marché |
-| 234 | **BIP** (Brookfield Infrastructure Partners Inc.) | **68** | 📈 Configuration haussière | 80 | 83 | 50 | 62 | 100 % | 🔍 scan marché |
-| 235 | **FET** (Forum Energy Technologies, Inc.) | **68** | 📈 Configuration haussière | 71 | 81 | 66 | 56 | 100 % | 🔍 scan marché |
-| 236 | **MLAB** (Mesa Laboratories, Inc.) | **68** | 📈 Configuration haussière | 72 | 87 | 59 | 61 | 100 % | 🔍 scan marché |
-| 237 | **MAIN** (Main Street Capital Corporation) | **68** | 📈 Configuration haussière | 78 | 81 | 59 | 55 | 100 % | 🔍 scan marché |
-| 238 | **HAWK** (HawkEye 360, Inc.) | **68** | 📈 Configuration haussière | 73 | 79 | 66 | 55 | 100 % | 🔍 scan marché |
-| 239 | **DOLE** (Dole plc) | **68** | 📈 Configuration haussière | 74 | 79 | 63 | 56 | 100 % | 🔍 scan marché |
-| 240 | **CAH** (Cardinal Health, Inc.) | **68** | 📈 Configuration haussière | 82 | 66 | 55 | 64 | 100 % | 🔍 scan marché |
-| 241 | **MIR** (Mirion Technologies, Inc.) | **68** | 📈 Configuration haussière | 74 | 78 | 67 | 50 | 100 % | 🔍 scan marché |
-| 242 | **AVLN** (Avalyn Pharma Inc.) | **68** | 📈 Configuration haussière | 78 | 81 | 52 | 64 | 100 % | 🔍 scan marché |
-| 243 | **ATNI** (ATN International, Inc.) | **68** | 📈 Configuration haussière | 75 | 77 | 67 | 50 | 100 % | 🔍 scan marché |
-| 244 | **BAH** (Booz Allen Hamilton Holding Corporation) | **68** | 📈 Configuration haussière | 73 | 90 | 57 | 58 | 100 % | 🔍 scan marché |
-| 245 | **GM** (General Motors Company) | **68** | 📈 Configuration haussière | 76 | 77 | 62 | 55 | 100 % | 🔍 scan marché |
-| 246 | **VZ** (Verizon Communications Inc.) | **68** | 📈 Configuration haussière | 75 | 85 | 57 | 59 | 100 % | 🔍 scan marché |
-| 247 | **AMT** (American Tower Corporation) | **68** | 📈 Configuration haussière | 78 | 85 | 55 | 56 | 100 % | 🔍 scan marché |
-| 248 | **ALKS** (Alkermes plc) | **68** | 📈 Configuration haussière | 77 | 89 | 56 | 53 | 100 % | 🔍 scan marché |
-| 249 | **MRVI** (Maravai LifeSciences Holdings, Inc.) | **68** | 📈 Configuration haussière | 73 | 79 | 45 | 85 | 100 % | 🔍 scan marché |
-| 250 | **RSG** (Republic Services, Inc.) | **68** | 📈 Configuration haussière | 82 | 66 | 61 | 53 | 100 % | 🔍 scan marché |
-| 251 | **NL** (NLI Holdings, Inc.) | **68** | 📈 Configuration haussière | 78 | 80 | 62 | 50 | 100 % | 🔍 scan marché |
-| 252 | **KYN** (Kayne Anderson Energy Infrastructure Fun) | **68** | 📈 Configuration haussière | 74 | 78 | 67 | 50 | 100 % | 🔍 scan marché |
-| 253 | **PG** (The Procter & Gamble Company) | **68** | 📈 Configuration haussière | 76 | 75 | 59 | 59 | 100 % | 🔍 scan marché |
-| 254 | **LIND** (Lindblad Expeditions Holdings, Inc.) | **68** | 📈 Configuration haussière | 72 | 89 | 61 | 55 | 100 % | 🔍 scan marché |
-| 255 | **PDS** (Precision Drilling Corporation) | **67** | 📈 Configuration haussière | 76 | 75 | 58 | 61 | 100 % | 🔍 scan marché |
-| 256 | **RLAY** (Relay Therapeutics, Inc.) | **67** | 📈 Configuration haussière | 78 | 89 | 36 | 80 | 100 % | 🔍 scan marché |
-| 257 | **A** (Agilent Technologies, Inc.) | **67** | 📈 Configuration haussière | 77 | 75 | 64 | 50 | 100 % | 🔍 scan marché |
-| 258 | **GEO** (The GEO Group, Inc.) | **67** | 📈 Configuration haussière | 76 | 76 | 53 | 68 | 100 % | 🔍 scan marché |
-| 259 | **KYIV** (Kyivstar Group Ltd.) | **67** | 📈 Configuration haussière | 60 | 54 | 82 | 68 | 100 % | 🔍 scan marché |
-| 260 | **HCSG** (Healthcare Services Group, Inc.) | **67** | 📈 Configuration haussière | 85 | 71 | 57 | 50 | 100 % | 🔍 scan marché |
-| 261 | **CHPT** (ChargePoint Holdings, Inc.) | **67** | 📈 Configuration haussière | 81 | 88 | 39 | 71 | 100 % | 🔍 scan marché |
-| 262 | **CMRC** (Commerce.com, Inc.) | **67** | 📈 Configuration haussière | 80 | 86 | 46 | 64 | 100 % | 🔍 scan marché |
-| 263 | **WSE** (Wise Group plc) | **67** | 📈 Configuration haussière | 70 | 63 | 76 | 53 | 100 % | 🔍 scan marché |
-| 264 | **IMMR** (Immersion Corporation) | **67** | 📈 Configuration haussière | 74 | 91 | 59 | 50 | 100 % | 🔍 scan marché |
-| 265 | **ABNB** (Airbnb, Inc.) | **67** | 📈 Configuration haussière | 64 | 69 | 75 | 60 | 100 % | ⭐ favori |
-| 266 | **BDX** (Becton, Dickinson and Company) | **67** | 📈 Configuration haussière | 81 | 64 | 60 | 56 | 100 % | 🔍 scan marché |
-| 267 | **CRWD** (CrowdStrike Holdings, Inc.) | **67** | 📈 Configuration haussière | 73 | 75 | 60 | 62 | 100 % | ⭐ favori |
-| 268 | **PDEX** (Pro-Dex, Inc.) | **67** | 📈 Configuration haussière | 77 | 69 | 66 | 51 | 100 % | 🔍 scan marché |
-| 269 | **HUM** (Humana Inc.) | **67** | 📈 Configuration haussière | 78 | 79 | 54 | 60 | 100 % | 🔍 scan marché |
-| 270 | **DDI** (DoubleDown Interactive Co., Ltd.) | **67** | 📈 Configuration haussière | 73 | 78 | 67 | 50 | 100 % | 🔍 scan marché |
-| 271 | **LH** (Labcorp Holdings Inc.) | **67** | 📈 Configuration haussière | 79 | 80 | 56 | 55 | 100 % | 🔍 scan marché |
-| 272 | **BJRI** (BJ's Restaurants, Inc.) | **67** | 📈 Configuration haussière | 78 | 73 | 63 | 50 | 100 % | 🔍 scan marché |
-| 273 | **REAL** (The RealReal, Inc.) | **67** | 📈 Configuration haussière | 79 | 75 | 54 | 59 | 100 % | 🔍 scan marché |
-| 274 | **FNKO** (Funko, Inc.) | **67** | 📈 Configuration haussière | 75 | 86 | 56 | 55 | 100 % | 🔍 scan marché |
-| 275 | **FRD** (Friedman Industries, Incorporated) | **67** | 📈 Configuration haussière | 67 | 90 | 65 | 53 | 100 % | 🔍 scan marché |
-| 276 | **NTSK** (Netskope, Inc.) | **67** | 📈 Configuration haussière | 81 | 84 | 46 | 60 | 100 % | 🔍 scan marché |
-| 277 | **CMCSA** (Comcast Corporation) | **67** | 📈 Configuration haussière | 79 | 75 | 55 | 57 | 100 % | 🔍 scan marché |
-| 278 | **PRCH** (Porch Group, Inc.) | **67** | 📈 Configuration haussière | 80 | 75 | 53 | 59 | 100 % | 🔍 scan marché |
-| 279 | **LBTYB** (Liberty Global Ltd.) | **67** | 📈 Configuration haussière | 76 | 90 | 47 | 63 | 100 % | 🔍 scan marché |
-| 280 | **NHP** (National Healthcare Properties, Inc.) | **67** | 📈 Configuration haussière | 78 | 83 | 57 | 51 | 100 % | 🔍 scan marché |
-| 281 | **GMRS** (GMR Solutions Inc.) | **67** | 📈 Configuration haussière | 76 | 77 | 62 | 50 | 100 % | 🔍 scan marché |
-| 282 | **BANL** (CBL International Limited) | **67** | 📈 Configuration haussière | 68 | 92 | 57 | 60 | 100 % | 🔍 scan marché |
-| 283 | **ALMR** (Alamar Biosciences, Inc.) | **67** | 📈 Configuration haussière | 75 | 74 | 64 | 50 | 100 % | 🔍 scan marché |
-| 284 | **PWR** (Quanta Services, Inc.) | **67** | 📈 Configuration haussière | 68 | 67 | 68 | 62 | 100 % | ⭐ favori |
-| 285 | **BEP** (Brookfield Renewable Partners Inc.) | **66** | 📈 Configuration haussière | 81 | 84 | 46 | 57 | 100 % | 🔍 scan marché |
-| 286 | **EXEL** (Exelixis, Inc.) | **66** | 📈 Configuration haussière | 61 | 67 | 83 | 51 | 100 % | 🔍 scan marché |
-| 287 | **NCEW** (New Century Logistics (BVI) Limited) | **66** | 📈 Configuration haussière | 80 | 82 | 43 | — | 80 % | 🔍 scan marché |
-| 288 | **JAN** (Janus Living, Inc.) | **66** | 📈 Configuration haussière | 73 | 83 | 61 | 50 | 100 % | 🔍 scan marché |
-| 289 | **HII** (Huntington Ingalls Industries, Inc.) | **66** | 📈 Configuration haussière | 75 | 76 | 58 | 55 | 100 % | 🔍 scan marché |
-| 290 | **CRNT** (Ceragon Networks Ltd.) | **66** | 📈 Configuration haussière | 75 | 73 | 62 | 52 | 100 % | 🔍 scan marché |
-| 291 | **HNI** (HNI Corporation) | **66** | 📈 Configuration haussière | 80 | 64 | 62 | 50 | 100 % | 🔍 scan marché |
-| 292 | **CRTO** (Criteo S.A.) | **66** | 📈 Configuration haussière | 72 | 92 | 50 | 63 | 100 % | 🔍 scan marché |
-| 293 | **VMRK** (Vivmark Residential) | **66** | 📈 Configuration haussière | 77 | 74 | 61 | 50 | 100 % | 🔍 scan marché |
-| 294 | **IQV** (IQVIA Holdings Inc.) | **66** | 📈 Configuration haussière | 74 | 81 | 60 | 52 | 100 % | 🔍 scan marché |
-| 295 | **TAC** (TransAlta Corporation) | **66** | 📈 Configuration haussière | 83 | 87 | 49 | 48 | 100 % | 🔍 scan marché |
-| 296 | **LBTYK** (Liberty Global Ltd.) | **66** | 📈 Configuration haussière | 77 | 84 | 47 | 63 | 100 % | 🔍 scan marché |
-| 297 | **LLY** (Eli Lilly and Company) | **66** | 📈 Configuration haussière | 62 | 57 | 77 | 65 | 100 % | ⭐ favori |
-| 298 | **CEG** (Constellation Energy Corporation) | **66** | 📈 Configuration haussière | 64 | 74 | 71 | 57 | 100 % | ⭐ favori |
-| 299 | **CCK** (Crown Holdings, Inc.) | **66** | 📈 Configuration haussière | 80 | 59 | 65 | 50 | 100 % | 🔍 scan marché |
-| 300 | **PD** (PagerDuty, Inc.) | **66** | 📈 Configuration haussière | 75 | 89 | 54 | 51 | 100 % | 🔍 scan marché |
-| 301 | **LBTYA** (Liberty Global Ltd.) | **66** | 📈 Configuration haussière | 78 | 82 | 47 | 63 | 100 % | 🔍 scan marché |
-| 302 | **XMTR** (Xometry, Inc.) | **66** | 📈 Configuration haussière | 78 | 71 | 51 | 64 | 100 % | 🔍 scan marché |
-| 303 | **BWIN** (The Baldwin Insurance Group, Inc.) | **66** | 📈 Configuration haussière | 72 | 65 | 49 | 82 | 100 % | 🔍 scan marché |
-| 304 | **LYV** (Live Nation Entertainment, Inc.) | **66** | 📈 Configuration haussière | 71 | 81 | 64 | 50 | 100 % | 🔍 scan marché |
-| 305 | **EE** (Excelerate Energy, Inc.) | **66** | 📈 Configuration haussière | 81 | 87 | 47 | 54 | 100 % | 🔍 scan marché |
-| 306 | **UPS** (United Parcel Service, Inc.) | **66** | 📈 Configuration haussière | 82 | 71 | 53 | 54 | 100 % | 🔍 scan marché |
-| 307 | **NSIT** (Insight Enterprises, Inc.) | **66** | 📈 Configuration haussière | 78 | 81 | 51 | 55 | 100 % | 🔍 scan marché |
-| 308 | **TLS** (Telos Corporation) | **66** | 📈 Configuration haussière | 78 | 79 | 52 | 56 | 100 % | 🔍 scan marché |
-| 309 | **GUER** (Guerrilla RF, Inc.) | **66** | 📈 Configuration haussière | 71 | 87 | 62 | 47 | 100 % | 🔍 scan marché |
-| 310 | **WEN** (The Wendy's Company) | **66** | 📈 Configuration haussière | 80 | 77 | 50 | 55 | 100 % | 🔍 scan marché |
-| 311 | **ATTT** (Atlas Trinity Tech Limited) | **66** | 📈 Configuration haussière | 73 | 82 | 60 | 50 | 100 % | 🔍 scan marché |
-| 312 | **LILA** (Liberty Latin America Ltd.) | **66** | 📈 Configuration haussière | 79 | 79 | 44 | 65 | 100 % | 🔍 scan marché |
-| 313 | **HON** (Honeywell International Inc.) | **66** | 📈 Configuration haussière | 78 | 70 | 59 | 52 | 100 % | 🔍 scan marché |
-| 314 | **HALO** (Halozyme Therapeutics, Inc.) | **66** | 📈 Configuration haussière | 55 | 71 | 81 | 57 | 100 % | 🔍 scan marché |
-| 315 | **ARLO** (Arlo Technologies, Inc.) | **66** | 📈 Configuration haussière | 76 | 79 | 56 | 52 | 100 % | 🔍 scan marché |
-| 316 | **PAG** (Penske Automotive Group, Inc.) | **66** | 📈 Configuration haussière | 75 | 68 | 45 | 78 | 100 % | 🔍 scan marché |
-| 317 | **MRNA** (Moderna, Inc.) | **66** | 📈 Configuration haussière | 80 | 79 | 42 | 66 | 100 % | 🔍 scan marché |
-| 318 | **RSKD** (Riskified Ltd.) | **65** | 📈 Configuration haussière | 79 | 72 | 57 | 50 | 100 % | 🔍 scan marché |
-| 319 | **ARMK** (Aramark) | **65** | 📈 Configuration haussière | 78 | 73 | 58 | 50 | 100 % | 🔍 scan marché |
-| 320 | **XOM** (ExxonMobil Holdings Corporation) | **65** | 📈 Configuration haussière | 62 | 63 | 76 | 56 | 100 % | ⭐ favori |
-| 321 | **OGS** (ONE Gas, Inc.) | **65** | 📈 Configuration haussière | 73 | 76 | 50 | 66 | 100 % | 🔍 scan marché |
-| 322 | **GXO** (GXO Logistics, Inc.) | **65** | 📈 Configuration haussière | 80 | 75 | 47 | 60 | 100 % | 🔍 scan marché |
-| 323 | **CCI** (Crown Castle Inc.) | **65** | 📈 Configuration haussière | 78 | 77 | 50 | 58 | 100 % | 🔍 scan marché |
-| 324 | **RVTY** (Revvity, Inc.) | **65** | 📈 Configuration haussière | 71 | 73 | 62 | 54 | 100 % | 🔍 scan marché |
-| 325 | **AWX** (Avalon Holdings Corporation) | **65** | 📈 Configuration haussière | 79 | 67 | 59 | 50 | 100 % | 🔍 scan marché |
-| 326 | **TIC** (TIC Solutions, Inc.) | **65** | 📈 Configuration haussière | 79 | 73 | 55 | 50 | 100 % | 🔍 scan marché |
-| 327 | **VST** (Vistra Corp.) | **65** | 📈 Configuration haussière | 60 | 68 | 71 | 63 | 100 % | ⭐ favori |
-| 328 | **RCEL** (AVITA Medical, Inc.) | **65** | 📈 Configuration haussière | 80 | 87 | 47 | 50 | 100 % | 🔍 scan marché |
-| 329 | **WDC** (Western Digital Corporation) | **65** | 📈 Configuration haussière | 56 | 57 | 85 | 58 | 100 % | ⭐ favori |
-| 330 | **BRVE** (Braveheart Bio, Inc.) | **65** | 📈 Configuration haussière | 67 | 91 | 53 | 61 | 100 % | 🔍 scan marché |
-| 331 | **USEA** (United Maritime Corporation) | **65** | 📈 Configuration haussière | 76 | 72 | 58 | 50 | 100 % | 🔍 scan marché |
-| 332 | **SANG** (Sangoma Technologies Corporation) | **65** | 📈 Configuration haussière | 74 | 76 | 40 | 79 | 100 % | 🔍 scan marché |
-| 333 | **RDDT** (Reddit, Inc.) | **65** | 📈 Configuration haussière | 54 | 54 | 88 | 58 | 100 % | 🔍 scan marché |
-| 334 | **RCI** (Rogers Communications Inc.) | **65** | 📈 Configuration haussière | 74 | 83 | 53 | 54 | 100 % | 🔍 scan marché |
-| 335 | **USPH** (U.S. Physical Therapy, Inc.) | **65** | 📈 Configuration haussière | 69 | 60 | 63 | 65 | 100 % | 🔍 scan marché |
-| 336 | **AKAM** (Akamai Technologies, Inc.) | **65** | 📈 Configuration haussière | 75 | 76 | 47 | 66 | 100 % | 🔍 scan marché |
-| 337 | **EW** (Edwards Lifesciences Corporation) | **65** | 📈 Configuration haussière | 70 | 65 | 65 | 55 | 100 % | 🔍 scan marché |
-| 338 | **INFU** (InfuSystem Holdings, Inc.) | **65** | 📈 Configuration haussière | 66 | 67 | 71 | 51 | 100 % | 🔍 scan marché |
-| 339 | **ICLR** (ICON Public Limited Company) | **65** | 📈 Configuration haussière | 82 | 76 | 50 | 49 | 100 % | 🔍 scan marché |
-| 340 | **AUBN** (Auburn National Bancorporation, Inc.) | **65** | 📈 Configuration haussière | 73 | 83 | 56 | 50 | 100 % | 🔍 scan marché |
-| 341 | **TM** (Toyota Motor Corporation) | **65** | 📈 Configuration haussière | 75 | 76 | 50 | 60 | 100 % | 🔍 scan marché |
-| 342 | **GSAT** (Globalstar, Inc.) | **65** | 📈 Configuration haussière | 78 | 79 | 39 | 69 | 100 % | 🔍 scan marché |
-| 343 | **SPH** (Suburban Propane Partners, L.P.) | **65** | 📈 Configuration haussière | 71 | 85 | 57 | 50 | 100 % | 🔍 scan marché |
-| 344 | **COAG** (Hemab Therapeutics Holdings, Inc.) | **65** | 📈 Configuration haussière | 77 | 76 | 53 | 52 | 100 % | 🔍 scan marché |
-| 345 | **LIFE** (Ethos Technologies Inc.) | **65** | 📈 Configuration haussière | 73 | 94 | 47 | 54 | 100 % | 🔍 scan marché |
-| 346 | **DIN** (Dine Brands Global, Inc.) | **64** | 📈 Configuration haussière | 83 | 64 | 53 | 50 | 100 % | 🔍 scan marché |
-| 347 | **LLYVA** (Liberty Live Holdings, Inc.) | **64** | 📈 Configuration haussière | 71 | 81 | 46 | 68 | 100 % | 🔍 scan marché |
-| 348 | **APAC** (StoneBridge Acquisition II Corporation) | **64** | 📈 Configuration haussière | 76 | 64 | 51 | — | 80 % | 🔍 scan marché |
-| 349 | **CNEY** (CN Energy Group. Inc.) | **64** | 📈 Configuration haussière | 71 | 85 | 37 | 78 | 100 % | 🔍 scan marché |
-| 350 | **RMBS** (Rambus Inc.) | **64** | 📈 Configuration haussière | 57 | 61 | 77 | 61 | 100 % | 🔍 scan marché |
-| 351 | **SXC** (SunCoke Energy, Inc.) | **64** | 📈 Configuration haussière | 79 | 85 | 44 | 55 | 100 % | 🔍 scan marché |
-| 352 | **DMRA** (Damora Therapeutics, Inc.) | **64** | 📈 Configuration haussière | 80 | 89 | 43 | 50 | 100 % | 🔍 scan marché |
-| 353 | **SPWH** (Sportsman's Warehouse Holdings, Inc.) | **64** | 📈 Configuration haussière | 73 | 91 | 46 | 55 | 100 % | 🔍 scan marché |
-| 354 | **PRTH** (Priority Technology Holdings, Inc.) | **64** | 📈 Configuration haussière | 67 | 82 | 61 | 50 | 100 % | 🔍 scan marché |
-| 355 | **AAPL** (Apple Inc.) | **64** | 📈 Configuration haussière | 67 | 52 | 69 | 60 | 100 % | ⭐ favori |
-| 356 | **MAR** (Marriott International, Inc.) | **64** | 📈 Configuration haussière | 63 | 58 | 73 | 58 | 100 % | 🔍 scan marché |
-| 357 | **TBI** (TrueBlue, Inc.) | **64** | 📈 Configuration haussière | 84 | 73 | 46 | 50 | 100 % | 🔍 scan marché |
-| 358 | **ALTG** (Alta Equipment Group Inc.) | **64** | 📈 Configuration haussière | 75 | 78 | 43 | 65 | 100 % | 🔍 scan marché |
-| 359 | **PBLS** (Parabilis Medicines, Inc.) | **64** | 📈 Configuration haussière | 77 | 83 | 48 | 50 | 100 % | 🔍 scan marché |
-| 360 | **ITT** (ITT Inc.) | **64** | 📈 Configuration haussière | 71 | 73 | 60 | 51 | 100 % | 🔍 scan marché |
-| 361 | **SEZL** (Sezzle Inc.) | **64** | 📈 Configuration haussière | 52 | 48 | 86 | 64 | 100 % | 🔍 scan marché |
-| 362 | **TUSK** (Mammoth Energy Services, Inc.) | **64** | 📈 Configuration haussière | 78 | 75 | 51 | 50 | 100 % | 🔍 scan marché |
-| 363 | **WAT** (Waters Corporation) | **64** | 📈 Configuration haussière | 78 | 81 | 48 | 50 | 100 % | 🔍 scan marché |
-| 364 | **SMID** (Smith-Midland Corporation) | **64** | 📈 Configuration haussière | 73 | 83 | 53 | 50 | 100 % | 🔍 scan marché |
-| 365 | **ANGX** (Angel Studios, Inc.) | **64** | 📈 Configuration haussière | 82 | 83 | 42 | 50 | 100 % | 🔍 scan marché |
-| 366 | **MSGK** (MSG Knickerbockers Corp.) | **64** | 📈 Configuration haussière | 78 | 77 | 50 | 50 | 100 % | 🔍 scan marché |
-| 367 | **TLN** (Talen Energy Corporation) | **64** | 📈 Configuration haussière | 77 | 86 | 44 | 53 | 100 % | ⭐ favori |
-| 368 | **DGICB** (Donegal Group Inc.) | **64** | 📈 Configuration haussière | 80 | 77 | 48 | 50 | 100 % | 🔍 scan marché |
-| 369 | **ACHC** (Acadia Healthcare Company, Inc.) | **64** | 📈 Configuration haussière | 83 | 69 | 48 | 51 | 100 % | 🔍 scan marché |
-| 370 | **MANE** (Veradermics, Incorporated) | **64** | 📈 Configuration haussière | 77 | 79 | 39 | 65 | 100 % | 🔍 scan marché |
-| 371 | **EVLV** (Evolv Technologies Holdings, Inc.) | **64** | 📈 Configuration haussière | 74 | 79 | 43 | 64 | 100 % | 🔍 scan marché |
-| 372 | **COST** (Costco Wholesale Corporation) | **64** | 📈 Configuration haussière | 70 | 58 | 61 | 60 | 100 % | ⭐ favori |
-| 373 | **CULP** (Culp, Inc.) | **63** | 📈 Configuration haussière | 70 | 82 | 45 | 66 | 100 % | 🔍 scan marché |
-| 374 | **NEE** (NextEra Energy, Inc.) | **63** | 📈 Configuration haussière | 70 | 54 | 65 | 56 | 100 % | ⭐ favori |
-| 375 | **AMPL** (Amplitude, Inc.) | **63** | 📈 Configuration haussière | 75 | 81 | 49 | 50 | 100 % | 🔍 scan marché |
-| 376 | **SSP** (The E.W. Scripps Company) | **63** | 📈 Configuration haussière | 73 | 87 | 46 | 55 | 100 % | 🔍 scan marché |
-| 377 | **SNDA** (Sonida Senior Living, Inc.) | **63** | 📈 Configuration haussière | 76 | 80 | 50 | 50 | 100 % | 🔍 scan marché |
-| 378 | **KXIN** (Kaixin Holdings) | **63** | 📈 Configuration haussière | 73 | 88 | 48 | 50 | 100 % | 🔍 scan marché |
-| 379 | **CCEP** (Coca-Cola Europacific Partners PLC) | **63** | 📈 Configuration haussière | 70 | 65 | 63 | 49 | 100 % | 🔍 scan marché |
-| 380 | **CSBR** (Champions Oncology, Inc.) | **63** | 📈 Configuration haussière | 74 | 85 | 37 | 66 | 100 % | 🔍 scan marché |
-| 381 | **HUBB** (Hubbell Incorporated) | **63** | 📈 Configuration haussière | 64 | 52 | 69 | 61 | 100 % | ⭐ favori |
-| 382 | **III** (Information Services Group, Inc.) | **63** | 📈 Configuration haussière | 69 | 62 | 60 | 57 | 100 % | 🔍 scan marché |
-| 383 | **KRYS** (Krystal Biotech, Inc.) | **63** | 📈 Configuration haussière | 71 | 52 | 67 | 50 | 100 % | 🔍 scan marché |
-| 384 | **CVEO** (Civeo Corporation) | **63** | 📈 Configuration haussière | 79 | 64 | 52 | 51 | 100 % | 🔍 scan marché |
-| 385 | **LILAK** (Liberty Latin America Ltd.) | **63** | 📈 Configuration haussière | 71 | 79 | 44 | 65 | 100 % | 🔍 scan marché |
-| 386 | **HR** (Healthcare Realty Trust Incorporated) | **63** | 📈 Configuration haussière | 83 | 68 | 46 | 50 | 100 % | 🔍 scan marché |
-| 387 | **HMC** (Honda Motor Co., Ltd.) | **63** | 📈 Configuration haussière | 74 | 79 | 42 | 62 | 100 % | 🔍 scan marché |
-| 388 | **NFLX** (Netflix, Inc.) | **63** | 📈 Configuration haussière | 56 | 51 | 82 | 55 | 100 % | ⭐ favori |
-| 389 | **ISRG** (Intuitive Surgical, Inc.) | **63** | 📈 Configuration haussière | 66 | 56 | 65 | 60 | 100 % | ⭐ favori |
-| 390 | **RBLX** (Roblox Corporation) | **63** | 📈 Configuration haussière | 73 | 90 | 37 | 64 | 100 % | 🔍 scan marché |
-| 391 | **SSNC** (SS&C Technologies Holdings, Inc.) | **63** | 📈 Configuration haussière | 68 | 76 | 59 | 50 | 100 % | 🔍 scan marché |
-| 392 | **POWL** (Powell Industries, Inc.) | **63** | 📈 Configuration haussière | 54 | 47 | 83 | 59 | 100 % | ⭐ favori |
-| 393 | **ORIQ** (Origin Investment Corp I) | **63** | 📈 Configuration haussière | 80 | 66 | 41 | — | 80 % | 🔍 scan marché |
-| 394 | **AXTA** (Axalta Coating Systems Ltd.) | **63** | 📈 Configuration haussière | 74 | 72 | 53 | 50 | 100 % | 🔍 scan marché |
-| 395 | **ARX** (Accelerant Holdings) | **63** | 📈 Configuration haussière | 72 | 76 | 53 | 51 | 100 % | 🔍 scan marché |
-| 396 | **GCL** (GCL Global Holdings Ltd) | **62** | 📈 Configuration haussière | 79 | 79 | 40 | 54 | 100 % | 🔍 scan marché |
-| 397 | **PRCT** (PROCEPT BioRobotics Corporation) | **62** | 📈 Configuration haussière | 77 | 80 | 45 | 50 | 100 % | 🔍 scan marché |
-| 398 | **VSTS** (Vestis Corporation) | **62** | 📈 Configuration haussière | 72 | 85 | 48 | 51 | 100 % | 🔍 scan marché |
-| 399 | **BATRA** (Atlanta Braves Holdings, Inc.) | **62** | 📈 Configuration haussière | 78 | 83 | 30 | 68 | 100 % | 🔍 scan marché |
-| 400 | **CLF** (Cleveland-Cliffs Inc.) | **62** | 📈 Configuration haussière | 66 | 86 | 49 | 58 | 100 % | 🔍 scan marché |
-| 401 | **RSSS** (Research Solutions, Inc.) | **62** | 📈 Configuration haussière | 70 | 61 | 54 | 62 | 100 % | 🔍 scan marché |
-| 402 | **FLGT** (Fulgent Genetics, Inc.) | **62** | 📈 Configuration haussière | 80 | 68 | 45 | 53 | 100 % | 🔍 scan marché |
-| 403 | **ORKA** (Oruka Therapeutics, Inc.) | **62** | 📈 Configuration haussière | 80 | 69 | 39 | 61 | 100 % | 🔍 scan marché |
-| 404 | **BBNX** (Beta Bionics, Inc.) | **62** | 📈 Configuration haussière | 72 | 88 | 48 | 45 | 100 % | 🔍 scan marché |
-| 405 | **GTLB** (GitLab Inc.) | **62** | 📈 Configuration haussière | 67 | 89 | 49 | 53 | 100 % | 🔍 scan marché |
-| 406 | **SEPN** (Septerna, Inc.) | **62** | 📈 Configuration haussière | 80 | 89 | 35 | 50 | 100 % | 🔍 scan marché |
-| 407 | **ETS** (Elite Express Holding Inc.) | **62** | 📈 Configuration haussière | 72 | 90 | 43 | 50 | 100 % | 🔍 scan marché |
-| 408 | **MTXL** (Eos SENOLYTIX, Inc.) | **62** | 📈 Configuration haussière | 70 | 84 | 33 | 73 | 100 % | 🔍 scan marché |
-| 409 | **CARL** (Carlsmed, Inc.) | **62** | 📈 Configuration haussière | 69 | 85 | 49 | 50 | 100 % | 🔍 scan marché |
-| 410 | **SAFT** (Safety Insurance Group, Inc.) | **61** | 📈 Configuration haussière | 78 | 60 | 50 | 50 | 100 % | 🔍 scan marché |
-| 411 | **CBLL** (CeriBell, Inc.) | **61** | 📈 Configuration haussière | 73 | 76 | 48 | 50 | 100 % | 🔍 scan marché |
-| 412 | **MYPS** (PLAYSTUDIOS, Inc.) | **61** | 📈 Configuration haussière | 75 | 89 | 39 | 50 | 100 % | 🔍 scan marché |
-| 413 | **MOH** (Molina Healthcare, Inc.) | **61** | 📈 Configuration haussière | 79 | 79 | 38 | 52 | 100 % | 🔍 scan marché |
-| 414 | **ASML** (ASML Holding N.V.) | **61** | 📈 Configuration haussière | 46 | 46 | 83 | 66 | 100 % | ⭐ favori |
-| 415 | **TISI** (Team, Inc.) | **61** | 📈 Configuration haussière | 80 | 73 | 41 | 50 | 100 % | 🔍 scan marché |
-| 416 | **GEV** (GE Vernova Inc.) | **61** | 📈 Configuration haussière | 55 | 55 | 76 | 54 | 100 % | ⭐ favori |
-| 417 | **OPHC** (OptimumBank Holdings, Inc.) | **61** | 📈 Configuration haussière | 57 | 39 | 80 | 58 | 100 % | ⭐ favori |
-| 418 | **AEYE** (AudioEye, Inc.) | **61** | 📈 Configuration haussière | 80 | 75 | 40 | 50 | 100 % | 🔍 scan marché |
-| 419 | **AIRI** (Air Industries Group) | **61** | 📈 Configuration haussière | 74 | 75 | 48 | 47 | 100 % | 🔍 scan marché |
-| 420 | **NVO** (Novo Nordisk A/S) | **61** | 📈 Configuration haussière | 65 | 44 | 67 | 58 | 100 % | ⭐ favori |
-| 421 | **VGNT** (Versigent PLC) | **61** | 📈 Configuration haussière | 75 | 75 | 45 | 50 | 100 % | 🔍 scan marché |
-| 422 | **MU** (Micron Technology, Inc.) | **61** | 📈 Configuration haussière | 41 | 52 | 87 | 64 | 100 % | ⭐ favori |
-| 423 | **LLYVK** (Liberty Live Holdings, Inc.) | **61** | 📈 Configuration haussière | 71 | 81 | 46 | 50 | 100 % | 🔍 scan marché |
-| 424 | **BZ** (Kanzhun Limited) | **61** | 📈 Configuration haussière | 52 | 47 | 82 | 54 | 100 % | 🔍 scan marché |
-| 425 | **IDCC** (InterDigital, Inc.) | **61** | 📈 Configuration haussière | 42 | 42 | 82 | 75 | 100 % | 🔍 scan marché |
-| 426 | **PK** (Park Hotels & Resorts Inc.) | **61** | 📈 Configuration haussière | 71 | 76 | 46 | 52 | 100 % | 🔍 scan marché |
-| 427 | **FEAM** (5E Advanced Materials, Inc.) | **61** | 📈 Configuration haussière | 73 | 87 | 38 | 53 | 100 % | 🔍 scan marché |
-| 428 | **XENE** (Xenon Pharmaceuticals Inc.) | **61** | 📈 Configuration haussière | 70 | 81 | 39 | 60 | 100 % | 🔍 scan marché |
-| 429 | **NVT** (nVent Electric plc) | **60** | 📈 Configuration haussière | 54 | 53 | 77 | 52 | 100 % | ⭐ favori |
-| 430 | **ASTL** (Algoma Steel Group Inc.) | **60** | 📈 Configuration haussière | 78 | 72 | 28 | 70 | 100 % | 🔍 scan marché |
-| 431 | **SNOW** (Snowflake Inc.) | **60** | 📈 Configuration haussière | 67 | 67 | 46 | 65 | 100 % | ⭐ favori |
-| 432 | **MSFT** (Microsoft Corporation) | **60** | 📈 Configuration haussière | 52 | 38 | 76 | 67 | 100 % | ⭐ favori |
-| 433 | **FWRG** (First Watch Restaurant Group, Inc.) | **60** | 📈 Configuration haussière | 72 | 77 | 45 | 50 | 100 % | 🔍 scan marché |
-| 434 | **JXG** (JX Luxventure Group Inc.) | **60** | 📈 Configuration haussière | 73 | 75 | 45 | 50 | 100 % | 🔍 scan marché |
-| 435 | **VREX** (Varex Imaging Corporation) | **60** | 📈 Configuration haussière | 77 | 73 | 40 | 50 | 100 % | 🔍 scan marché |
-| 436 | **BWXT** (BWX Technologies, Inc.) | **60** | 📈 Configuration haussière | 59 | 63 | 62 | 56 | 100 % | ⭐ favori |
-| 437 | **WMT** (Walmart Inc.) | **60** | 😐 Neutre | 70 | 57 | 47 | 65 | 100 % | ⭐ favori |
-| 438 | **SFIX** (Stitch Fix, Inc.) | **60** | 😐 Neutre | 72 | 79 | 43 | 50 | 100 % | 🔍 scan marché |
-| 439 | **IMC** (IMC Rare Earths Ltd) | **60** | 😐 Neutre | 76 | 88 | 32 | 52 | 100 % | 🔍 scan marché |
-| 440 | **IPSC** (Century Therapeutics, Inc.) | **60** | 😐 Neutre | 78 | 75 | 38 | 50 | 100 % | 🔍 scan marché |
-| 441 | **TMCI** (Treace Medical Concepts, Inc.) | **60** | 😐 Neutre | 77 | 77 | 34 | 56 | 100 % | 🔍 scan marché |
-| 442 | **BE** (Bloom Energy Corporation) | **60** | 😐 Neutre | 53 | 59 | 68 | 60 | 100 % | ⭐ favori |
-| 443 | **CTKB** (Cytek Biosciences, Inc.) | **60** | 😐 Neutre | 73 | 75 | 43 | 50 | 100 % | 🔍 scan marché |
-| 444 | **AMD** (Advanced Micro Devices, Inc.) | **60** | 😐 Neutre | 51 | 57 | 71 | 59 | 100 % | ⭐ favori |
-| 445 | **SG** (Sweetgreen, Inc.) | **60** | 😐 Neutre | 73 | 81 | 34 | 57 | 100 % | 🔍 scan marché |
-| 446 | **FN** (Fabrinet) | **59** | 😐 Neutre | 51 | 55 | 65 | 68 | 100 % | ⭐ favori |
-| 447 | **BATRK** (Atlanta Braves Holdings, Inc.) | **59** | 😐 Neutre | 79 | 85 | 30 | 50 | 100 % | 🔍 scan marché |
-| 448 | **EGG** (Enigmatig Limited) | **59** | 😐 Neutre | 80 | 78 | 32 | 50 | 100 % | 🔍 scan marché |
-| 449 | **ROK** (Rockwell Automation, Inc.) | **59** | 😐 Neutre | 60 | 50 | 65 | 55 | 100 % | ⭐ favori |
-| 450 | **LITE** (Lumentum Holdings Inc.) | **59** | 😐 Neutre | 45 | 57 | 72 | 66 | 100 % | ⭐ favori |
-| 451 | **ADPT** (Adaptive Biotechnologies Corporation) | **59** | 😐 Neutre | 71 | 80 | 29 | 68 | 100 % | 🔍 scan marché |
-| 452 | **IRLA** (IRulya Therapeutics Inc.) | **59** | 😐 Neutre | 72 | 94 | 32 | 50 | 100 % | 🔍 scan marché |
-| 453 | **NVDA** (NVIDIA Corporation) | **59** | 😐 Neutre | 43 | 37 | 87 | 62 | 100 % | ⭐ favori |
-| 454 | **HCI** (HCI Group, Inc.) | **59** | 😐 Neutre | 51 | 41 | 81 | 52 | 100 % | 🔍 scan marché |
-| 455 | **CPNG** (Coupang, Inc.) | **59** | 😐 Neutre | 74 | 77 | 38 | 50 | 100 % | 🔍 scan marché |
-| 456 | **TSM** (Taiwan Semiconductor Manufacturing Compa) | **59** | 😐 Neutre | 43 | 38 | 86 | 62 | 100 % | ⭐ favori |
-| 457 | **VRT** (Vertiv Holdings Co) | **59** | 😐 Neutre | 43 | 47 | 82 | 61 | 100 % | ⭐ favori |
-| 458 | **AOMC** (American Ocean Minerals Corpora) | **58** | 😐 Neutre | 86 | 61 | 30 | 50 | 100 % | 🔍 scan marché |
-| 459 | **TSAT** (Telesat Corporation) | **58** | 😐 Neutre | 80 | 80 | 28 | 50 | 100 % | 🔍 scan marché |
-| 460 | **GOOGL** (Alphabet Inc.) | **58** | 😐 Neutre | 47 | 49 | 72 | 66 | 100 % | ⭐ favori |
-| 461 | **FTRE** (Fortrea Holdings Inc.) | **58** | 😐 Neutre | 69 | 85 | 39 | 50 | 100 % | 🔍 scan marché |
-| 462 | **SNDK** (Sandisk Corporation) | **58** | 😐 Neutre | 40 | 40 | 87 | 58 | 100 % | ⭐ favori |
-| 463 | **PAC** (Grupo Aeroportuario del Pacífico, S.A.B.) | **58** | 😐 Neutre | 58 | 40 | 72 | 50 | 100 % | 🔍 scan marché |
-| 464 | **FLEX** (Flex Ltd.) | **58** | 😐 Neutre | 54 | 57 | 61 | 58 | 100 % | ⭐ favori |
-| 465 | **COHR** (Coherent Corp.) | **58** | 😐 Neutre | 46 | 57 | 63 | 70 | 100 % | ⭐ favori |
-| 466 | **CLS** (Celestica Inc.) | **58** | 😐 Neutre | 45 | 51 | 76 | 56 | 100 % | ⭐ favori |
-| 467 | **MOD** (Modexus Solutions, Inc.) | **57** | 😐 Neutre | 59 | 78 | 48 | 54 | 100 % | ⭐ favori |
-| 468 | **KLAC** (KLA Corporation) | **57** | 😐 Neutre | 42 | 40 | 79 | 64 | 100 % | ⭐ favori |
-| 469 | **SLGL** (Sol-Gel Technologies Ltd.) | **57** | 😐 Neutre | 69 | 88 | 32 | 50 | 100 % | 🔍 scan marché |
-| 470 | **ALAB** (Astera Labs, Inc.) | **57** | 😐 Neutre | 41 | 41 | 81 | 61 | 100 % | ⭐ favori |
-| 471 | **OBIO** (Orchestra BioMed Holdings, Inc.) | **57** | 😐 Neutre | 68 | 92 | 29 | 54 | 100 % | 🔍 scan marché |
-| 472 | **TER** (Teradyne, Inc.) | **57** | 😐 Neutre | 40 | 39 | 81 | 64 | 100 % | ⭐ favori |
-| 473 | **REED** (Reed's, Inc.) | **57** | 😐 Neutre | 75 | 94 | 21 | 50 | 100 % | 🔍 scan marché |
-| 474 | **SMCI** (Super Micro Computer, Inc.) | **57** | 😐 Neutre | 46 | 53 | 72 | 56 | 100 % | ⭐ favori |
-| 475 | **JBS** (JBS N.V.) | **57** | 😐 Neutre | 70 | 82 | 42 | 37 | 100 % | 🔍 scan marché |
-| 476 | **MTSI** (MACOM Technology Solutions Holdings, Inc) | **57** | 😐 Neutre | 34 | 55 | 80 | 64 | 100 % | ⭐ favori |
-| 477 | **IRD** (Opus Genetics, Inc.) | **56** | 😐 Neutre | 70 | 86 | 29 | 50 | 100 % | 🔍 scan marché |
-| 478 | **SMTC** (Semtech Corporation) | **56** | 😐 Neutre | 41 | 52 | 69 | 65 | 100 % | ⭐ favori |
-| 479 | **TREO** (Tactical Resources Corp.) | **56** | 😐 Neutre | 73 | 83 | 26 | 50 | 100 % | 🔍 scan marché |
-| 480 | **LRCX** (Lam Research Corporation) | **55** | 😐 Neutre | 40 | 34 | 83 | 56 | 100 % | ⭐ favori |
-| 481 | **BGX** (Blackstone Long-Short Credit Income Fund) | **55** | 😐 Neutre | 72 | 80 | 28 | 50 | 100 % | 🔍 scan marché |
-| 482 | **JPM** (JPMorgan Chase & Co.) | **55** | 😐 Neutre | 54 | 29 | 66 | 61 | 100 % | ⭐ favori |
-| 483 | **CIEN** (Ciena Corporation) | **55** | 😐 Neutre | 42 | 49 | 70 | 62 | 100 % | ⭐ favori |
-| 484 | **FICO** (Fair Isaac Corporation) | **55** | 😐 Neutre | 46 | 27 | 84 | 47 | 100 % | 🔍 scan marché |
-| 485 | **ETN** (Eaton Corporation plc) | **55** | 😐 Neutre | 45 | 45 | 66 | 62 | 100 % | ⭐ favori |
-| 486 | **CRDO** (Credo Technology Group Holding Ltd) | **55** | 😐 Neutre | 39 | 20 | 86 | 60 | 100 % | ⭐ favori |
-| 487 | **ORCL** (Oracle Corporation) | **54** | 😐 Neutre | 46 | 55 | 60 | 57 | 100 % | ⭐ favori |
-| 488 | **AMAT** (Applied Materials, Inc.) | **54** | 😐 Neutre | 40 | 32 | 80 | 54 | 100 % | ⭐ favori |
-| 489 | **ADBE** (Adobe Inc.) | **54** | 😐 Neutre | 45 | 25 | 75 | 59 | 100 % | 🔍 scan marché |
-| 490 | **TSLA** (Tesla, Inc.) | **53** | 😐 Neutre | 66 | 44 | 43 | 55 | 100 % | ⭐ favori |
-| 491 | **QCOM** (QUALCOMM Incorporated) | **53** | 😐 Neutre | 48 | 30 | 69 | 57 | 100 % | ⭐ favori |
-| 492 | **MRVL** (Marvell Technology, Inc.) | **53** | 😐 Neutre | 44 | 51 | 59 | 59 | 100 % | ⭐ favori |
-| 493 | **ARM** (Arm Holdings plc) | **52** | 😐 Neutre | 44 | 46 | 60 | 60 | 100 % | ⭐ favori |
-| 494 | **BPAC** (Blueport Acquisition Ltd) | **52** | 😐 Neutre | 66 | 89 | 19 | 50 | 100 % | 🔍 scan marché |
-| 495 | **CRM** (Salesforce, Inc.) | **52** | 😐 Neutre | 40 | 21 | 74 | 65 | 100 % | ⭐ favori |
-| 496 | **ONTO** (Onto Innovation Inc.) | **52** | 😐 Neutre | 40 | 35 | 71 | 57 | 100 % | ⭐ favori |
-| 497 | **SERV** (Serve Robotics Inc.) | **52** | 😐 Neutre | 48 | 39 | 47 | 76 | 100 % | ⭐ favori |
-| 498 | **WINA** (Winmark Corporation) | **50** | 😐 Neutre | 45 | 19 | 73 | 51 | 100 % | 🔍 scan marché |
-| 499 | **POET** (POET Technologies Inc.) | **49** | 😐 Neutre | 39 | 37 | 52 | 71 | 100 % | ⭐ favori |
-| 500 | **CCJ** (Cameco Corporation) | **49** | 😐 Neutre | 43 | 45 | 57 | 49 | 100 % | ⭐ favori |
-| 501 | **CAMT** (Camtek Ltd.) | **48** | 😐 Neutre | 30 | 19 | 75 | 61 | 100 % | ⭐ favori |
-| 502 | **NBIS** (Nebius Group N.V.) | **48** | 😐 Neutre | 40 | 41 | 52 | 58 | 100 % | ⭐ favori |
-| 503 | **UBER** (Uber Technologies, Inc.) | **46** | 😐 Neutre | 41 | 17 | 61 | 55 | 100 % | ⭐ favori |
-| 504 | **LEU** (Centrus Energy Corp.) | **46** | 😐 Neutre | 41 | 33 | 53 | 54 | 100 % | ⭐ favori |
-| 505 | **AAOI** (Applied Optoelectronics, Inc.) | **46** | 😐 Neutre | 38 | 21 | 50 | 73 | 100 % | ⭐ favori |
-| 506 | **COIN** (Coinbase Global, Inc.) | **46** | 😐 Neutre | 41 | 31 | 52 | 56 | 100 % | ⭐ favori |
-| 507 | **RR** (Richtech Robotics Inc.) | **45** | 😐 Neutre | 42 | 43 | 47 | 51 | 100 % | ⭐ favori |
-| 508 | **SYM** (Symbotic Inc.) | **45** | 😐 Neutre | 41 | 21 | 61 | 46 | 100 % | ⭐ favori |
-| 509 | **SMR** (NuScale Power Corporation) | **45** | 😐 Neutre | 44 | 29 | 50 | 51 | 100 % | ⭐ favori |
-| 510 | **OKLO** (Oklo Inc.) | **44** | 🌧️ Fragile | 42 | 38 | 40 | 56 | 100 % | ⭐ favori |
-| 511 | **MSTR** (Strategy Inc) | **44** | 🌧️ Fragile | 43 | 22 | 48 | 55 | 100 % | ⭐ favori |
-| 512 | **UEC** (Uranium Energy Corp.) | **41** | 🌧️ Fragile | 42 | 37 | 36 | 50 | 100 % | ⭐ favori |
-| 513 | **NNE** (NANO Nuclear Energy Inc.) | **41** | 🌧️ Fragile | 45 | 21 | 39 | 53 | 100 % | ⭐ favori |
+| 1 | **HNGE** (Hinge Health, Inc.) | **79** | 🚀 Fort potentiel | 81 | 93 | 82 | 62 | 100 % | 🔍 scan marché |
+| 2 | **ANET** (Arista Networks, Inc.) | **79** | 🚀 Explosif (risqué) | 79 | 83 | 82 | 71 | 100 % | ⭐ favori |
+| 3 | **EXLS** (ExlService Holdings, Inc.) | **78** | 🚀 Fort potentiel | 85 | 76 | 75 | 74 | 100 % | 🔍 scan marché |
+| 4 | **QLYS** (Qualys, Inc.) | **78** | 🚀 Explosif (risqué) | 85 | 90 | 77 | 58 | 100 % | 🔍 scan marché |
+| 5 | **PLTR** (Palantir Technologies Inc.) | **78** | 🚀 Explosif (risqué) | 72 | 88 | 83 | 74 | 100 % | ⭐ favori |
+| 6 | **ZIM** (ZIM Integrated Shipping Services Ltd.) | **77** | 🚀 Fort potentiel | 80 | 92 | 79 | 59 | 100 % | 🔍 scan marché |
+| 7 | **CLMB** (Climb Global Solutions, Inc.) | **77** | 🚀 Explosif (risqué) | 85 | 84 | 69 | 72 | 100 % | 🔍 scan marché |
+| 8 | **PLMR** (Palomar Holdings, Inc.) | **77** | 🚀 Fort potentiel | 83 | 80 | 77 | 64 | 100 % | 🔍 scan marché |
+| 9 | **FTNT** (Fortinet, Inc.) | **77** | 🚀 Explosif (risqué) | 74 | 85 | 79 | 70 | 100 % | 🔍 scan marché |
+| 10 | **AVPT** (AvePoint, Inc.) | **76** | 🚀 Fort potentiel | 76 | 92 | 73 | 70 | 100 % | 🔍 scan marché |
+| 11 | **DHT** (DHT Holdings, Inc.) | **76** | 🚀 Fort potentiel | 71 | 87 | 84 | 65 | 100 % | 🔍 scan marché |
+| 12 | **CMBT** (Cmb.Tech NV) | **76** | 🚀 Fort potentiel | 76 | 90 | 77 | 64 | 100 % | 🔍 scan marché |
+| 13 | **CKX** (CKX Lands, Inc.) | **76** | 🚀 Explosif (risqué) | 77 | 69 | 82 | 70 | 100 % | 🔍 scan marché |
+| 14 | **NLST** (Netlist, Inc.) | **76** | 🚀 Explosif (risqué) | 72 | 81 | 85 | 66 | 100 % | 🔍 scan marché |
+| 15 | **KMPB** (Kemper Corporation 5.875% Fixed) | **76** | 🚀 Fort potentiel | 78 | 70 | — | — | 50 % | 🔍 scan marché |
+| 16 | **BB** (BlackBerry Limited) | **76** | 🚀 Explosif (risqué) | 78 | 86 | 73 | 68 | 100 % | 🔍 scan marché |
+| 17 | **AVGO** (Broadcom Inc.) | **75** | 🚀 Explosif (risqué) | 71 | 77 | 85 | 67 | 100 % | ⭐ favori |
+| 18 | **GENVR** (Gen Digital Inc.) | **75** | 🚀 Explosif (risqué) | 88 | 78 | 75 | 52 | 100 % | 🔍 scan marché |
+| 19 | **CRCT** (Cricut, Inc.) | **75** | 📈 Configuration haussière | 73 | 80 | 76 | 73 | 100 % | 🔍 scan marché |
+| 20 | **TRGP** (Targa Resources Corp.) | **75** | 📈 Configuration haussière | 78 | 86 | 71 | 68 | 100 % | 🔍 scan marché |
+| 21 | **OKTA** (Okta, Inc.) | **75** | 📈 Configuration haussière | 79 | 87 | 69 | 66 | 100 % | 🔍 scan marché |
+| 22 | **HQY** (HealthEquity, Inc.) | **75** | 📈 Configuration haussière | 78 | 82 | 78 | 59 | 100 % | 🔍 scan marché |
+| 23 | **V** (Visa Inc.) | **75** | 📈 Configuration haussière | 79 | 79 | 75 | 63 | 100 % | ⭐ favori |
+| 24 | **NDAQ** (Nasdaq, Inc.) | **75** | 📈 Configuration haussière | 85 | 83 | 71 | 55 | 100 % | 🔍 scan marché |
+| 25 | **OOMA** (Ooma, Inc.) | **75** | 📈 Configuration haussière | 78 | 90 | 72 | 61 | 100 % | 🔍 scan marché |
+| 26 | **DCBO** (Docebo Inc.) | **75** | 📈 Configuration haussière | 80 | 86 | 78 | 51 | 100 % | 🔍 scan marché |
+| 27 | **NYT** (The New York Times Company) | **75** | 📈 Configuration haussière | 75 | 82 | 72 | 71 | 100 % | 🔍 scan marché |
+| 28 | **ECO** (Okeanis Eco Tankers Corp.) | **74** | 📈 Configuration haussière | 70 | 88 | 83 | 59 | 100 % | 🔍 scan marché |
+| 29 | **YOU** (Clear Secure, Inc.) | **74** | 📈 Configuration haussière | 82 | 61 | 82 | 59 | 100 % | 🔍 scan marché |
+| 30 | **TP** (Ticketplus Ltd.) | **74** | 📈 Configuration haussière | 73 | 90 | 85 | 50 | 100 % | 🔍 scan marché |
+| 31 | **APPN** (Appian Corporation) | **74** | 📈 Configuration haussière | 86 | 76 | 68 | 61 | 100 % | 🔍 scan marché |
+| 32 | **ICCC** (ImmuCell Corporation) | **74** | 📈 Configuration haussière | 79 | 83 | 73 | 59 | 100 % | 🔍 scan marché |
+| 33 | **INSW** (International Seaways, Inc.) | **74** | 📈 Configuration haussière | 71 | 81 | 84 | 60 | 100 % | 🔍 scan marché |
+| 34 | **PBA** (Pembina Pipeline Corporation) | **74** | 📈 Configuration haussière | 77 | 82 | 72 | 66 | 100 % | 🔍 scan marché |
+| 35 | **PANL** (Pangaea Logistics Solutions Ltd.) | **74** | 📈 Configuration haussière | 84 | 89 | 71 | 51 | 100 % | 🔍 scan marché |
+| 36 | **FOX** (Fox Corporation) | **74** | 📈 Configuration haussière | 78 | 90 | 77 | 50 | 100 % | 🔍 scan marché |
+| 37 | **PGNY** (Progyny, Inc.) | **74** | 📈 Configuration haussière | 86 | 74 | 67 | 63 | 100 % | 🔍 scan marché |
+| 38 | **CBOE** (Cboe Global Markets, Inc.) | **74** | 📈 Configuration haussière | 79 | 80 | 80 | 52 | 100 % | 🔍 scan marché |
+| 39 | **PLX** (Protalix BioTherapeutics, Inc.) | **74** | 📈 Configuration haussière | 73 | 87 | 84 | 50 | 100 % | 🔍 scan marché |
+| 40 | **ADP** (Automatic Data Processing, Inc.) | **74** | 📈 Configuration haussière | 84 | 76 | 68 | 64 | 100 % | 🔍 scan marché |
+| 41 | **MSCI** (MSCI Inc.) | **74** | 📈 Configuration haussière | 80 | 73 | 72 | 66 | 100 % | 🔍 scan marché |
+| 42 | **IA** (Innovative Solutions and Support, Inc.) | **74** | 📈 Configuration haussière | 74 | 87 | 66 | 76 | 100 % | 🔍 scan marché |
+| 43 | **RELY** (Remitly Global, Inc.) | **74** | 📈 Configuration haussière | 76 | 83 | 82 | 52 | 100 % | 🔍 scan marché |
+| 44 | **HSHP** (Himalaya Shipping Ltd.) | **74** | 📈 Configuration haussière | 72 | 77 | 83 | 61 | 100 % | 🔍 scan marché |
+| 45 | **ZS** (Zscaler, Inc.) | **74** | 📈 Configuration haussière | 85 | 85 | 55 | 75 | 100 % | 🔍 scan marché |
+| 46 | **APP** (AppLovin Corporation) | **74** | 📈 Configuration haussière | 73 | 71 | 86 | 58 | 100 % | 🔍 scan marché |
+| 47 | **OSPN** (OneSpan Inc.) | **74** | 📈 Configuration haussière | 79 | 85 | 76 | 50 | 100 % | 🔍 scan marché |
+| 48 | **THC** (Tenet Healthcare Corporation) | **74** | 📈 Configuration haussière | 78 | 88 | 74 | 54 | 100 % | 🔍 scan marché |
+| 49 | **IOT** (Samsara Inc.) | **73** | 📈 Configuration haussière | 78 | 86 | 69 | 62 | 100 % | 🔍 scan marché |
+| 50 | **IRWD** (Ironwood Pharmaceuticals, Inc.) | **73** | 📈 Configuration haussière | 71 | 81 | 84 | 56 | 100 % | 🔍 scan marché |
+| 51 | **APT** (Alpha Pro Tech, Ltd.) | **73** | 📈 Configuration haussière | 80 | 86 | 74 | 51 | 100 % | 🔍 scan marché |
+| 52 | **FOXA** (Fox Corporation) | **73** | 📈 Configuration haussière | 78 | 90 | 76 | 49 | 100 % | 🔍 scan marché |
+| 53 | **SBGI** (Sinclair, Inc.) | **73** | 📈 Configuration haussière | 82 | 80 | 69 | 60 | 100 % | 🔍 scan marché |
+| 54 | **FEIM** (Frequency Electronics, Inc.) | **73** | 📈 Configuration haussière | 77 | 80 | 67 | 70 | 100 % | 🔍 scan marché |
+| 55 | **ASC** (Ardmore Shipping Corporation) | **73** | 📈 Configuration haussière | 77 | 87 | 77 | 51 | 100 % | 🔍 scan marché |
+| 56 | **AII** (American Integrity Insurance Group, Inc.) | **73** | 📈 Configuration haussière | 78 | 74 | 80 | 53 | 100 % | 🔍 scan marché |
+| 57 | **EXPD** (Expeditors International of Washington, ) | **73** | 📈 Configuration haussière | 78 | 77 | 70 | 64 | 100 % | 🔍 scan marché |
+| 58 | **CSCO** (Cisco Systems, Inc.) | **73** | 📈 Configuration haussière | 73 | 88 | 72 | 64 | 100 % | 🔍 scan marché |
+| 59 | **META** (Meta Platforms, Inc.) | **73** | 📈 Configuration haussière | 69 | 71 | 80 | 72 | 100 % | ⭐ favori |
+| 60 | **ATEN** (A10 Networks, Inc.) | **73** | 📈 Configuration haussière | 78 | 90 | 70 | 57 | 100 % | 🔍 scan marché |
+| 61 | **LSCC** (Lattice Semiconductor Corporation) | **73** | 📈 Configuration haussière | 78 | 84 | 67 | 65 | 100 % | 🔍 scan marché |
+| 62 | **SHIP** (Seanergy Maritime Holdings Corp) | **73** | 📈 Configuration haussière | 73 | 81 | 84 | 51 | 100 % | 🔍 scan marché |
+| 63 | **CARS** (Cars.com Inc.) | **73** | 📈 Configuration haussière | 75 | 91 | 70 | 60 | 100 % | 🔍 scan marché |
+| 64 | **RSVR** (Reservoir Media, Inc.) | **73** | 📈 Configuration haussière | 81 | 78 | 60 | 74 | 100 % | 🔍 scan marché |
+| 65 | **MA** (Mastercard Incorporated) | **73** | 📈 Configuration haussière | 78 | 77 | 73 | 59 | 100 % | ⭐ favori |
+| 66 | **SIF** (SIFCO Industries, Inc.) | **73** | 📈 Configuration haussière | 71 | 82 | 65 | 81 | 100 % | 🔍 scan marché |
+| 67 | **SLDE** (Slide Insurance Holdings, Inc.) | **73** | 📈 Configuration haussière | 68 | 86 | 86 | 51 | 100 % | 🔍 scan marché |
+| 68 | **CON** (Concentra Group Holdings Parent, Inc.) | **73** | 📈 Configuration haussière | 81 | 82 | 71 | 55 | 100 % | 🔍 scan marché |
+| 69 | **CPAY** (Corpay, Inc.) | **73** | 📈 Configuration haussière | 80 | 78 | 74 | 54 | 100 % | 🔍 scan marché |
+| 70 | **FWONK** (Formula One Group) | **73** | 📈 Configuration haussière | 79 | 79 | 61 | 73 | 100 % | 🔍 scan marché |
+| 71 | **GENC** (Gencor Industries, Inc.) | **72** | 📈 Configuration haussière | 74 | 85 | 79 | 50 | 100 % | 🔍 scan marché |
+| 72 | **UFPT** (UFP Technologies, Inc.) | **72** | 📈 Configuration haussière | 76 | 65 | 71 | 73 | 100 % | 🔍 scan marché |
+| 73 | **PANW** (Palo Alto Networks, Inc.) | **72** | 📈 Configuration haussière | 80 | 90 | 58 | 68 | 100 % | ⭐ favori |
+| 74 | **GEN** (Gen Digital Inc.) | **72** | 📈 Configuration haussière | 82 | 80 | 71 | 52 | 100 % | 🔍 scan marché |
+| 75 | **MGNI** (Magnite, Inc.) | **72** | 📈 Configuration haussière | 73 | 89 | 77 | 52 | 100 % | 🔍 scan marché |
+| 76 | **TENB** (Tenable Holdings, Inc.) | **72** | 📈 Configuration haussière | 82 | 88 | 62 | 59 | 100 % | 🔍 scan marché |
+| 77 | **PAYC** (Paycom Software, Inc.) | **72** | 📈 Configuration haussière | 74 | 82 | 79 | 53 | 100 % | 🔍 scan marché |
+| 78 | **SHOP** (Shopify Inc.) | **72** | 📈 Configuration haussière | 71 | 88 | 72 | 62 | 100 % | ⭐ favori |
+| 79 | **CVLT** (Commvault Systems, Inc.) | **72** | 📈 Configuration haussière | 79 | 91 | 65 | 57 | 100 % | 🔍 scan marché |
+| 80 | **EXTR** (Extreme Networks, Inc.) | **72** | 📈 Configuration haussière | 81 | 86 | 60 | 65 | 100 % | 🔍 scan marché |
+| 81 | **NEXN** (Nexxen International Ltd.) | **72** | 📈 Configuration haussière | 75 | 80 | 70 | 64 | 100 % | 🔍 scan marché |
+| 82 | **NET** (Cloudflare, Inc.) | **72** | 📈 Configuration haussière | 85 | 87 | 50 | 72 | 100 % | 🔍 scan marché |
+| 83 | **TRMD** (TORM plc) | **72** | 📈 Configuration haussière | 71 | 82 | 83 | 50 | 100 % | 🔍 scan marché |
+| 84 | **GIB** (CGI Inc.) | **72** | 📈 Configuration haussière | 79 | 82 | 69 | 57 | 100 % | 🔍 scan marché |
+| 85 | **WOR** (Worthington Enterprises, Inc.) | **72** | 📈 Configuration haussière | 72 | 79 | 69 | 72 | 100 % | 🔍 scan marché |
+| 86 | **TNK** (Teekay Tankers Ltd.) | **72** | 📈 Configuration haussière | 69 | 78 | 86 | 50 | 100 % | 🔍 scan marché |
+| 87 | **NUE** (Nucor Corporation) | **72** | 📈 Configuration haussière | 75 | 82 | 69 | 62 | 100 % | 🔍 scan marché |
+| 88 | **CHT** (Chunghwa Telecom Co., Ltd.) | **72** | 📈 Configuration haussière | 82 | 85 | 68 | 50 | 100 % | 🔍 scan marché |
+| 89 | **QSR** (Restaurant Brands International Inc.) | **72** | 📈 Configuration haussière | 82 | 82 | 70 | 50 | 100 % | 🔍 scan marché |
+| 90 | **ZIP** (ZipRecruiter, Inc.) | **72** | 📈 Configuration haussière | 82 | 74 | 62 | 66 | 100 % | 🔍 scan marché |
+| 91 | **PCTY** (Paylocity Holding Corporation) | **72** | 📈 Configuration haussière | 81 | 75 | 74 | 51 | 100 % | 🔍 scan marché |
+| 92 | **TKO** (TKO Group Holdings, Inc.) | **72** | 📈 Configuration haussière | 73 | 86 | 73 | 56 | 100 % | 🔍 scan marché |
+| 93 | **AER** (AerCap Holdings N.V.) | **72** | 📈 Configuration haussière | 85 | 76 | 59 | 63 | 100 % | 🔍 scan marché |
+| 94 | **UI** (Ubiquiti Inc.) | **72** | 📈 Configuration haussière | 69 | 92 | 79 | 51 | 100 % | 🔍 scan marché |
+| 95 | **HAE** (Haemonetics Corporation) | **72** | 📈 Configuration haussière | 79 | 89 | 68 | 52 | 100 % | 🔍 scan marché |
+| 96 | **CME** (CME Group Inc.) | **72** | 📈 Configuration haussière | 83 | 77 | 70 | 50 | 100 % | 🔍 scan marché |
+| 97 | **TDG** (TransDigm Group Incorporated) | **72** | 📈 Configuration haussière | 75 | 77 | 79 | 51 | 100 % | 🔍 scan marché |
+| 98 | **FRO** (Frontline plc) | **72** | 📈 Configuration haussière | 69 | 82 | 83 | 50 | 100 % | 🔍 scan marché |
+| 99 | **GD** (General Dynamics Corporation) | **71** | 📈 Configuration haussière | 81 | 78 | 65 | 60 | 100 % | 🔍 scan marché |
+| 100 | **CRT** (Cross Timbers Royalty Trust) | **71** | 📈 Configuration haussière | 76 | 73 | 79 | 50 | 100 % | 🔍 scan marché |
+| 101 | **LFTO** (Liftoff Mobile, Inc.) | **71** | 📈 Configuration haussière | 76 | 79 | 76 | 51 | 100 % | 🔍 scan marché |
+| 102 | **CACI** (CACI International Inc) | **71** | 📈 Configuration haussière | 76 | 91 | 56 | 69 | 100 % | 🔍 scan marché |
+| 103 | **IBM** (International Business Machines Corporat) | **71** | 📈 Configuration haussière | 75 | 81 | 70 | 58 | 100 % | 🔍 scan marché |
+| 104 | **NSYS** (Nortech Systems Incorporated) | **71** | 📈 Configuration haussière | 77 | 69 | 59 | 80 | 100 % | 🔍 scan marché |
+| 105 | **FWONA** (Formula One Group) | **71** | 📈 Configuration haussière | 78 | 78 | 61 | 68 | 100 % | 🔍 scan marché |
+| 106 | **CHEF** (The Chefs' Warehouse, Inc.) | **71** | 📈 Configuration haussière | 76 | 82 | 67 | 59 | 100 % | 🔍 scan marché |
+| 107 | **KNTK** (Kinetik Holdings Inc.) | **71** | 📈 Configuration haussière | 79 | 77 | 70 | 55 | 100 % | 🔍 scan marché |
+| 108 | **RTX** (RTX Corporation) | **71** | 📈 Configuration haussière | 75 | 79 | 67 | 64 | 100 % | 🔍 scan marché |
+| 109 | **NATL** (NCR Atleos Corporation) | **71** | 📈 Configuration haussière | 78 | 78 | 68 | 57 | 100 % | 🔍 scan marché |
+| 110 | **SAIL** (SailPoint, Inc.) | **71** | 📈 Configuration haussière | 86 | 92 | 51 | 57 | 100 % | 🔍 scan marché |
+| 111 | **IBEX** (IBEX Limited) | **71** | 📈 Configuration haussière | 79 | 77 | 72 | 50 | 100 % | 🔍 scan marché |
+| 112 | **NRP** (Natural Resource Partners L.P.) | **71** | 📈 Configuration haussière | 77 | 86 | 69 | 50 | 100 % | 🔍 scan marché |
+| 113 | **PNRG** (PrimeEnergy Resources Corporation) | **71** | 📈 Configuration haussière | 79 | 75 | 58 | 71 | 100 % | 🔍 scan marché |
+| 114 | **ICE** (Intercontinental Exchange, Inc.) | **71** | 📈 Configuration haussière | 79 | 76 | 63 | 63 | 100 % | 🔍 scan marché |
+| 115 | **VCEL** (Vericel Corporation) | **71** | 📈 Configuration haussière | 79 | 70 | 75 | 50 | 100 % | 🔍 scan marché |
+| 116 | **COR** (Cencora, Inc.) | **71** | 📈 Configuration haussière | 82 | 83 | 54 | 67 | 100 % | 🔍 scan marché |
+| 117 | **TPC** (Tutor Perini Corporation) | **71** | 📈 Configuration haussière | 81 | 80 | 63 | 56 | 100 % | 🔍 scan marché |
+| 118 | **LMT** (Lockheed Martin Corporation) | **70** | 📈 Configuration haussière | 80 | 76 | 61 | 65 | 100 % | 🔍 scan marché |
+| 119 | **CTAS** (Cintas Corporation) | **70** | 📈 Configuration haussière | 78 | 76 | 68 | 57 | 100 % | 🔍 scan marché |
+| 120 | **OKE** (ONEOK, Inc.) | **70** | 📈 Configuration haussière | 73 | 82 | 70 | 59 | 100 % | 🔍 scan marché |
+| 121 | **DRI** (Darden Restaurants, Inc.) | **70** | 📈 Configuration haussière | 85 | 71 | 57 | 65 | 100 % | 🔍 scan marché |
+| 122 | **RBRK** (Rubrik, Inc.) | **70** | 📈 Configuration haussière | 75 | 92 | 52 | 73 | 100 % | 🔍 scan marché |
+| 123 | **DIS** (The Walt Disney Company) | **70** | 📈 Configuration haussière | 73 | 82 | 71 | 56 | 100 % | 🔍 scan marché |
+| 124 | **ATI** (ATI Inc.) | **70** | 📈 Configuration haussière | 79 | 83 | 67 | 51 | 100 % | 🔍 scan marché |
+| 125 | **VLTO** (Veralto Corporation) | **70** | 📈 Configuration haussière | 75 | 65 | 64 | 74 | 100 % | 🔍 scan marché |
+| 126 | **MCK** (McKesson Corporation) | **70** | 📈 Configuration haussière | 83 | 76 | 58 | 61 | 100 % | 🔍 scan marché |
+| 127 | **LTC** (LTC Properties, Inc.) | **70** | 📈 Configuration haussière | 72 | 74 | 79 | 50 | 100 % | 🔍 scan marché |
+| 128 | **WELL** (Welltower Inc.) | **70** | 📈 Configuration haussière | 79 | 85 | 62 | 56 | 100 % | 🔍 scan marché |
+| 129 | **LNG** (Cheniere Energy, Inc.) | **70** | 📈 Configuration haussière | 74 | 72 | 73 | 58 | 100 % | 🔍 scan marché |
+| 130 | **VRSN** (VeriSign, Inc.) | **70** | 📈 Configuration haussière | 80 | 86 | 63 | 52 | 100 % | 🔍 scan marché |
+| 131 | **SMC** (Summit Midstream Corporation) | **70** | 📈 Configuration haussière | 81 | 91 | 57 | 56 | 100 % | 🔍 scan marché |
+| 132 | **GRND** (Grindr Inc.) | **70** | 📈 Configuration haussière | 70 | 82 | 79 | 50 | 100 % | 🔍 scan marché |
+| 133 | **BIIB** (Biogen Inc.) | **70** | 📈 Configuration haussière | 73 | 90 | 61 | 65 | 100 % | 🔍 scan marché |
+| 134 | **FROG** (JFrog Ltd.) | **70** | 📈 Configuration haussière | 86 | 66 | 57 | 66 | 100 % | 🔍 scan marché |
+| 135 | **MEDP** (Medpace Holdings, Inc.) | **70** | 📈 Configuration haussière | 71 | 77 | 75 | 56 | 100 % | 🔍 scan marché |
+| 136 | **AMC** (AMC Entertainment Holdings, Inc.) | **70** | 📈 Configuration haussière | 79 | 90 | 56 | 61 | 100 % | 🔍 scan marché |
+| 137 | **DOCU** (DocuSign, Inc.) | **70** | 📈 Configuration haussière | 70 | 79 | 73 | 58 | 100 % | 🔍 scan marché |
+| 138 | **CDW** (CDW Corporation) | **70** | 📈 Configuration haussière | 82 | 80 | 58 | 60 | 100 % | 🔍 scan marché |
+| 139 | **MRSH** (Marsh & McLennan Companies, Inc.) | **70** | 📈 Configuration haussière | 79 | 66 | 65 | 64 | 100 % | 🔍 scan marché |
+| 140 | **BH** (Biglari Holdings Inc.) | **70** | 📈 Configuration haussière | 76 | 79 | 51 | 80 | 100 % | 🔍 scan marché |
+| 141 | **MO** (Altria Group, Inc.) | **70** | 📈 Configuration haussière | 74 | 69 | 72 | 60 | 100 % | 🔍 scan marché |
+| 142 | **LFST** (LifeStance Health Group, Inc.) | **70** | 📈 Configuration haussière | 71 | 76 | 68 | 67 | 100 % | 🔍 scan marché |
+| 143 | **CRWD** (CrowdStrike Holdings, Inc.) | **70** | 📈 Configuration haussière | 76 | 77 | 60 | 69 | 100 % | ⭐ favori |
+| 144 | **RPD** (Rapid7, Inc.) | **70** | 📈 Configuration haussière | 82 | 92 | 42 | 74 | 100 % | 🔍 scan marché |
+| 145 | **TMO** (Thermo Fisher Scientific Inc.) | **70** | 📈 Configuration haussière | 77 | 82 | 61 | 62 | 100 % | 🔍 scan marché |
+| 146 | **LDOS** (Leidos Holdings, Inc.) | **70** | 📈 Configuration haussière | 74 | 86 | 67 | 54 | 100 % | 🔍 scan marché |
+| 147 | **DGX** (Quest Diagnostics Incorporated) | **70** | 📈 Configuration haussière | 78 | 84 | 64 | 54 | 100 % | 🔍 scan marché |
+| 148 | **MGRT** (Mega Fortune Company Limited) | **70** | 📈 Configuration haussière | 86 | 77 | 35 | 88 | 100 % | 🔍 scan marché |
+| 149 | **ALLT** (Allot Ltd.) | **70** | 📈 Configuration haussière | 70 | 89 | 67 | 60 | 100 % | 🔍 scan marché |
+| 150 | **ENSG** (The Ensign Group, Inc.) | **70** | 📈 Configuration haussière | 75 | 85 | 64 | 57 | 100 % | 🔍 scan marché |
+| 151 | **BAM** (Brookfield Asset Management Ltd.) | **70** | 📈 Configuration haussière | 72 | 55 | 85 | 53 | 100 % | 🔍 scan marché |
+| 152 | **SB** (Safe Bulkers, Inc.) | **70** | 📈 Configuration haussière | 77 | 80 | 70 | 50 | 100 % | 🔍 scan marché |
+| 153 | **OMSE** (OMS Energy Technologies Inc.) | **70** | 📈 Configuration haussière | 76 | 89 | 63 | 54 | 100 % | 🔍 scan marché |
+| 154 | **VRSK** (Verisk Analytics, Inc.) | **70** | 📈 Configuration haussière | 78 | 77 | 66 | 55 | 100 % | 🔍 scan marché |
+| 155 | **REGN** (Regeneron Pharmaceuticals, Inc.) | **70** | 📈 Configuration haussière | 72 | 81 | 74 | 50 | 100 % | 🔍 scan marché |
+| 156 | **DPZ** (Domino's Pizza, Inc.) | **69** | 📈 Configuration haussière | 77 | 83 | 61 | 59 | 100 % | 🔍 scan marché |
+| 157 | **BAH** (Booz Allen Hamilton Holding Corporation) | **69** | 📈 Configuration haussière | 77 | 93 | 57 | 57 | 100 % | 🔍 scan marché |
+| 158 | **VAC** (Marriott Vacations Worldwide Corporation) | **69** | 📈 Configuration haussière | 79 | 89 | 55 | 59 | 100 % | 🔍 scan marché |
+| 159 | **RDWR** (Radware Ltd.) | **69** | 📈 Configuration haussière | 78 | 94 | 49 | 67 | 100 % | 🔍 scan marché |
+| 160 | **WMG** (Warner Music Group Corp.) | **69** | 📈 Configuration haussière | 79 | 80 | 65 | 51 | 100 % | 🔍 scan marché |
+| 161 | **BOX** (Box, Inc.) | **69** | 📈 Configuration haussière | 74 | 78 | 70 | 54 | 100 % | 🔍 scan marché |
+| 162 | **DDI** (DoubleDown Interactive Co., Ltd.) | **69** | 📈 Configuration haussière | 79 | 79 | 67 | 50 | 100 % | 🔍 scan marché |
+| 163 | **HAWK** (HawkEye 360, Inc.) | **69** | 📈 Configuration haussière | 77 | 78 | 66 | 55 | 100 % | 🔍 scan marché |
+| 164 | **ESLT** (Elbit Systems Ltd.) | **69** | 📈 Configuration haussière | 72 | 86 | 61 | 65 | 100 % | 🔍 scan marché |
+| 165 | **PLUS** (ePlus inc.) | **69** | 📈 Configuration haussière | 82 | 87 | 58 | 50 | 100 % | 🔍 scan marché |
+| 166 | **MSI** (Motorola Solutions, Inc.) | **69** | 📈 Configuration haussière | 84 | 82 | 58 | 50 | 100 % | 🔍 scan marché |
+| 167 | **RAL** (Ralliant Corporation) | **69** | 📈 Configuration haussière | 78 | 81 | 65 | 51 | 100 % | 🔍 scan marché |
+| 168 | **GTN** (Gray Media, Inc.) | **69** | 📈 Configuration haussière | 79 | 83 | 59 | 58 | 100 % | 🔍 scan marché |
+| 169 | **TRP** (TC Energy Corporation) | **69** | 📈 Configuration haussière | 77 | 78 | 65 | 56 | 100 % | 🔍 scan marché |
+| 170 | **DHR** (Danaher Corporation) | **69** | 📈 Configuration haussière | 75 | 77 | 66 | 58 | 100 % | 🔍 scan marché |
+| 171 | **KMI** (Kinder Morgan, Inc.) | **69** | 📈 Configuration haussière | 74 | 78 | 66 | 58 | 100 % | 🔍 scan marché |
+| 172 | **KMDA** (Kamada Ltd.) | **69** | 📈 Configuration haussière | 78 | 72 | 69 | 50 | 100 % | 🔍 scan marché |
+| 173 | **GDYN** (Grid Dynamics Holdings, Inc.) | **69** | 📈 Configuration haussière | 80 | 75 | 58 | 61 | 100 % | 🔍 scan marché |
+| 174 | **AVAH** (Aveanna Healthcare Holdings Inc.) | **69** | 📈 Configuration haussière | 72 | 84 | 70 | 50 | 100 % | 🔍 scan marché |
+| 175 | **CRAI** (CRA International, Inc.) | **69** | 📈 Configuration haussière | 80 | 75 | 64 | 52 | 100 % | 🔍 scan marché |
+| 176 | **LYNX** (Lyntris Inc.) | **69** | 📈 Configuration haussière | 80 | 88 | 59 | 50 | 100 % | 🔍 scan marché |
+| 177 | **BWIN** (The Baldwin Insurance Group, Inc.) | **69** | 📈 Configuration haussière | 77 | 71 | 49 | 82 | 100 % | 🔍 scan marché |
+| 178 | **SPGI** (S&P Global Inc.) | **69** | 📈 Configuration haussière | 74 | 73 | 66 | 61 | 100 % | 🔍 scan marché |
+| 179 | **OUT** (OUTFRONT Media Inc.) | **69** | 📈 Configuration haussière | 78 | 73 | 68 | 50 | 100 % | 🔍 scan marché |
+| 180 | **EQIX** (Equinix, Inc.) | **69** | 📈 Configuration haussière | 74 | 74 | 66 | 61 | 100 % | 🔍 scan marché |
+| 181 | **CR** (Crane Company) | **69** | 📈 Configuration haussière | 79 | 69 | 65 | 57 | 100 % | 🔍 scan marché |
+| 182 | **S** (SentinelOne, Inc.) | **69** | 📈 Configuration haussière | 76 | 94 | 49 | 67 | 100 % | 🔍 scan marché |
+| 183 | **STN** (Stantec Inc.) | **69** | 📈 Configuration haussière | 74 | 79 | 70 | 50 | 100 % | 🔍 scan marché |
+| 184 | **COKE** (Coca-Cola Consolidated, Inc.) | **69** | 📈 Configuration haussière | 79 | 80 | 72 | 38 | 100 % | 🔍 scan marché |
+| 185 | **GKOS** (Glaukos Corporation) | **69** | 📈 Configuration haussière | 73 | 73 | 55 | 78 | 100 % | 🔍 scan marché |
+| 186 | **TW** (Tradeweb Markets Inc.) | **69** | 📈 Configuration haussière | 72 | 65 | 77 | 53 | 100 % | 🔍 scan marché |
+| 187 | **MCD** (McDonald's Corporation) | **69** | 📈 Configuration haussière | 79 | 74 | 63 | 55 | 100 % | 🔍 scan marché |
+| 188 | **SOBO** (South Bow Corporation) | **69** | 📈 Configuration haussière | 74 | 80 | 69 | 50 | 100 % | 🔍 scan marché |
+| 189 | **CHKP** (Check Point Software Technologies Ltd.) | **69** | 📈 Configuration haussière | 79 | 83 | 60 | 53 | 100 % | 🔍 scan marché |
+| 190 | **ARDT** (Ardent Health, Inc.) | **69** | 📈 Configuration haussière | 75 | 77 | 65 | 56 | 100 % | 🔍 scan marché |
+| 191 | **EPD** (Enterprise Products Partners L.P.) | **69** | 📈 Configuration haussière | 73 | 76 | 68 | 56 | 100 % | 🔍 scan marché |
+| 192 | **OMC** (Omnicom Group Inc.) | **69** | 📈 Configuration haussière | 81 | 70 | 63 | 54 | 100 % | 🔍 scan marché |
+| 193 | **GM** (General Motors Company) | **69** | 📈 Configuration haussière | 77 | 80 | 62 | 56 | 100 % | 🔍 scan marché |
+| 194 | **VSNT** (Versant Media Group, Inc.) | **69** | 📈 Configuration haussière | 77 | 87 | 57 | 57 | 100 % | 🔍 scan marché |
+| 195 | **SOR** (Source Capital) | **68** | 📈 Configuration haussière | 80 | 81 | 61 | 50 | 100 % | 🔍 scan marché |
+| 196 | **TASK** (TaskUs, Inc.) | **68** | 📈 Configuration haussière | 67 | 81 | 61 | 73 | 100 % | 🔍 scan marché |
+| 197 | **BR** (Broadridge Financial Solutions, Inc.) | **68** | 📈 Configuration haussière | 74 | 84 | 61 | 58 | 100 % | 🔍 scan marché |
+| 198 | **AVEX** (AEVEX Corp.) | **68** | 📈 Configuration haussière | 73 | 76 | 72 | 51 | 100 % | 🔍 scan marché |
+| 199 | **BNED** (Barnes & Noble Education, Inc.) | **68** | 📈 Configuration haussière | 70 | 91 | 63 | 55 | 100 % | 🔍 scan marché |
+| 200 | **WSBK** (Winchester Bancorp, Inc.) | **68** | 📈 Configuration haussière | 70 | 85 | 70 | 50 | 100 % | 🔍 scan marché |
+| 201 | **CAH** (Cardinal Health, Inc.) | **68** | 📈 Configuration haussière | 82 | 69 | 55 | 64 | 100 % | 🔍 scan marché |
+| 202 | **NOC** (Northrop Grumman Corporation) | **68** | 📈 Configuration haussière | 76 | 79 | 57 | 64 | 100 % | 🔍 scan marché |
+| 203 | **WTW** (Willis Towers Watson Public Limited Comp) | **68** | 📈 Configuration haussière | 79 | 67 | 61 | 62 | 100 % | 🔍 scan marché |
+| 204 | **AHR** (American Healthcare REIT, Inc.) | **68** | 📈 Configuration haussière | 80 | 84 | 54 | 57 | 100 % | 🔍 scan marché |
+| 205 | **ALKS** (Alkermes plc) | **68** | 📈 Configuration haussière | 79 | 88 | 56 | 53 | 100 % | 🔍 scan marché |
+| 206 | **ABBV** (AbbVie Inc.) | **68** | 📈 Configuration haussière | 75 | 69 | 69 | 55 | 100 % | 🔍 scan marché |
+| 207 | **DAC** (Danaos Corporation) | **68** | 📈 Configuration haussière | 70 | 76 | 74 | 51 | 100 % | 🔍 scan marché |
+| 208 | **U** (Unity Software Inc.) | **68** | 📈 Configuration haussière | 81 | 71 | 55 | 62 | 100 % | 🔍 scan marché |
+| 209 | **RLAY** (Relay Therapeutics, Inc.) | **68** | 📈 Configuration haussière | 79 | 90 | 36 | 80 | 100 % | 🔍 scan marché |
+| 210 | **PACS** (PACS Group, Inc.) | **68** | 📈 Configuration haussière | 77 | 82 | 56 | 60 | 100 % | 🔍 scan marché |
+| 211 | **ARXS** (Arxis, Inc.) | **68** | 📈 Configuration haussière | 73 | 72 | 72 | 50 | 100 % | 🔍 scan marché |
+| 212 | **VZ** (Verizon Communications Inc.) | **68** | 📈 Configuration haussière | 77 | 85 | 57 | 56 | 100 % | 🔍 scan marché |
+| 213 | **SKWD** (Skyward Specialty Insurance Group, Inc.) | **68** | 📈 Configuration haussière | 81 | 67 | 62 | 56 | 100 % | 🔍 scan marché |
+| 214 | **AJG** (Arthur J. Gallagher & Co.) | **68** | 📈 Configuration haussière | 78 | 63 | 65 | 58 | 100 % | 🔍 scan marché |
+| 215 | **AMZN** (Amazon.com, Inc.) | **68** | 📈 Configuration haussière | 74 | 74 | 62 | 62 | 100 % | ⭐ favori |
+| 216 | **CRL** (Charles River Laboratories International) | **68** | 📈 Configuration haussière | 76 | 75 | 60 | 60 | 100 % | 🔍 scan marché |
+| 217 | **ETON** (Eton Pharmaceuticals, Inc.) | **68** | 📈 Configuration haussière | 61 | 59 | 82 | 65 | 100 % | ⭐ favori |
+| 218 | **SGHT** (Sight Sciences, Inc.) | **68** | 📈 Configuration haussière | 74 | 94 | 46 | 71 | 100 % | 🔍 scan marché |
+| 219 | **VHI** (Valhi, Inc.) | **68** | 📈 Configuration haussière | 78 | 84 | 52 | 61 | 100 % | 🔍 scan marché |
+| 220 | **IMMR** (Immersion Corporation) | **68** | 📈 Configuration haussière | 76 | 91 | 59 | 50 | 100 % | 🔍 scan marché |
+| 221 | **MPWR** (Monolithic Power Systems, Inc.) | **68** | 📈 Configuration haussière | 62 | 62 | 78 | 67 | 100 % | ⭐ favori |
+| 222 | **MMM** (3M Company) | **68** | 📈 Configuration haussière | 81 | 63 | 64 | 53 | 100 % | 🔍 scan marché |
+| 223 | **AMGN** (Amgen Inc.) | **68** | 📈 Configuration haussière | 67 | 73 | 70 | 62 | 100 % | 🔍 scan marché |
+| 224 | **SONO** (Sonos, Inc.) | **68** | 📈 Configuration haussière | 67 | 80 | 68 | 59 | 100 % | 🔍 scan marché |
+| 225 | **RSG** (Republic Services, Inc.) | **68** | 📈 Configuration haussière | 82 | 67 | 61 | 53 | 100 % | 🔍 scan marché |
+| 226 | **ELMT** (The Elmet Group Co.) | **68** | 📈 Configuration haussière | 70 | 76 | 62 | 64 | 100 % | 🔍 scan marché |
+| 227 | **LOAR** (Loar Holdings Inc.) | **68** | 📈 Configuration haussière | 71 | 80 | 62 | 62 | 100 % | 🔍 scan marché |
+| 228 | **CASY** (Casey's General Stores, Inc.) | **68** | 📈 Configuration haussière | 74 | 78 | 62 | 57 | 100 % | 🔍 scan marché |
+| 229 | **WBI** (WaterBridge Infrastructure LLC) | **68** | 📈 Configuration haussière | 71 | 80 | 54 | 72 | 100 % | 🔍 scan marché |
+| 230 | **OLLI** (Ollie's Bargain Outlet Holdings, Inc.) | **68** | 📈 Configuration haussière | 73 | 75 | 62 | 60 | 100 % | 🔍 scan marché |
+| 231 | **CMRC** (Commerce.com, Inc.) | **67** | 📈 Configuration haussière | 80 | 86 | 46 | 64 | 100 % | 🔍 scan marché |
+| 232 | **AMPH** (Amphastar Pharmaceuticals, Inc.) | **67** | 📈 Configuration haussière | 77 | 62 | 71 | 50 | 100 % | 🔍 scan marché |
+| 233 | **SND** (Smart Sand, Inc.) | **67** | 📈 Configuration haussière | 70 | 78 | 71 | 50 | 100 % | 🔍 scan marché |
+| 234 | **FNKO** (Funko, Inc.) | **67** | 📈 Configuration haussière | 75 | 88 | 56 | 55 | 100 % | 🔍 scan marché |
+| 235 | **GE** (GE Aerospace) | **67** | 📈 Configuration haussière | 76 | 69 | 66 | 54 | 100 % | 🔍 scan marché |
+| 236 | **NRG** (NRG Energy, Inc.) | **67** | 📈 Configuration haussière | 63 | 69 | 69 | 72 | 100 % | ⭐ favori |
+| 237 | **OIG** (Orion180 Insurance Group Inc.) | **67** | 📈 Configuration haussière | 71 | 53 | 80 | 52 | 100 % | 🔍 scan marché |
+| 238 | **DUOL** (Duolingo, Inc.) | **67** | 📈 Configuration haussière | 69 | 82 | 65 | 57 | 100 % | 🔍 scan marché |
+| 239 | **BDX** (Becton, Dickinson and Company) | **67** | 📈 Configuration haussière | 81 | 66 | 60 | 56 | 100 % | 🔍 scan marché |
+| 240 | **HCSG** (Healthcare Services Group, Inc.) | **67** | 📈 Configuration haussière | 85 | 70 | 57 | 50 | 100 % | 🔍 scan marché |
+| 241 | **CMCSA** (Comcast Corporation) | **67** | 📈 Configuration haussière | 76 | 79 | 55 | 62 | 100 % | 🔍 scan marché |
+| 242 | **DG** (Dollar General Corporation) | **67** | 📈 Configuration haussière | 74 | 73 | 64 | 56 | 100 % | 🔍 scan marché |
+| 243 | **XERS** (Xeris Biopharma Holdings, Inc.) | **67** | 📈 Configuration haussière | 71 | 79 | 68 | 50 | 100 % | 🔍 scan marché |
+| 244 | **BEP** (Brookfield Renewable Partners Inc.) | **67** | 📈 Configuration haussière | 88 | 80 | 46 | 52 | 100 % | 🔍 scan marché |
+| 245 | **KYIV** (Kyivstar Group Ltd.) | **67** | 📈 Configuration haussière | 60 | 52 | 82 | 68 | 100 % | 🔍 scan marché |
+| 246 | **PWR** (Quanta Services, Inc.) | **67** | 📈 Configuration haussière | 69 | 67 | 68 | 63 | 100 % | ⭐ favori |
+| 247 | **NHP** (National Healthcare Properties, Inc.) | **67** | 📈 Configuration haussière | 78 | 83 | 57 | 51 | 100 % | 🔍 scan marché |
+| 248 | **FRD** (Friedman Industries, Incorporated) | **67** | 📈 Configuration haussière | 69 | 87 | 65 | 53 | 100 % | 🔍 scan marché |
+| 249 | **NTSK** (Netskope, Inc.) | **67** | 📈 Configuration haussière | 78 | 91 | 46 | 62 | 100 % | 🔍 scan marché |
+| 250 | **MFP** (Midera Food Processing, Inc.) | **67** | 📈 Configuration haussière | 72 | 77 | 67 | 50 | 100 % | 🔍 scan marché |
+| 251 | **BJRI** (BJ's Restaurants, Inc.) | **67** | 📈 Configuration haussière | 78 | 72 | 63 | 50 | 100 % | 🔍 scan marché |
+| 252 | **DOLE** (Dole plc) | **67** | 📈 Configuration haussière | 71 | 81 | 63 | 56 | 100 % | 🔍 scan marché |
+| 253 | **CHWY** (Chewy, Inc.) | **67** | 📈 Configuration haussière | 65 | 87 | 65 | 58 | 100 % | 🔍 scan marché |
+| 254 | **MLAB** (Mesa Laboratories, Inc.) | **67** | 📈 Configuration haussière | 71 | 82 | 59 | 61 | 100 % | 🔍 scan marché |
+| 255 | **EE** (Excelerate Energy, Inc.) | **67** | 📈 Configuration haussière | 83 | 88 | 47 | 54 | 100 % | 🔍 scan marché |
+| 256 | **WSE** (Wise Group plc) | **67** | 📈 Configuration haussière | 70 | 61 | 76 | 53 | 100 % | 🔍 scan marché |
+| 257 | **ABNB** (Airbnb, Inc.) | **67** | 📈 Configuration haussière | 63 | 69 | 75 | 59 | 100 % | ⭐ favori |
+| 258 | **MAIN** (Main Street Capital Corporation) | **67** | 📈 Configuration haussière | 74 | 81 | 59 | 55 | 100 % | 🔍 scan marché |
+| 259 | **EAT** (Brinker International, Inc.) | **67** | 📈 Configuration haussière | 73 | 73 | 66 | 52 | 100 % | 🔍 scan marché |
+| 260 | **MIR** (Mirion Technologies, Inc.) | **67** | 📈 Configuration haussière | 74 | 73 | 67 | 50 | 100 % | 🔍 scan marché |
+| 261 | **SIRI** (Sirius XM Holdings Inc.) | **67** | 📈 Configuration haussière | 81 | 70 | 60 | 50 | 100 % | 🔍 scan marché |
+| 262 | **PUBM** (PubMatic, Inc.) | **67** | 📈 Configuration haussière | 72 | 90 | 58 | 54 | 100 % | 🔍 scan marché |
+| 263 | **FENC** (Fennec Pharmaceuticals Inc.) | **67** | 📈 Configuration haussière | 68 | 86 | 67 | 50 | 100 % | 🔍 scan marché |
+| 264 | **PD** (PagerDuty, Inc.) | **67** | 📈 Configuration haussière | 76 | 90 | 54 | 51 | 100 % | 🔍 scan marché |
+| 265 | **BANL** (CBL International Limited) | **67** | 📈 Configuration haussière | 69 | 91 | 57 | 60 | 100 % | 🔍 scan marché |
+| 266 | **TM** (Toyota Motor Corporation) | **67** | 📈 Configuration haussière | 79 | 80 | 50 | 60 | 100 % | 🔍 scan marché |
+| 267 | **RDDT** (Reddit, Inc.) | **67** | 📈 Configuration haussière | 53 | 53 | 88 | 67 | 100 % | 🔍 scan marché |
+| 268 | **ALMR** (Alamar Biosciences, Inc.) | **66** | 📈 Configuration haussière | 76 | 72 | 64 | 50 | 100 % | 🔍 scan marché |
+| 269 | **TRUP** (Trupanion, Inc.) | **66** | 📈 Configuration haussière | 72 | 75 | 62 | 56 | 100 % | 🔍 scan marché |
+| 270 | **A** (Agilent Technologies, Inc.) | **66** | 📈 Configuration haussière | 76 | 71 | 64 | 50 | 100 % | 🔍 scan marché |
+| 271 | **LBTYB** (Liberty Global Ltd.) | **66** | 📈 Configuration haussière | 76 | 86 | 47 | 63 | 100 % | 🔍 scan marché |
+| 272 | **GUER** (Guerrilla RF, Inc.) | **66** | 📈 Configuration haussière | 71 | 91 | 62 | 47 | 100 % | 🔍 scan marché |
+| 273 | **AMT** (American Tower Corporation) | **66** | 📈 Configuration haussière | 76 | 82 | 55 | 55 | 100 % | 🔍 scan marché |
+| 274 | **CRTO** (Criteo S.A.) | **66** | 📈 Configuration haussière | 72 | 92 | 50 | 63 | 100 % | 🔍 scan marché |
+| 275 | **CMTV** (Community Bancorp) | **66** | 📈 Configuration haussière | 80 | 72 | 58 | 50 | 100 % | 🔍 scan marché |
+| 276 | **USEA** (United Maritime Corporation) | **66** | 📈 Configuration haussière | 80 | 73 | 58 | 50 | 100 % | 🔍 scan marché |
+| 277 | **WMB** (The Williams Companies, Inc.) | **66** | 📈 Configuration haussière | 71 | 76 | 61 | 59 | 100 % | 🔍 scan marché |
+| 278 | **BIP** (Brookfield Infrastructure Partners Inc.) | **66** | 📈 Configuration haussière | 77 | 78 | 50 | 62 | 100 % | 🔍 scan marché |
+| 279 | **CPRT** (Copart, Inc.) | **66** | 📈 Configuration haussière | 74 | 76 | 62 | 52 | 100 % | 🔍 scan marché |
+| 280 | **JAN** (Janus Living, Inc.) | **66** | 📈 Configuration haussière | 72 | 83 | 61 | 50 | 100 % | 🔍 scan marché |
+| 281 | **RNW** (ReNew Energy Global Plc) | **66** | 📈 Configuration haussière | 63 | 64 | 66 | 74 | 100 % | 🔍 scan marché |
+| 282 | **ATTT** (Atlas Trinity Tech Limited) | **66** | 📈 Configuration haussière | 73 | 83 | 60 | 50 | 100 % | 🔍 scan marché |
+| 283 | **RMBS** (Rambus Inc.) | **66** | 📈 Configuration haussière | 57 | 61 | 77 | 70 | 100 % | 🔍 scan marché |
+| 284 | **AWX** (Avalon Holdings Corporation) | **66** | 📈 Configuration haussière | 80 | 70 | 59 | 50 | 100 % | 🔍 scan marché |
+| 285 | **VAI** (Valor Energy Inc.) | **66** | 📈 Configuration haussière | 76 | 82 | 33 | 87 | 100 % | 🔍 scan marché |
+| 286 | **IQV** (IQVIA Holdings Inc.) | **66** | 📈 Configuration haussière | 74 | 79 | 60 | 52 | 100 % | 🔍 scan marché |
+| 287 | **RCI** (Rogers Communications Inc.) | **66** | 📈 Configuration haussière | 77 | 86 | 53 | 51 | 100 % | 🔍 scan marché |
+| 288 | **HCA** (HCA Healthcare, Inc.) | **66** | 📈 Configuration haussière | 75 | 77 | 60 | 51 | 100 % | 🔍 scan marché |
+| 289 | **TLS** (Telos Corporation) | **66** | 📈 Configuration haussière | 78 | 79 | 52 | 56 | 100 % | 🔍 scan marché |
+| 290 | **CHPT** (ChargePoint Holdings, Inc.) | **66** | 📈 Configuration haussière | 78 | 84 | 39 | 71 | 100 % | 🔍 scan marché |
+| 291 | **WEN** (The Wendy's Company) | **66** | 📈 Configuration haussière | 80 | 71 | 50 | 60 | 100 % | 🔍 scan marché |
+| 292 | **AXGN** (Axogen, Inc.) | **66** | 📈 Configuration haussière | 74 | 74 | 61 | 51 | 100 % | 🔍 scan marché |
+| 293 | **HALO** (Halozyme Therapeutics, Inc.) | **66** | 📈 Configuration haussière | 55 | 71 | 81 | 57 | 100 % | 🔍 scan marché |
+| 294 | **USPH** (U.S. Physical Therapy, Inc.) | **66** | 📈 Configuration haussière | 69 | 65 | 63 | 65 | 100 % | 🔍 scan marché |
+| 295 | **MTXL** (Eos SENOLYTIX, Inc.) | **66** | 📈 Configuration haussière | 71 | 85 | 44 | 73 | 100 % | 🔍 scan marché |
+| 296 | **RSKD** (Riskified Ltd.) | **66** | 📈 Configuration haussière | 80 | 72 | 57 | 50 | 100 % | 🔍 scan marché |
+| 297 | **LIFE** (Ethos Technologies Inc.) | **66** | 📈 Configuration haussière | 76 | 93 | 47 | 54 | 100 % | 🔍 scan marché |
+| 298 | **GIC** (Global Industrial Company) | **65** | 📈 Configuration haussière | 70 | 70 | 68 | 50 | 100 % | 🔍 scan marché |
+| 299 | **YSWY** (Yesway, Inc.) | **65** | 📈 Configuration haussière | 70 | 79 | 64 | 50 | 100 % | 🔍 scan marché |
+| 300 | **MRNA** (Moderna, Inc.) | **65** | 📈 Configuration haussière | 82 | 73 | 42 | 66 | 100 % | 🔍 scan marché |
+| 301 | **NSIT** (Insight Enterprises, Inc.) | **65** | 📈 Configuration haussière | 75 | 86 | 51 | 55 | 100 % | 🔍 scan marché |
+| 302 | **YUMC** (Yum China Holdings, Inc.) | **65** | 📈 Configuration haussière | 75 | 78 | 59 | 50 | 100 % | 🔍 scan marché |
+| 303 | **SBRA** (Sabra Health Care REIT, Inc.) | **65** | 📈 Configuration haussière | 70 | 80 | 63 | 50 | 100 % | 🔍 scan marché |
+| 304 | **KD** (Kyndryl Holdings, Inc.) | **65** | 📈 Configuration haussière | 76 | 73 | 49 | 65 | 100 % | 🔍 scan marché |
+| 305 | **VMRK** (AvalonBay Communities, Inc.) | **65** | 📈 Configuration haussière | 76 | 70 | 61 | 50 | 100 % | 🔍 scan marché |
+| 306 | **LYV** (Live Nation Entertainment, Inc.) | **65** | 📈 Configuration haussière | 70 | 78 | 64 | 50 | 100 % | 🔍 scan marché |
+| 307 | **HNI** (HNI Corporation) | **65** | 📈 Configuration haussière | 74 | 70 | 62 | 50 | 100 % | 🔍 scan marché |
+| 308 | **TAC** (TransAlta Corporation) | **65** | 📈 Configuration haussière | 80 | 86 | 49 | 48 | 100 % | 🔍 scan marché |
+| 309 | **HII** (Huntington Ingalls Industries, Inc.) | **65** | 📈 Configuration haussière | 72 | 76 | 58 | 55 | 100 % | 🔍 scan marché |
+| 310 | **ABT** (Abbott Laboratories) | **65** | 📈 Configuration haussière | 73 | 80 | 56 | 55 | 100 % | 🔍 scan marché |
+| 311 | **SANG** (Sangoma Technologies Corporation) | **65** | 📈 Configuration haussière | 74 | 76 | 40 | 79 | 100 % | 🔍 scan marché |
+| 312 | **CEG** (Constellation Energy Corporation) | **65** | 📈 Configuration haussière | 60 | 75 | 71 | 57 | 100 % | ⭐ favori |
+| 313 | **WDC** (Western Digital Corporation) | **65** | 📈 Configuration haussière | 57 | 54 | 85 | 57 | 100 % | ⭐ favori |
+| 314 | **ALC** (Alcon Inc.) | **65** | 📈 Configuration haussière | 75 | 71 | 60 | 50 | 100 % | 🔍 scan marché |
+| 315 | **BOOM** (DMC Global Inc.) | **65** | 📈 Configuration haussière | 77 | 70 | 54 | 56 | 100 % | 🔍 scan marché |
+| 316 | **PRCH** (Porch Group, Inc.) | **65** | 📈 Configuration haussière | 74 | 76 | 53 | 59 | 100 % | 🔍 scan marché |
+| 317 | **LAW** (CS Disco, Inc.) | **65** | 📈 Configuration haussière | 79 | 69 | 44 | 69 | 100 % | 🔍 scan marché |
+| 318 | **KODK** (Eastman Kodak Company) | **65** | 📈 Configuration haussière | 68 | 80 | 54 | 63 | 100 % | 🔍 scan marché |
+| 319 | **ARMK** (Aramark) | **65** | 📈 Configuration haussière | 77 | 70 | 58 | 50 | 100 % | 🔍 scan marché |
+| 320 | **HMC** (Honda Motor Co., Ltd.) | **65** | 📈 Configuration haussière | 79 | 83 | 42 | 59 | 100 % | 🔍 scan marché |
+| 321 | **ATRC** (AtriCure, Inc.) | **65** | 📈 Configuration haussière | 68 | 81 | 61 | 52 | 100 % | 🔍 scan marché |
+| 322 | **PAG** (Penske Automotive Group, Inc.) | **64** | 📈 Configuration haussière | 72 | 68 | 45 | 78 | 100 % | 🔍 scan marché |
+| 323 | **RCEL** (AVITA Medical, Inc.) | **64** | 📈 Configuration haussière | 80 | 83 | 47 | 50 | 100 % | 🔍 scan marché |
+| 324 | **LH** (Labcorp Holdings Inc.) | **64** | 📈 Configuration haussière | 72 | 78 | 56 | 55 | 100 % | 🔍 scan marché |
+| 325 | **GNE** (Genie Energy Ltd.) | **64** | 📈 Configuration haussière | 66 | 74 | 66 | 51 | 100 % | 🔍 scan marché |
+| 326 | **UHS** (Universal Health Services, Inc.) | **64** | 📈 Configuration haussière | 70 | 76 | 61 | 51 | 100 % | 🔍 scan marché |
+| 327 | **AMPL** (Amplitude, Inc.) | **64** | 📈 Configuration haussière | 77 | 84 | 49 | 50 | 100 % | 🔍 scan marché |
+| 328 | **AKAM** (Akamai Technologies, Inc.) | **64** | 📈 Configuration haussière | 73 | 81 | 47 | 63 | 100 % | 🔍 scan marché |
+| 329 | **CNEY** (CN Energy Group. Inc.) | **64** | 📈 Configuration haussière | 71 | 85 | 37 | 78 | 100 % | 🔍 scan marché |
+| 330 | **SMID** (Smith-Midland Corporation) | **64** | 📈 Configuration haussière | 74 | 82 | 53 | 50 | 100 % | 🔍 scan marché |
+| 331 | **SPWH** (Sportsman's Warehouse Holdings, Inc.) | **64** | 📈 Configuration haussière | 73 | 91 | 46 | 55 | 100 % | 🔍 scan marché |
+| 332 | **XOM** (ExxonMobil Holdings Corporation) | **64** | 📈 Configuration haussière | 62 | 55 | 76 | 57 | 100 % | ⭐ favori |
+| 333 | **SEZL** (Sezzle Inc.) | **64** | 📈 Configuration haussière | 51 | 48 | 86 | 65 | 100 % | 🔍 scan marché |
+| 334 | **BRVE** (Braveheart Bio, Inc.) | **64** | 📈 Configuration haussière | 64 | 91 | 53 | 61 | 100 % | 🔍 scan marché |
+| 335 | **TLN** (Talen Energy Corporation) | **64** | 📈 Configuration haussière | 79 | 84 | 44 | 52 | 100 % | ⭐ favori |
+| 336 | **EXEL** (Exelixis, Inc.) | **64** | 📈 Configuration haussière | 54 | 66 | 83 | 51 | 100 % | 🔍 scan marché |
+| 337 | **SPH** (Suburban Propane Partners, L.P.) | **64** | 📈 Configuration haussière | 70 | 84 | 57 | 50 | 100 % | 🔍 scan marché |
+| 338 | **SNDA** (Sonida Senior Living, Inc.) | **64** | 📈 Configuration haussière | 78 | 78 | 50 | 50 | 100 % | 🔍 scan marché |
+| 339 | **MAR** (Marriott International, Inc.) | **64** | 📈 Configuration haussière | 62 | 59 | 73 | 57 | 100 % | 🔍 scan marché |
+| 340 | **LLY** (Eli Lilly and Company) | **64** | 📈 Configuration haussière | 60 | 56 | 77 | 57 | 100 % | ⭐ favori |
+| 341 | **WD** (Walker & Dunlop, Inc.) | **64** | 📈 Configuration haussière | 74 | 71 | 42 | 73 | 100 % | 🔍 scan marché |
+| 342 | **DIN** (Dine Brands Global, Inc.) | **64** | 📈 Configuration haussière | 83 | 60 | 53 | 50 | 100 % | 🔍 scan marché |
+| 343 | **KVHI** (KVH Industries, Inc.) | **64** | 📈 Configuration haussière | 73 | 77 | 48 | 61 | 100 % | 🔍 scan marché |
+| 344 | **CCI** (Crown Castle Inc.) | **64** | 📈 Configuration haussière | 76 | 71 | 50 | 58 | 100 % | 🔍 scan marché |
+| 345 | **HUM** (Humana Inc.) | **64** | 📈 Configuration haussière | 74 | 72 | 54 | 54 | 100 % | 🔍 scan marché |
+| 346 | **PDEX** (Pro-Dex, Inc.) | **64** | 📈 Configuration haussière | 66 | 71 | 66 | 51 | 100 % | 🔍 scan marché |
+| 347 | **LBTYK** (Liberty Global Ltd.) | **64** | 📈 Configuration haussière | 70 | 82 | 47 | 63 | 100 % | 🔍 scan marché |
+| 348 | **VST** (Vistra Corp.) | **64** | 📈 Configuration haussière | 60 | 66 | 71 | 58 | 100 % | ⭐ favori |
+| 349 | **CARL** (Carlsmed, Inc.) | **64** | 📈 Configuration haussière | 72 | 91 | 49 | 50 | 100 % | 🔍 scan marché |
+| 350 | **ARX** (Accelerant Holdings) | **64** | 📈 Configuration haussière | 76 | 73 | 53 | 51 | 100 % | 🔍 scan marché |
+| 351 | **ICLR** (ICON Public Limited Company) | **64** | 📈 Configuration haussière | 80 | 72 | 50 | 49 | 100 % | 🔍 scan marché |
+| 352 | **MSGK** (MSG Knickerbockers Corp.) | **64** | 📈 Configuration haussière | 78 | 76 | 50 | 50 | 100 % | 🔍 scan marché |
+| 353 | **LLYVA** (Liberty Live Holdings, Inc.) | **64** | 📈 Configuration haussière | 70 | 76 | 46 | 68 | 100 % | 🔍 scan marché |
+| 354 | **DMRA** (Damora Therapeutics, Inc.) | **64** | 📈 Configuration haussière | 79 | 87 | 43 | 50 | 100 % | 🔍 scan marché |
+| 355 | **GTLB** (GitLab Inc.) | **63** | 📈 Configuration haussière | 72 | 89 | 49 | 52 | 100 % | 🔍 scan marché |
+| 356 | **JLHL** (Julong Holding Limited) | **63** | 📈 Configuration haussière | 68 | 87 | 55 | 50 | 100 % | 🔍 scan marché |
+| 357 | **LBTYA** (Liberty Global Ltd.) | **63** | 📈 Configuration haussière | 70 | 82 | 47 | 63 | 100 % | 🔍 scan marché |
+| 358 | **COST** (Costco Wholesale Corporation) | **63** | 📈 Configuration haussière | 70 | 60 | 61 | 58 | 100 % | ⭐ favori |
+| 359 | **EW** (Edwards Lifesciences Corporation) | **63** | 📈 Configuration haussière | 66 | 64 | 65 | 54 | 100 % | 🔍 scan marché |
+| 360 | **APAC** (StoneBridge Acquisition II Corporation) | **63** | 📈 Configuration haussière | 73 | 64 | 51 | — | 80 % | 🔍 scan marché |
+| 361 | **CSBR** (Champions Oncology, Inc.) | **63** | 📈 Configuration haussière | 74 | 84 | 37 | 66 | 100 % | 🔍 scan marché |
+| 362 | **KXIN** (Kaixin Holdings) | **63** | 📈 Configuration haussière | 72 | 89 | 48 | 50 | 100 % | 🔍 scan marché |
+| 363 | **BRZE** (Braze, Inc.) | **63** | 📈 Configuration haussière | 78 | 67 | 50 | 52 | 100 % | 🔍 scan marché |
+| 364 | **NFLX** (Netflix, Inc.) | **63** | 📈 Configuration haussière | 55 | 44 | 82 | 63 | 100 % | ⭐ favori |
+| 365 | **CLF** (Cleveland-Cliffs Inc.) | **63** | 📈 Configuration haussière | 66 | 84 | 49 | 62 | 100 % | 🔍 scan marché |
+| 366 | **LIND** (Lindblad Expeditions Holdings, Inc.) | **63** | 📈 Configuration haussière | 70 | 63 | 61 | 52 | 100 % | 🔍 scan marché |
+| 367 | **ANGX** (Angel Studios, Inc.) | **63** | 📈 Configuration haussière | 80 | 78 | 42 | 50 | 100 % | 🔍 scan marché |
+| 368 | **BATRA** (Atlanta Braves Holdings, Inc.) | **63** | 📈 Configuration haussière | 77 | 86 | 30 | 68 | 100 % | 🔍 scan marché |
+| 369 | **III** (Information Services Group, Inc.) | **62** | 📈 Configuration haussière | 68 | 62 | 60 | 57 | 100 % | 🔍 scan marché |
+| 370 | **RSSS** (Research Solutions, Inc.) | **62** | 📈 Configuration haussière | 70 | 60 | 54 | 62 | 100 % | 🔍 scan marché |
+| 371 | **SSNC** (SS&C Technologies Holdings, Inc.) | **62** | 📈 Configuration haussière | 68 | 74 | 59 | 50 | 100 % | 🔍 scan marché |
+| 372 | **LCCC** (Lakeshore Acquisition III Corp.) | **62** | 📈 Configuration haussière | 75 | 72 | 37 | 72 | 100 % | 🔍 scan marché |
+| 373 | **AIRT** (Air T, Inc.) | **62** | 📈 Configuration haussière | 67 | 83 | 55 | 50 | 100 % | 🔍 scan marché |
+| 374 | **PK** (Park Hotels & Resorts Inc.) | **62** | 📈 Configuration haussière | 76 | 76 | 46 | 52 | 100 % | 🔍 scan marché |
+| 375 | **BBNX** (Beta Bionics, Inc.) | **62** | 📈 Configuration haussière | 74 | 88 | 48 | 45 | 100 % | 🔍 scan marché |
+| 376 | **ARQ** (Arq, Inc.) | **62** | 📈 Configuration haussière | 80 | 69 | 46 | 51 | 100 % | 🔍 scan marché |
+| 377 | **CULP** (Culp, Inc.) | **62** | 📈 Configuration haussière | 70 | 82 | 45 | 60 | 100 % | 🔍 scan marché |
+| 378 | **GCL** (GCL Global Holdings Ltd) | **62** | 📈 Configuration haussière | 78 | 79 | 40 | 54 | 100 % | 🔍 scan marché |
+| 379 | **WAT** (Waters Corporation) | **62** | 📈 Configuration haussière | 77 | 72 | 48 | 50 | 100 % | 🔍 scan marché |
+| 380 | **RBLX** (Roblox Corporation) | **62** | 📈 Configuration haussière | 73 | 91 | 37 | 59 | 100 % | 🔍 scan marché |
+| 381 | **CAE** (CAE Inc.) | **62** | 📈 Configuration haussière | 74 | 81 | 46 | 50 | 100 % | 🔍 scan marché |
+| 382 | **PPC** (Pilgrim's Pride Corporation) | **62** | 📈 Configuration haussière | 72 | 77 | 51 | 47 | 100 % | 🔍 scan marché |
+| 383 | **AIRI** (Air Industries Group) | **62** | 📈 Configuration haussière | 75 | 78 | 48 | 47 | 100 % | 🔍 scan marché |
+| 384 | **ETS** (Elite Express Holding Inc.) | **62** | 📈 Configuration haussière | 73 | 89 | 43 | 50 | 100 % | 🔍 scan marché |
+| 385 | **NXDR** (Nextdoor Holdings, Inc.) | **62** | 📈 Configuration haussière | 71 | 78 | 51 | 50 | 100 % | 🔍 scan marché |
+| 386 | **VTR** (Ventas, Inc.) | **62** | 📈 Configuration haussière | 74 | 73 | 50 | 50 | 100 % | 🔍 scan marché |
+| 387 | **MANE** (Veradermics, Incorporated) | **62** | 📈 Configuration haussière | 75 | 72 | 39 | 65 | 100 % | 🔍 scan marché |
+| 388 | **BPAC** (Blueport Acquisition Ltd) | **62** | 📈 Configuration haussière | 67 | 92 | 23 | 86 | 100 % | 🔍 scan marché |
+| 389 | **MCAH** (Mountain Crest Acquisition 6 Corp.) | **61** | 📈 Configuration haussière | 75 | 61 | 46 | — | 80 % | 🔍 scan marché |
+| 390 | **DFSC** (DEFSEC Technologies Inc.) | **61** | 📈 Configuration haussière | 74 | 72 | 47 | 53 | 100 % | 🔍 scan marché |
+| 391 | **TBI** (TrueBlue, Inc.) | **61** | 📈 Configuration haussière | 78 | 69 | 46 | 50 | 100 % | 🔍 scan marché |
+| 392 | **MWG** (Multi Ways Holdings Limited) | **61** | 📈 Configuration haussière | 69 | 92 | 44 | 50 | 100 % | 🔍 scan marché |
+| 393 | **VGNT** (Versigent PLC) | **61** | 📈 Configuration haussière | 75 | 76 | 45 | 50 | 100 % | 🔍 scan marché |
+| 394 | **VSTS** (Vestis Corporation) | **61** | 📈 Configuration haussière | 69 | 84 | 48 | 51 | 100 % | 🔍 scan marché |
+| 395 | **FEAM** (5E Advanced Materials, Inc.) | **61** | 📈 Configuration haussière | 77 | 83 | 38 | 53 | 100 % | 🔍 scan marché |
+| 396 | **GSAT** (Globalstar, Inc.) | **61** | 📈 Configuration haussière | 69 | 77 | 39 | 69 | 100 % | 🔍 scan marché |
+| 397 | **USNA** (USANA Health Sciences, Inc.) | **61** | 📈 Configuration haussière | 68 | 80 | 49 | 53 | 100 % | 🔍 scan marché |
+| 398 | **MYPS** (PLAYSTUDIOS, Inc.) | **61** | 📈 Configuration haussière | 75 | 87 | 39 | 50 | 100 % | 🔍 scan marché |
+| 399 | **NL** (NLI Holdings, Inc.) | **61** | 📈 Configuration haussière | 63 | 71 | 62 | 50 | 100 % | 🔍 scan marché |
+| 400 | **ISRG** (Intuitive Surgical, Inc.) | **61** | 📈 Configuration haussière | 58 | 55 | 65 | 65 | 100 % | ⭐ favori |
+| 401 | **CBLL** (CeriBell, Inc.) | **61** | 📈 Configuration haussière | 72 | 76 | 48 | 50 | 100 % | 🔍 scan marché |
+| 402 | **ORKA** (Oruka Therapeutics, Inc.) | **61** | 📈 Configuration haussière | 77 | 67 | 39 | 61 | 100 % | 🔍 scan marché |
+| 403 | **MICC** (The Magnum Ice Cream Company N.V.) | **61** | 📈 Configuration haussière | 62 | 64 | 56 | 63 | 100 % | 🔍 scan marché |
+| 404 | **THH** (TryHard Holdings Limited) | **61** | 📈 Configuration haussière | 73 | 78 | 46 | 50 | 100 % | 🔍 scan marché |
+| 405 | **IDCC** (InterDigital, Inc.) | **61** | 📈 Configuration haussière | 43 | 42 | 82 | 75 | 100 % | 🔍 scan marché |
+| 406 | **HUBB** (Hubbell Incorporated) | **61** | 📈 Configuration haussière | 59 | 45 | 69 | 63 | 100 % | ⭐ favori |
+| 407 | **BWXT** (BWX Technologies, Inc.) | **61** | 📈 Configuration haussière | 59 | 62 | 62 | 59 | 100 % | ⭐ favori |
+| 408 | **SXC** (SunCoke Energy, Inc.) | **61** | 📈 Configuration haussière | 73 | 72 | 44 | 55 | 100 % | 🔍 scan marché |
+| 409 | **AEYE** (AudioEye, Inc.) | **60** | 📈 Configuration haussière | 80 | 71 | 40 | 50 | 100 % | 🔍 scan marché |
+| 410 | **JBS** (JBS N.V.) | **60** | 📈 Configuration haussière | 73 | 85 | 42 | 47 | 100 % | 🔍 scan marché |
+| 411 | **SAFT** (Safety Insurance Group, Inc.) | **60** | 📈 Configuration haussière | 75 | 59 | 50 | 50 | 100 % | 🔍 scan marché |
+| 412 | **MSFT** (Microsoft Corporation) | **60** | 📈 Configuration haussière | 53 | 39 | 76 | 67 | 100 % | ⭐ favori |
+| 413 | **XENE** (Xenon Pharmaceuticals Inc.) | **60** | 📈 Configuration haussière | 70 | 81 | 39 | 60 | 100 % | 🔍 scan marché |
+| 414 | **BZ** (Kanzhun Limited) | **60** | 📈 Configuration haussière | 46 | 58 | 82 | 54 | 100 % | 🔍 scan marché |
+| 415 | **IMC** (IMC Rare Earths Ltd) | **60** | 📈 Configuration haussière | 77 | 89 | 32 | 52 | 100 % | 🔍 scan marché |
+| 416 | **JXG** (JX Luxventure Group Inc.) | **60** | 📈 Configuration haussière | 72 | 76 | 45 | 50 | 100 % | 🔍 scan marché |
+| 417 | **HCI** (HCI Group, Inc.) | **60** | 📈 Configuration haussière | 55 | 42 | 81 | 52 | 100 % | 🔍 scan marché |
+| 418 | **AAPL** (Apple Inc.) | **60** | 📈 Configuration haussière | 61 | 48 | 69 | 55 | 100 % | ⭐ favori |
+| 419 | **VREX** (Varex Imaging Corporation) | **60** | 📈 Configuration haussière | 77 | 73 | 40 | 50 | 100 % | 🔍 scan marché |
+| 420 | **LLYVK** (Liberty Live Holdings, Inc.) | **60** | 📈 Configuration haussière | 70 | 77 | 46 | 50 | 100 % | 🔍 scan marché |
+| 421 | **ASML** (ASML Holding N.V.) | **60** | 😐 Neutre | 46 | 47 | 83 | 60 | 100 % | ⭐ favori |
+| 422 | **CHEC** (Chenghe Acquisition III Co.) | **60** | 😐 Neutre | 75 | 61 | 48 | 50 | 100 % | 🔍 scan marché |
+| 423 | **GEV** (GE Vernova Inc.) | **60** | 😐 Neutre | 55 | 50 | 76 | 51 | 100 % | ⭐ favori |
+| 424 | **MOH** (Molina Healthcare, Inc.) | **60** | 😐 Neutre | 76 | 77 | 38 | 52 | 100 % | 🔍 scan marché |
+| 425 | **AMD** (Advanced Micro Devices, Inc.) | **60** | 😐 Neutre | 50 | 57 | 71 | 62 | 100 % | ⭐ favori |
+| 426 | **BATRK** (Atlanta Braves Holdings, Inc.) | **60** | 😐 Neutre | 79 | 87 | 30 | 50 | 100 % | 🔍 scan marché |
+| 427 | **TMCI** (Treace Medical Concepts, Inc.) | **60** | 😐 Neutre | 77 | 77 | 34 | 56 | 100 % | 🔍 scan marché |
+| 428 | **SCPQ** (Social Commerce Partners Corporation) | **60** | 😐 Neutre | 75 | 55 | 44 | — | 80 % | 🔍 scan marché |
+| 429 | **TONT** (Graf Global Corp.) | **59** | 😐 Neutre | 72 | 84 | 39 | 50 | 100 % | 🔍 scan marché |
+| 430 | **INTU** (Intuit Inc.) | **59** | 😐 Neutre | 42 | 53 | 83 | 60 | 100 % | 🔍 scan marché |
+| 431 | **KRYS** (Krystal Biotech, Inc.) | **59** | 😐 Neutre | 63 | 48 | 67 | 50 | 100 % | 🔍 scan marché |
+| 432 | **NVT** (nVent Electric plc) | **59** | 😐 Neutre | 53 | 50 | 77 | 51 | 100 % | ⭐ favori |
+| 433 | **SNOW** (Snowflake Inc.) | **59** | 😐 Neutre | 67 | 62 | 46 | 63 | 100 % | ⭐ favori |
+| 434 | **UBCP** (United Bancorp, Inc.) | **59** | 😐 Neutre | 73 | 76 | 41 | 50 | 100 % | 🔍 scan marché |
+| 435 | **SFIX** (Stitch Fix, Inc.) | **59** | 😐 Neutre | 71 | 75 | 43 | 50 | 100 % | 🔍 scan marché |
+| 436 | **EGG** (Enigmatig Limited) | **59** | 😐 Neutre | 80 | 77 | 32 | 50 | 100 % | 🔍 scan marché |
+| 437 | **VALU** (Value Line, Inc.) | **59** | 😐 Neutre | 69 | 77 | 49 | 41 | 100 % | 🔍 scan marché |
+| 438 | **VRT** (Vertiv Holdings Co) | **59** | 😐 Neutre | 42 | 40 | 83 | 66 | 100 % | ⭐ favori |
+| 439 | **TER** (Teradyne, Inc.) | **58** | 😐 Neutre | 40 | 33 | 81 | 75 | 100 % | ⭐ favori |
+| 440 | **AOMC** (American Ocean Minerals Corpora) | **58** | 😐 Neutre | 86 | 61 | 30 | 50 | 100 % | 🔍 scan marché |
+| 441 | **SOLV** (Solventum Corporation) | **58** | 😐 Neutre | 72 | 63 | 45 | 51 | 100 % | 🔍 scan marché |
+| 442 | **LITE** (Lumentum Holdings Inc.) | **58** | 😐 Neutre | 44 | 54 | 72 | 65 | 100 % | ⭐ favori |
+| 443 | **SNDK** (Sandisk Corporation) | **58** | 😐 Neutre | 40 | 37 | 87 | 62 | 100 % | ⭐ favori |
+| 444 | **IPSC** (Century Therapeutics, Inc.) | **58** | 😐 Neutre | 74 | 71 | 38 | 50 | 100 % | 🔍 scan marché |
+| 445 | **TCX** (Tucows Inc.) | **58** | 😐 Neutre | 74 | 71 | 36 | 53 | 100 % | 🔍 scan marché |
+| 446 | **SG** (Sweetgreen, Inc.) | **58** | 😐 Neutre | 74 | 72 | 34 | 56 | 100 % | 🔍 scan marché |
+| 447 | **BE** (Bloom Energy Corporation) | **58** | 😐 Neutre | 54 | 55 | 68 | 51 | 100 % | ⭐ favori |
+| 448 | **SMCI** (Super Micro Computer, Inc.) | **58** | 😐 Neutre | 46 | 53 | 72 | 62 | 100 % | ⭐ favori |
+| 449 | **TSM** (Taiwan Semiconductor Manufacturing Compa) | **58** | 😐 Neutre | 43 | 31 | 86 | 62 | 100 % | ⭐ favori |
+| 450 | **SEPN** (Septerna, Inc.) | **58** | 😐 Neutre | 70 | 85 | 35 | 50 | 100 % | 🔍 scan marché |
+| 451 | **NEE** (NextEra Energy, Inc.) | **58** | 😐 Neutre | 57 | 50 | 65 | 55 | 100 % | ⭐ favori |
+| 452 | **MOD** (Modexus Solutions, Inc.) | **58** | 😐 Neutre | 59 | 78 | 48 | 54 | 100 % | ⭐ favori |
+| 453 | **OPHC** (OptimumBank Holdings, Inc.) | **57** | 😐 Neutre | 49 | 37 | 80 | 55 | 100 % | ⭐ favori |
+| 454 | **FLEX** (Flex Ltd.) | **57** | 😐 Neutre | 54 | 55 | 61 | 58 | 100 % | ⭐ favori |
+| 455 | **TSAT** (Telesat Corporation) | **57** | 😐 Neutre | 76 | 80 | 28 | 50 | 100 % | 🔍 scan marché |
+| 456 | **CVKD** (Cadrenal Therapeutics, Inc.) | **57** | 😐 Neutre | 73 | 82 | 32 | 48 | 100 % | 🔍 scan marché |
+| 457 | **SJT** (San Juan Basin Royalty Trust) | **57** | 😐 Neutre | 79 | 67 | 31 | 50 | 100 % | 🔍 scan marché |
+| 458 | **ASTL** (Algoma Steel Group Inc.) | **57** | 😐 Neutre | 77 | 72 | 28 | 54 | 100 % | 🔍 scan marché |
+| 459 | **CTKB** (Cytek Biosciences, Inc.) | **57** | 😐 Neutre | 70 | 61 | 43 | 50 | 100 % | 🔍 scan marché |
+| 460 | **RXST** (RxSight, Inc.) | **57** | 😐 Neutre | 63 | 85 | 39 | 50 | 100 % | 🔍 scan marché |
+| 461 | **ADPT** (Adaptive Biotechnologies Corporation) | **57** | 😐 Neutre | 71 | 64 | 29 | 68 | 100 % | 🔍 scan marché |
+| 462 | **NVO** (Novo Nordisk A/S) | **57** | 😐 Neutre | 56 | 40 | 67 | 55 | 100 % | ⭐ favori |
+| 463 | **ETSS** (Energy Transition Special Opportunities) | **57** | 😐 Neutre | 79 | 60 | 33 | 50 | 100 % | 🔍 scan marché |
+| 464 | **KLAC** (KLA Corporation) | **56** | 😐 Neutre | 41 | 34 | 80 | 66 | 100 % | ⭐ favori |
+| 465 | **REED** (Reed's, Inc.) | **56** | 😐 Neutre | 74 | 94 | 21 | 50 | 100 % | 🔍 scan marché |
+| 466 | **BGX** (Blackstone Long-Short Credit Income Fund) | **56** | 😐 Neutre | 74 | 81 | 28 | 50 | 100 % | 🔍 scan marché |
+| 467 | **ALAB** (Astera Labs, Inc.) | **56** | 😐 Neutre | 41 | 35 | 81 | 62 | 100 % | ⭐ favori |
+| 468 | **WMT** (Walmart Inc.) | **56** | 😐 Neutre | 63 | 58 | 47 | 59 | 100 % | ⭐ favori |
+| 469 | **OBIO** (Orchestra BioMed Holdings, Inc.) | **56** | 😐 Neutre | 67 | 90 | 29 | 54 | 100 % | 🔍 scan marché |
+| 470 | **AZR** (Azora Therapeutics, Inc.) | **56** | 😐 Neutre | 69 | 81 | 33 | 50 | 100 % | 🔍 scan marché |
+| 471 | **NVDA** (NVIDIA Corporation) | **56** | 😐 Neutre | 41 | 32 | 87 | 54 | 100 % | ⭐ favori |
+| 472 | **IRD** (Opus Genetics, Inc.) | **56** | 😐 Neutre | 70 | 86 | 29 | 50 | 100 % | 🔍 scan marché |
+| 473 | **MU** (Micron Technology, Inc.) | **56** | 😐 Neutre | 32 | 46 | 87 | 59 | 100 % | ⭐ favori |
+| 474 | **COHR** (Coherent Corp.) | **56** | 😐 Neutre | 47 | 48 | 63 | 67 | 100 % | ⭐ favori |
+| 475 | **MTSI** (MACOM Technology Solutions Holdings, Inc) | **56** | 😐 Neutre | 34 | 49 | 80 | 64 | 100 % | ⭐ favori |
+| 476 | **CLS** (Celestica Inc.) | **56** | 😐 Neutre | 44 | 45 | 76 | 55 | 100 % | ⭐ favori |
+| 477 | **LEGO** (Legato Merger Corp. IV) | **56** | 😐 Neutre | 76 | 56 | 36 | 50 | 100 % | 🔍 scan marché |
+| 478 | **TSLA** (Tesla, Inc.) | **55** | 😐 Neutre | 67 | 41 | 43 | 64 | 100 % | ⭐ favori |
+| 479 | **IRLA** (IRulya Therapeutics Inc.) | **55** | 😐 Neutre | 61 | 94 | 32 | 50 | 100 % | 🔍 scan marché |
+| 480 | **SMTC** (Semtech Corporation) | **55** | 😐 Neutre | 41 | 48 | 69 | 64 | 100 % | ⭐ favori |
+| 481 | **ORCL** (Oracle Corporation) | **55** | 😐 Neutre | 45 | 49 | 60 | 70 | 100 % | ⭐ favori |
+| 482 | **ROK** (Rockwell Automation, Inc.) | **55** | 😐 Neutre | 51 | 44 | 65 | 55 | 100 % | ⭐ favori |
+| 483 | **LRCX** (Lam Research Corporation) | **54** | 😐 Neutre | 39 | 29 | 84 | 56 | 100 % | ⭐ favori |
+| 484 | **GOOGL** (Alphabet Inc.) | **54** | 😐 Neutre | 45 | 30 | 72 | 62 | 100 % | ⭐ favori |
+| 485 | **POWL** (Powell Industries, Inc.) | **54** | 😐 Neutre | 38 | 36 | 83 | 53 | 100 % | ⭐ favori |
+| 486 | **CIEN** (Ciena Corporation) | **54** | 😐 Neutre | 41 | 39 | 70 | 63 | 100 % | ⭐ favori |
+| 487 | **CRDO** (Credo Technology Group Holding Ltd) | **54** | 😐 Neutre | 39 | 18 | 86 | 58 | 100 % | ⭐ favori |
+| 488 | **ETN** (Eaton Corporation plc) | **54** | 😐 Neutre | 45 | 42 | 66 | 61 | 100 % | ⭐ favori |
+| 489 | **AMAT** (Applied Materials, Inc.) | **54** | 😐 Neutre | 39 | 25 | 80 | 61 | 100 % | ⭐ favori |
+| 490 | **QCOM** (QUALCOMM Incorporated) | **53** | 😐 Neutre | 47 | 34 | 69 | 56 | 100 % | ⭐ favori |
+| 491 | **FN** (Fabrinet) | **53** | 😐 Neutre | 36 | 49 | 65 | 66 | 100 % | ⭐ favori |
+| 492 | **MRVL** (Marvell Technology, Inc.) | **52** | 😐 Neutre | 43 | 50 | 60 | 61 | 100 % | ⭐ favori |
+| 493 | **PAC** (Grupo Aeroportuario del Pacífico, S.A.B.) | **52** | 😐 Neutre | 42 | 39 | 72 | 50 | 100 % | 🔍 scan marché |
+| 494 | **JPM** (JPMorgan Chase & Co.) | **52** | 😐 Neutre | 49 | 28 | 66 | 55 | 100 % | ⭐ favori |
+| 495 | **ARM** (Arm Holdings plc) | **52** | 😐 Neutre | 43 | 44 | 60 | 60 | 100 % | ⭐ favori |
+| 496 | **ONTO** (Onto Innovation Inc.) | **52** | 😐 Neutre | 40 | 31 | 71 | 57 | 100 % | ⭐ favori |
+| 497 | **CRM** (Salesforce, Inc.) | **51** | 😐 Neutre | 39 | 20 | 74 | 64 | 100 % | ⭐ favori |
+| 498 | **ALOV** (Aldabra 4 Liquidity Opportunity Vehicle,) | **50** | 😐 Neutre | 67 | 52 | 30 | 50 | 100 % | 🔍 scan marché |
+| 499 | **SERV** (Serve Robotics Inc.) | **49** | 😐 Neutre | 42 | 32 | 47 | 76 | 100 % | ⭐ favori |
+| 500 | **POET** (POET Technologies Inc.) | **48** | 😐 Neutre | 39 | 32 | 52 | 71 | 100 % | ⭐ favori |
+| 501 | **CAMT** (Camtek Ltd.) | **48** | 😐 Neutre | 30 | 17 | 76 | 61 | 100 % | ⭐ favori |
+| 502 | **NBIS** (Nebius Group N.V.) | **47** | 😐 Neutre | 40 | 38 | 52 | 60 | 100 % | ⭐ favori |
+| 503 | **CCJ** (Cameco Corporation) | **47** | 😐 Neutre | 41 | 37 | 57 | 49 | 100 % | ⭐ favori |
+| 504 | **UBER** (Uber Technologies, Inc.) | **47** | 😐 Neutre | 41 | 17 | 61 | 59 | 100 % | ⭐ favori |
+| 505 | **TJGC** (TJGC Group Limited) | **47** | 😐 Neutre | 60 | 62 | 22 | 50 | 100 % | 🔍 scan marché |
+| 506 | **COIN** (Coinbase Global, Inc.) | **46** | 😐 Neutre | 39 | 30 | 52 | 60 | 100 % | ⭐ favori |
+| 507 | **AAOI** (Applied Optoelectronics, Inc.) | **45** | 🌧️ Fragile | 37 | 18 | 50 | 70 | 100 % | ⭐ favori |
+| 508 | **LEU** (Centrus Energy Corp.) | **45** | 🌧️ Fragile | 41 | 25 | 53 | 54 | 100 % | ⭐ favori |
+| 509 | **RR** (Richtech Robotics Inc.) | **44** | 🌧️ Fragile | 40 | 35 | 47 | 51 | 100 % | ⭐ favori |
+| 510 | **MSTR** (Strategy Inc) | **43** | 🌧️ Fragile | 40 | 22 | 48 | 54 | 100 % | ⭐ favori |
+| 511 | **OKLO** (Oklo Inc.) | **42** | 🌧️ Fragile | 41 | 31 | 40 | 56 | 100 % | ⭐ favori |
+| 512 | **SYM** (Symbotic Inc.) | **42** | 🌧️ Fragile | 33 | 20 | 61 | 47 | 100 % | ⭐ favori |
+| 513 | **SMR** (NuScale Power Corporation) | **42** | 🌧️ Fragile | 39 | 19 | 50 | 51 | 100 % | ⭐ favori |
+| 514 | **UEC** (Uranium Energy Corp.) | **39** | 🌧️ Fragile | 40 | 27 | 36 | 50 | 100 % | ⭐ favori |
+| 515 | **NNE** (NANO Nuclear Energy Inc.) | **39** | 🌧️ Fragile | 41 | 16 | 39 | 53 | 100 % | ⭐ favori |
 
 ## 🚀 Configurations les plus favorables du jour
-
-### CKX — CKX Lands, Inc. · 80/100
-- ▲ MACD : positif, en hausse — accélération haussière
-- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +19.9 %/mois — tendance haussière forte
-- ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
-- ▲ Momentum en accélération — le dernier mois surperforme le rythme trimestriel
-- ▲ Perf 3 mois : +78.7 % (vol. 134 %) — titre très volatil — potentiel ET risque élevés
-
-### AVPT — AvePoint, Inc. · 80/100
-- ▲ RSI 14 j : 64 — dynamique haussière saine
-- ▲ MACD : positif, en hausse — accélération haussière
-- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +9.8 %/mois — tendance haussière forte
-- ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
-- ▲ Perf 3 mois : +43.1 % (vol. 41 %) — volatilité modérée
 
 ### HNGE — Hinge Health, Inc. · 79/100
 - ▲ RSI 14 j : 67 — dynamique haussière saine
@@ -602,38 +588,54 @@ Généré le **2026-12-31 01:57 UTC**
 - ▲ RSI 14 j : 68 — dynamique haussière saine
 - ▲ MACD : positif, en baisse — haussier mais s'essouffle
 - ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +4.2 %/mois — tendance haussière
+- ▲ Tendance 60 j : +5.1 %/mois — tendance haussière
 - ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
 - ▲ Momentum en accélération — le dernier mois surperforme le rythme trimestriel
 
-### V — Visa Inc. · 78/100
+### EXLS — ExlService Holdings, Inc. · 78/100
+- ▲ RSI 14 j : 63 — dynamique haussière saine
+- ▲ MACD : positif, en hausse — accélération haussière
+- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
+- ▲ Tendance 60 j : +6.6 %/mois — tendance haussière forte
+- ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
+- ▲ Perf 3 mois : +34.0 % (vol. 28 %) — volatilité modérée
+
+### QLYS — Qualys, Inc. · 78/100
 - ▲ RSI 14 j : 66 — dynamique haussière saine
 - ▲ MACD : positif, en hausse — accélération haussière
 - ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +4.6 %/mois — tendance haussière
-- ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
-- ▲ Perf 3 mois : +22.1 % (vol. 23 %) — volatilité modérée
-
-### QLYS — Qualys, Inc. · 78/100
-- ▲ RSI 14 j : 62 — dynamique haussière saine
-- ▲ MACD : positif, en hausse — accélération haussière
-- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +7.5 %/mois — tendance haussière forte
+- ▲ Tendance 60 j : +8.0 %/mois — tendance haussière forte
 - ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
 - ▲ Momentum en accélération — le dernier mois surperforme le rythme trimestriel
 
-### EXLS — ExlService Holdings, Inc. · 77/100
-- ▲ RSI 14 j : 61 — dynamique haussière saine
+### PLTR — Palantir Technologies Inc. · 78/100
+- ▲ RSI 14 j : 71 — dynamique haussière saine
+- ▲ MACD : positif, en baisse — haussier mais s'essouffle
+- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
+- ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
+- ▲ Momentum en accélération — le dernier mois surperforme le rythme trimestriel
+- ▲ Perf 3 mois : +13.8 % (vol. 57 %) — titre très volatil — potentiel ET risque élevés
+
+### ZIM — ZIM Integrated Shipping Services Ltd. · 77/100
+- ▲ RSI 14 j : 67 — dynamique haussière saine
+- ▲ MACD : positif, en baisse — haussier mais s'essouffle
+- ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
+- ▲ Tendance 60 j : +5.3 %/mois — tendance haussière
+- ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
+- ▲ Momentum en accélération — le dernier mois surperforme le rythme trimestriel
+
+### CLMB — Climb Global Solutions, Inc. · 77/100
+- ▲ RSI 14 j : 69 — dynamique haussière saine
 - ▲ MACD : positif, en hausse — accélération haussière
 - ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +6.9 %/mois — tendance haussière forte
+- ▲ Tendance 60 j : +14.4 %/mois — tendance haussière forte
 - ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
-- ▲ Perf 3 mois : +32.5 % (vol. 28 %) — volatilité modérée
+- ▲ Perf 3 mois : +52.1 % (vol. 68 %) — titre très volatil — potentiel ET risque élevés
 
 ### PLMR — Palomar Holdings, Inc. · 77/100
-- ▲ RSI 14 j : 70 — dynamique haussière saine
+- ▲ RSI 14 j : 71 — dynamique haussière saine
 - ▲ MACD : positif, en hausse — accélération haussière
 - ▲ Prix vs MM50/MM200 — au-dessus des deux moyennes — structure haussière
-- ▲ Tendance 60 j : +11.2 %/mois — tendance haussière forte
+- ▲ Tendance 60 j : +11.1 %/mois — tendance haussière forte
 - ▲ Cassure : au contact du plus-haut 52 sem. — les cassures de plus-hauts attirent les acheteurs
-- ▲ Perf 3 mois : +44.5 % (vol. 32 %) — volatilité modérée
+- ▲ Perf 3 mois : +45.1 % (vol. 32 %) — volatilité modérée
